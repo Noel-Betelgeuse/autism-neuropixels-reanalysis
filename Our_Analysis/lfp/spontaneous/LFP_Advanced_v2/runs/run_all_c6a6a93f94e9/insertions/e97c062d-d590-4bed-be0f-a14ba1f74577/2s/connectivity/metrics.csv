@@ -1,0 +1,21 @@
+domain,region,site,metric,value
+connectivity,MRN,VISp6a,Theta_msc,0.04923335544501427
+connectivity,MRN,VISp6a,Theta_imag_coh,-0.0109085511022591
+connectivity,MRN,VISp6a,Theta_wpli,0.2762719227922492
+connectivity,MRN,VISp6a,Theta_pli,0.13333333333333333
+connectivity,MRN,VISp6a,Alpha-like_msc,0.02887505010257907
+connectivity,MRN,VISp6a,Alpha-like_imag_coh,-0.10034718824903711
+connectivity,MRN,VISp6a,Alpha-like_wpli,0.2776990332779452
+connectivity,MRN,VISp6a,Alpha-like_pli,0.16296296296296298
+connectivity,MRN,VISp6a,Beta_msc,0.026347282894696716
+connectivity,MRN,VISp6a,Beta_imag_coh,0.006252998850551525
+connectivity,MRN,VISp6a,Beta_wpli,0.21906250888580656
+connectivity,MRN,VISp6a,Beta_pli,0.14054054054054058
+connectivity,MRN,VISp6a,Low gamma_msc,0.04105556967887538
+connectivity,MRN,VISp6a,Low gamma_imag_coh,0.042065415347444006
+connectivity,MRN,VISp6a,Low gamma_wpli,0.22841092892303091
+connectivity,MRN,VISp6a,Low gamma_pli,0.14248366013071895
+connectivity,MRN,VISp6a,High gamma_msc,0.024838405767019688
+connectivity,MRN,VISp6a,High gamma_imag_coh,0.010966548106648037
+connectivity,MRN,VISp6a,High gamma_wpli,0.18016551357920685
+connectivity,MRN,VISp6a,High gamma_pli,0.1389671361502347
