@@ -1,0 +1,103 @@
+domain,region,site,metric,value
+spectrum,DG,ALL,Delta_absolute_uv2,1539.4737014770508
+spectrum,DG,ALL,Delta_relative_pct,25.18983690757466
+spectrum,DG,ALL,Theta_absolute_uv2,747.5815658569336
+spectrum,DG,ALL,Theta_relative_pct,12.232399748678763
+spectrum,DG,ALL,Alpha-like_absolute_uv2,588.6819620132446
+spectrum,DG,ALL,Alpha-like_relative_pct,9.632384495634561
+spectrum,DG,ALL,Beta_absolute_uv2,2412.700043261051
+spectrum,DG,ALL,Beta_relative_pct,39.47811550033821
+spectrum,DG,ALL,Low gamma_absolute_uv2,607.9064850211143
+spectrum,DG,ALL,Low gamma_relative_pct,9.946948231753943
+spectrum,DG,ALL,High gamma_absolute_uv2,215.1436137482524
+spectrum,DG,ALL,High gamma_relative_pct,3.520315116019865
+spectrum,DG,ALL,entropy_1_110,0.7921443157642647
+spectrum,DG,ALL,fit_r2,0.6212471392439551
+spectrum,DG,ALL,fit_mae_log10,0.3630954938962698
+sensitivity_native_hardware_only,DG,ALL,Delta_absolute_uv2,1539.4737014770508
+sensitivity_native_hardware_only,DG,ALL,Delta_relative_pct,25.18983690757466
+sensitivity_native_hardware_only,DG,ALL,Theta_absolute_uv2,747.5815658569336
+sensitivity_native_hardware_only,DG,ALL,Theta_relative_pct,12.232399748678763
+sensitivity_native_hardware_only,DG,ALL,Alpha-like_absolute_uv2,588.6819620132446
+sensitivity_native_hardware_only,DG,ALL,Alpha-like_relative_pct,9.632384495634561
+sensitivity_native_hardware_only,DG,ALL,Beta_absolute_uv2,2412.700043261051
+sensitivity_native_hardware_only,DG,ALL,Beta_relative_pct,39.47811550033821
+sensitivity_native_hardware_only,DG,ALL,Low gamma_absolute_uv2,607.9064850211143
+sensitivity_native_hardware_only,DG,ALL,Low gamma_relative_pct,9.946948231753943
+sensitivity_native_hardware_only,DG,ALL,High gamma_absolute_uv2,215.1436137482524
+sensitivity_native_hardware_only,DG,ALL,High gamma_relative_pct,3.520315116019865
+sensitivity_median_ref_tukey,DG,ALL,Delta_absolute_uv2,626.2071113586426
+sensitivity_median_ref_tukey,DG,ALL,Delta_relative_pct,14.842647003074875
+sensitivity_median_ref_tukey,DG,ALL,Theta_absolute_uv2,674.2298765182495
+sensitivity_median_ref_tukey,DG,ALL,Theta_relative_pct,15.980904519552327
+sensitivity_median_ref_tukey,DG,ALL,Alpha-like_absolute_uv2,426.8688049316406
+sensitivity_median_ref_tukey,DG,ALL,Alpha-like_relative_pct,10.117839406962725
+sensitivity_median_ref_tukey,DG,ALL,Beta_absolute_uv2,1935.4272845983505
+sensitivity_median_ref_tukey,DG,ALL,Beta_relative_pct,45.874381597305984
+sensitivity_median_ref_tukey,DG,ALL,Low gamma_absolute_uv2,431.41851699352264
+sensitivity_median_ref_tukey,DG,ALL,Low gamma_relative_pct,10.225678760549163
+sensitivity_median_ref_tukey,DG,ALL,High gamma_absolute_uv2,124.82033984363079
+sensitivity_median_ref_tukey,DG,ALL,High gamma_relative_pct,2.9585487125549306
+sensitivity_median_ref_hardware_only,DG,ALL,Delta_absolute_uv2,626.2071113586426
+sensitivity_median_ref_hardware_only,DG,ALL,Delta_relative_pct,14.842647003074875
+sensitivity_median_ref_hardware_only,DG,ALL,Theta_absolute_uv2,674.2298765182495
+sensitivity_median_ref_hardware_only,DG,ALL,Theta_relative_pct,15.980904519552327
+sensitivity_median_ref_hardware_only,DG,ALL,Alpha-like_absolute_uv2,426.8688049316406
+sensitivity_median_ref_hardware_only,DG,ALL,Alpha-like_relative_pct,10.117839406962725
+sensitivity_median_ref_hardware_only,DG,ALL,Beta_absolute_uv2,1935.4272845983505
+sensitivity_median_ref_hardware_only,DG,ALL,Beta_relative_pct,45.874381597305984
+sensitivity_median_ref_hardware_only,DG,ALL,Low gamma_absolute_uv2,431.41851699352264
+sensitivity_median_ref_hardware_only,DG,ALL,Low gamma_relative_pct,10.225678760549163
+sensitivity_median_ref_hardware_only,DG,ALL,High gamma_absolute_uv2,124.82033984363079
+sensitivity_median_ref_hardware_only,DG,ALL,High gamma_relative_pct,2.9585487125549306
+spectrum,DG,DG-mo,Delta_absolute_uv2,1539.4737014770508
+spectrum,DG,DG-mo,Delta_relative_pct,25.18983690757466
+spectrum,DG,DG-mo,Theta_absolute_uv2,747.5815658569336
+spectrum,DG,DG-mo,Theta_relative_pct,12.232399748678763
+spectrum,DG,DG-mo,Alpha-like_absolute_uv2,588.6819620132446
+spectrum,DG,DG-mo,Alpha-like_relative_pct,9.632384495634561
+spectrum,DG,DG-mo,Beta_absolute_uv2,2412.700043261051
+spectrum,DG,DG-mo,Beta_relative_pct,39.47811550033821
+spectrum,DG,DG-mo,Low gamma_absolute_uv2,607.9064850211143
+spectrum,DG,DG-mo,Low gamma_relative_pct,9.946948231753943
+spectrum,DG,DG-mo,High gamma_absolute_uv2,215.1436137482524
+spectrum,DG,DG-mo,High gamma_relative_pct,3.520315116019865
+spectrum,DG,DG-mo,entropy_1_110,0.7921443157642647
+spectrum,DG,DG-mo,fit_r2,0.6212471392439551
+spectrum,DG,DG-mo,fit_mae_log10,0.3630954938962698
+sensitivity_native_hardware_only,DG,DG-mo,Delta_absolute_uv2,1539.4737014770508
+sensitivity_native_hardware_only,DG,DG-mo,Delta_relative_pct,25.18983690757466
+sensitivity_native_hardware_only,DG,DG-mo,Theta_absolute_uv2,747.5815658569336
+sensitivity_native_hardware_only,DG,DG-mo,Theta_relative_pct,12.232399748678763
+sensitivity_native_hardware_only,DG,DG-mo,Alpha-like_absolute_uv2,588.6819620132446
+sensitivity_native_hardware_only,DG,DG-mo,Alpha-like_relative_pct,9.632384495634561
+sensitivity_native_hardware_only,DG,DG-mo,Beta_absolute_uv2,2412.700043261051
+sensitivity_native_hardware_only,DG,DG-mo,Beta_relative_pct,39.47811550033821
+sensitivity_native_hardware_only,DG,DG-mo,Low gamma_absolute_uv2,607.9064850211143
+sensitivity_native_hardware_only,DG,DG-mo,Low gamma_relative_pct,9.946948231753943
+sensitivity_native_hardware_only,DG,DG-mo,High gamma_absolute_uv2,215.1436137482524
+sensitivity_native_hardware_only,DG,DG-mo,High gamma_relative_pct,3.520315116019865
+sensitivity_median_ref_tukey,DG,DG-mo,Delta_absolute_uv2,626.2071113586426
+sensitivity_median_ref_tukey,DG,DG-mo,Delta_relative_pct,14.842647003074875
+sensitivity_median_ref_tukey,DG,DG-mo,Theta_absolute_uv2,674.2298765182495
+sensitivity_median_ref_tukey,DG,DG-mo,Theta_relative_pct,15.980904519552327
+sensitivity_median_ref_tukey,DG,DG-mo,Alpha-like_absolute_uv2,426.8688049316406
+sensitivity_median_ref_tukey,DG,DG-mo,Alpha-like_relative_pct,10.117839406962725
+sensitivity_median_ref_tukey,DG,DG-mo,Beta_absolute_uv2,1935.4272845983505
+sensitivity_median_ref_tukey,DG,DG-mo,Beta_relative_pct,45.874381597305984
+sensitivity_median_ref_tukey,DG,DG-mo,Low gamma_absolute_uv2,431.41851699352264
+sensitivity_median_ref_tukey,DG,DG-mo,Low gamma_relative_pct,10.225678760549163
+sensitivity_median_ref_tukey,DG,DG-mo,High gamma_absolute_uv2,124.82033984363079
+sensitivity_median_ref_tukey,DG,DG-mo,High gamma_relative_pct,2.9585487125549306
+sensitivity_median_ref_hardware_only,DG,DG-mo,Delta_absolute_uv2,626.2071113586426
+sensitivity_median_ref_hardware_only,DG,DG-mo,Delta_relative_pct,14.842647003074875
+sensitivity_median_ref_hardware_only,DG,DG-mo,Theta_absolute_uv2,674.2298765182495
+sensitivity_median_ref_hardware_only,DG,DG-mo,Theta_relative_pct,15.980904519552327
+sensitivity_median_ref_hardware_only,DG,DG-mo,Alpha-like_absolute_uv2,426.8688049316406
+sensitivity_median_ref_hardware_only,DG,DG-mo,Alpha-like_relative_pct,10.117839406962725
+sensitivity_median_ref_hardware_only,DG,DG-mo,Beta_absolute_uv2,1935.4272845983505
+sensitivity_median_ref_hardware_only,DG,DG-mo,Beta_relative_pct,45.874381597305984
+sensitivity_median_ref_hardware_only,DG,DG-mo,Low gamma_absolute_uv2,431.41851699352264
+sensitivity_median_ref_hardware_only,DG,DG-mo,Low gamma_relative_pct,10.225678760549163
+sensitivity_median_ref_hardware_only,DG,DG-mo,High gamma_absolute_uv2,124.82033984363079
+sensitivity_median_ref_hardware_only,DG,DG-mo,High gamma_relative_pct,2.9585487125549306
