@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import time
+import threading
 import zlib
 from concurrent.futures import ThreadPoolExecutor
 
@@ -34,11 +35,17 @@ def request(method,url,**kw):
 
 
 class Source:
+    _auth_lock=threading.Lock()
+    _public_token=None
+
     def __init__(self,cache):
         self.cache=Path(cache)
         self.cache.mkdir(parents=True,exist_ok=True)
-        tok=request('POST',HOST+'/auth-token',data={'username':'intbrainlab','password':'international'}).json()['token']
-        self.headers={'Authorization':'Token '+tok,'Accept':'application/json'}
+        with Source._auth_lock:
+            if Source._public_token is None:
+                auth=request('POST',HOST+'/auth-token',data={'username':'intbrainlab','password':'international'})
+                Source._public_token=auth.json()['token']
+        self.headers={'Authorization':'Token '+Source._public_token,'Accept':'application/json'}
 
     def catalogue(self,eid):
         cache=self.cache/(eid+'.json')

@@ -53,6 +53,8 @@ def run(args,root,inv,parent,log,stage):
         data=pd.concat(tables,ignore_index=True)
         data.to_csv(summary/'mouse_power.csv',index=False);analyze(data[data.genotype.isin(GROUPS)],summary)
     (parent/'latest_summary.txt').write_text(summary.name)
+    import qc_summary
+    stage(summary,'behavior_reference_qc',lambda o:qc_summary.summarize(parent,o),log,'motor cohort')
     from cohort import summarize
     summarize(parent,root,args.cache,min(args.jobs,3))
     return parent

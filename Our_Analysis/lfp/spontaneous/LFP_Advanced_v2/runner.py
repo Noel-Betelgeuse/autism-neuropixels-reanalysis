@@ -161,6 +161,9 @@ def full(args):
         stats=insertion.groupby(['subject','genotype']+KEY,as_index=False).value.median()
         stats.to_csv(summary/'animal_metrics.csv.gz',index=False)
         analyze(stats,summary)
+    if products:
+        from qc_summary import summarize
+        stage(summary,'behavior_reference_qc',lambda o:summarize(run,o),log,'cohort')
     from report import write_report
     write_report(summary,hist,flow,chosen,args.scope)
     (run/'latest_summary.txt').write_text(summary.name)
