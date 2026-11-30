@@ -1,0 +1,2611 @@
+unit,region,site,band,bin,count
+53,MRN,MRN,Theta,0,9
+53,MRN,MRN,Theta,1,8
+53,MRN,MRN,Theta,2,12
+53,MRN,MRN,Theta,3,14
+53,MRN,MRN,Theta,4,8
+53,MRN,MRN,Theta,5,9
+53,MRN,MRN,Theta,6,16
+53,MRN,MRN,Theta,7,7
+53,MRN,MRN,Theta,8,15
+53,MRN,MRN,Theta,9,14
+53,MRN,MRN,Theta,10,6
+53,MRN,MRN,Theta,11,14
+53,MRN,MRN,Theta,12,6
+53,MRN,MRN,Theta,13,8
+53,MRN,MRN,Theta,14,14
+53,MRN,MRN,Theta,15,6
+53,MRN,MRN,Theta,16,12
+53,MRN,MRN,Theta,17,15
+53,MRN,MRN,Alpha-like,0,12
+53,MRN,MRN,Alpha-like,1,8
+53,MRN,MRN,Alpha-like,2,8
+53,MRN,MRN,Alpha-like,3,16
+53,MRN,MRN,Alpha-like,4,15
+53,MRN,MRN,Alpha-like,5,15
+53,MRN,MRN,Alpha-like,6,12
+53,MRN,MRN,Alpha-like,7,9
+53,MRN,MRN,Alpha-like,8,16
+53,MRN,MRN,Alpha-like,9,15
+53,MRN,MRN,Alpha-like,10,16
+53,MRN,MRN,Alpha-like,11,14
+53,MRN,MRN,Alpha-like,12,9
+53,MRN,MRN,Alpha-like,13,16
+53,MRN,MRN,Alpha-like,14,8
+53,MRN,MRN,Alpha-like,15,13
+53,MRN,MRN,Alpha-like,16,11
+53,MRN,MRN,Alpha-like,17,11
+53,MRN,MRN,Beta,0,14
+53,MRN,MRN,Beta,1,8
+53,MRN,MRN,Beta,2,12
+53,MRN,MRN,Beta,3,13
+53,MRN,MRN,Beta,4,13
+53,MRN,MRN,Beta,5,19
+53,MRN,MRN,Beta,6,13
+53,MRN,MRN,Beta,7,13
+53,MRN,MRN,Beta,8,13
+53,MRN,MRN,Beta,9,14
+53,MRN,MRN,Beta,10,18
+53,MRN,MRN,Beta,11,10
+53,MRN,MRN,Beta,12,11
+53,MRN,MRN,Beta,13,15
+53,MRN,MRN,Beta,14,13
+53,MRN,MRN,Beta,15,11
+53,MRN,MRN,Beta,16,12
+53,MRN,MRN,Beta,17,12
+53,MRN,MRN,Low gamma,0,11
+53,MRN,MRN,Low gamma,1,12
+53,MRN,MRN,Low gamma,2,18
+53,MRN,MRN,Low gamma,3,14
+53,MRN,MRN,Low gamma,4,17
+53,MRN,MRN,Low gamma,5,9
+53,MRN,MRN,Low gamma,6,8
+53,MRN,MRN,Low gamma,7,19
+53,MRN,MRN,Low gamma,8,16
+53,MRN,MRN,Low gamma,9,16
+53,MRN,MRN,Low gamma,10,8
+53,MRN,MRN,Low gamma,11,14
+53,MRN,MRN,Low gamma,12,9
+53,MRN,MRN,Low gamma,13,8
+53,MRN,MRN,Low gamma,14,16
+53,MRN,MRN,Low gamma,15,15
+53,MRN,MRN,Low gamma,16,21
+53,MRN,MRN,Low gamma,17,14
+53,MRN,MRN,High gamma,0,14
+53,MRN,MRN,High gamma,1,14
+53,MRN,MRN,High gamma,2,11
+53,MRN,MRN,High gamma,3,10
+53,MRN,MRN,High gamma,4,14
+53,MRN,MRN,High gamma,5,14
+53,MRN,MRN,High gamma,6,11
+53,MRN,MRN,High gamma,7,13
+53,MRN,MRN,High gamma,8,14
+53,MRN,MRN,High gamma,9,16
+53,MRN,MRN,High gamma,10,10
+53,MRN,MRN,High gamma,11,24
+53,MRN,MRN,High gamma,12,16
+53,MRN,MRN,High gamma,13,9
+53,MRN,MRN,High gamma,14,12
+53,MRN,MRN,High gamma,15,17
+53,MRN,MRN,High gamma,16,16
+53,MRN,MRN,High gamma,17,15
+68,MRN,MRN,Theta,0,83
+68,MRN,MRN,Theta,1,89
+68,MRN,MRN,Theta,2,77
+68,MRN,MRN,Theta,3,92
+68,MRN,MRN,Theta,4,89
+68,MRN,MRN,Theta,5,72
+68,MRN,MRN,Theta,6,89
+68,MRN,MRN,Theta,7,90
+68,MRN,MRN,Theta,8,77
+68,MRN,MRN,Theta,9,90
+68,MRN,MRN,Theta,10,69
+68,MRN,MRN,Theta,11,90
+68,MRN,MRN,Theta,12,67
+68,MRN,MRN,Theta,13,99
+68,MRN,MRN,Theta,14,80
+68,MRN,MRN,Theta,15,87
+68,MRN,MRN,Theta,16,77
+68,MRN,MRN,Theta,17,83
+68,MRN,MRN,Alpha-like,0,101
+68,MRN,MRN,Alpha-like,1,96
+68,MRN,MRN,Alpha-like,2,106
+68,MRN,MRN,Alpha-like,3,89
+68,MRN,MRN,Alpha-like,4,98
+68,MRN,MRN,Alpha-like,5,93
+68,MRN,MRN,Alpha-like,6,91
+68,MRN,MRN,Alpha-like,7,100
+68,MRN,MRN,Alpha-like,8,105
+68,MRN,MRN,Alpha-like,9,93
+68,MRN,MRN,Alpha-like,10,116
+68,MRN,MRN,Alpha-like,11,101
+68,MRN,MRN,Alpha-like,12,101
+68,MRN,MRN,Alpha-like,13,92
+68,MRN,MRN,Alpha-like,14,96
+68,MRN,MRN,Alpha-like,15,91
+68,MRN,MRN,Alpha-like,16,106
+68,MRN,MRN,Alpha-like,17,74
+68,MRN,MRN,Beta,0,116
+68,MRN,MRN,Beta,1,93
+68,MRN,MRN,Beta,2,110
+68,MRN,MRN,Beta,3,89
+68,MRN,MRN,Beta,4,107
+68,MRN,MRN,Beta,5,119
+68,MRN,MRN,Beta,6,99
+68,MRN,MRN,Beta,7,106
+68,MRN,MRN,Beta,8,84
+68,MRN,MRN,Beta,9,101
+68,MRN,MRN,Beta,10,93
+68,MRN,MRN,Beta,11,95
+68,MRN,MRN,Beta,12,113
+68,MRN,MRN,Beta,13,113
+68,MRN,MRN,Beta,14,98
+68,MRN,MRN,Beta,15,89
+68,MRN,MRN,Beta,16,90
+68,MRN,MRN,Beta,17,117
+68,MRN,MRN,Low gamma,0,122
+68,MRN,MRN,Low gamma,1,116
+68,MRN,MRN,Low gamma,2,139
+68,MRN,MRN,Low gamma,3,123
+68,MRN,MRN,Low gamma,4,117
+68,MRN,MRN,Low gamma,5,110
+68,MRN,MRN,Low gamma,6,100
+68,MRN,MRN,Low gamma,7,109
+68,MRN,MRN,Low gamma,8,89
+68,MRN,MRN,Low gamma,9,95
+68,MRN,MRN,Low gamma,10,96
+68,MRN,MRN,Low gamma,11,96
+68,MRN,MRN,Low gamma,12,100
+68,MRN,MRN,Low gamma,13,94
+68,MRN,MRN,Low gamma,14,96
+68,MRN,MRN,Low gamma,15,107
+68,MRN,MRN,Low gamma,16,113
+68,MRN,MRN,Low gamma,17,110
+68,MRN,MRN,High gamma,0,134
+68,MRN,MRN,High gamma,1,130
+68,MRN,MRN,High gamma,2,108
+68,MRN,MRN,High gamma,3,108
+68,MRN,MRN,High gamma,4,99
+68,MRN,MRN,High gamma,5,100
+68,MRN,MRN,High gamma,6,87
+68,MRN,MRN,High gamma,7,68
+68,MRN,MRN,High gamma,8,94
+68,MRN,MRN,High gamma,9,83
+68,MRN,MRN,High gamma,10,95
+68,MRN,MRN,High gamma,11,101
+68,MRN,MRN,High gamma,12,114
+68,MRN,MRN,High gamma,13,124
+68,MRN,MRN,High gamma,14,120
+68,MRN,MRN,High gamma,15,134
+68,MRN,MRN,High gamma,16,127
+68,MRN,MRN,High gamma,17,142
+71,MRN,MRN,Theta,0,7
+71,MRN,MRN,Theta,1,5
+71,MRN,MRN,Theta,2,6
+71,MRN,MRN,Theta,3,3
+71,MRN,MRN,Theta,4,6
+71,MRN,MRN,Theta,5,6
+71,MRN,MRN,Theta,6,2
+71,MRN,MRN,Theta,7,7
+71,MRN,MRN,Theta,8,10
+71,MRN,MRN,Theta,9,8
+71,MRN,MRN,Theta,10,10
+71,MRN,MRN,Theta,11,5
+71,MRN,MRN,Theta,12,2
+71,MRN,MRN,Theta,13,9
+71,MRN,MRN,Theta,14,7
+71,MRN,MRN,Theta,15,7
+71,MRN,MRN,Theta,16,12
+71,MRN,MRN,Theta,17,3
+71,MRN,MRN,Alpha-like,0,6
+71,MRN,MRN,Alpha-like,1,7
+71,MRN,MRN,Alpha-like,2,13
+71,MRN,MRN,Alpha-like,3,5
+71,MRN,MRN,Alpha-like,4,8
+71,MRN,MRN,Alpha-like,5,11
+71,MRN,MRN,Alpha-like,6,9
+71,MRN,MRN,Alpha-like,7,9
+71,MRN,MRN,Alpha-like,8,3
+71,MRN,MRN,Alpha-like,9,13
+71,MRN,MRN,Alpha-like,10,3
+71,MRN,MRN,Alpha-like,11,14
+71,MRN,MRN,Alpha-like,12,8
+71,MRN,MRN,Alpha-like,13,6
+71,MRN,MRN,Alpha-like,14,8
+71,MRN,MRN,Alpha-like,15,9
+71,MRN,MRN,Alpha-like,16,8
+71,MRN,MRN,Alpha-like,17,2
+71,MRN,MRN,Beta,0,8
+71,MRN,MRN,Beta,1,10
+71,MRN,MRN,Beta,2,10
+71,MRN,MRN,Beta,3,8
+71,MRN,MRN,Beta,4,5
+71,MRN,MRN,Beta,5,8
+71,MRN,MRN,Beta,6,5
+71,MRN,MRN,Beta,7,10
+71,MRN,MRN,Beta,8,4
+71,MRN,MRN,Beta,9,6
+71,MRN,MRN,Beta,10,11
+71,MRN,MRN,Beta,11,7
+71,MRN,MRN,Beta,12,12
+71,MRN,MRN,Beta,13,10
+71,MRN,MRN,Beta,14,7
+71,MRN,MRN,Beta,15,15
+71,MRN,MRN,Beta,16,4
+71,MRN,MRN,Beta,17,8
+71,MRN,MRN,Low gamma,0,11
+71,MRN,MRN,Low gamma,1,9
+71,MRN,MRN,Low gamma,2,9
+71,MRN,MRN,Low gamma,3,7
+71,MRN,MRN,Low gamma,4,11
+71,MRN,MRN,Low gamma,5,5
+71,MRN,MRN,Low gamma,6,11
+71,MRN,MRN,Low gamma,7,9
+71,MRN,MRN,Low gamma,8,8
+71,MRN,MRN,Low gamma,9,5
+71,MRN,MRN,Low gamma,10,7
+71,MRN,MRN,Low gamma,11,12
+71,MRN,MRN,Low gamma,12,12
+71,MRN,MRN,Low gamma,13,7
+71,MRN,MRN,Low gamma,14,9
+71,MRN,MRN,Low gamma,15,9
+71,MRN,MRN,Low gamma,16,10
+71,MRN,MRN,Low gamma,17,6
+71,MRN,MRN,High gamma,0,6
+71,MRN,MRN,High gamma,1,9
+71,MRN,MRN,High gamma,2,3
+71,MRN,MRN,High gamma,3,9
+71,MRN,MRN,High gamma,4,9
+71,MRN,MRN,High gamma,5,10
+71,MRN,MRN,High gamma,6,9
+71,MRN,MRN,High gamma,7,12
+71,MRN,MRN,High gamma,8,8
+71,MRN,MRN,High gamma,9,10
+71,MRN,MRN,High gamma,10,10
+71,MRN,MRN,High gamma,11,11
+71,MRN,MRN,High gamma,12,10
+71,MRN,MRN,High gamma,13,9
+71,MRN,MRN,High gamma,14,10
+71,MRN,MRN,High gamma,15,10
+71,MRN,MRN,High gamma,16,9
+71,MRN,MRN,High gamma,17,8
+82,MRN,MRN,Theta,0,16
+82,MRN,MRN,Theta,1,22
+82,MRN,MRN,Theta,2,22
+82,MRN,MRN,Theta,3,24
+82,MRN,MRN,Theta,4,21
+82,MRN,MRN,Theta,5,25
+82,MRN,MRN,Theta,6,27
+82,MRN,MRN,Theta,7,21
+82,MRN,MRN,Theta,8,17
+82,MRN,MRN,Theta,9,24
+82,MRN,MRN,Theta,10,21
+82,MRN,MRN,Theta,11,28
+82,MRN,MRN,Theta,12,26
+82,MRN,MRN,Theta,13,16
+82,MRN,MRN,Theta,14,25
+82,MRN,MRN,Theta,15,23
+82,MRN,MRN,Theta,16,23
+82,MRN,MRN,Theta,17,25
+82,MRN,MRN,Alpha-like,0,31
+82,MRN,MRN,Alpha-like,1,23
+82,MRN,MRN,Alpha-like,2,30
+82,MRN,MRN,Alpha-like,3,26
+82,MRN,MRN,Alpha-like,4,25
+82,MRN,MRN,Alpha-like,5,37
+82,MRN,MRN,Alpha-like,6,18
+82,MRN,MRN,Alpha-like,7,35
+82,MRN,MRN,Alpha-like,8,19
+82,MRN,MRN,Alpha-like,9,28
+82,MRN,MRN,Alpha-like,10,21
+82,MRN,MRN,Alpha-like,11,19
+82,MRN,MRN,Alpha-like,12,24
+82,MRN,MRN,Alpha-like,13,26
+82,MRN,MRN,Alpha-like,14,24
+82,MRN,MRN,Alpha-like,15,28
+82,MRN,MRN,Alpha-like,16,30
+82,MRN,MRN,Alpha-like,17,25
+82,MRN,MRN,Beta,0,28
+82,MRN,MRN,Beta,1,28
+82,MRN,MRN,Beta,2,31
+82,MRN,MRN,Beta,3,24
+82,MRN,MRN,Beta,4,24
+82,MRN,MRN,Beta,5,23
+82,MRN,MRN,Beta,6,24
+82,MRN,MRN,Beta,7,25
+82,MRN,MRN,Beta,8,32
+82,MRN,MRN,Beta,9,31
+82,MRN,MRN,Beta,10,25
+82,MRN,MRN,Beta,11,26
+82,MRN,MRN,Beta,12,33
+82,MRN,MRN,Beta,13,24
+82,MRN,MRN,Beta,14,29
+82,MRN,MRN,Beta,15,30
+82,MRN,MRN,Beta,16,27
+82,MRN,MRN,Beta,17,29
+82,MRN,MRN,Low gamma,0,25
+82,MRN,MRN,Low gamma,1,33
+82,MRN,MRN,Low gamma,2,25
+82,MRN,MRN,Low gamma,3,26
+82,MRN,MRN,Low gamma,4,36
+82,MRN,MRN,Low gamma,5,30
+82,MRN,MRN,Low gamma,6,29
+82,MRN,MRN,Low gamma,7,29
+82,MRN,MRN,Low gamma,8,29
+82,MRN,MRN,Low gamma,9,24
+82,MRN,MRN,Low gamma,10,27
+82,MRN,MRN,Low gamma,11,25
+82,MRN,MRN,Low gamma,12,27
+82,MRN,MRN,Low gamma,13,28
+82,MRN,MRN,Low gamma,14,27
+82,MRN,MRN,Low gamma,15,34
+82,MRN,MRN,Low gamma,16,29
+82,MRN,MRN,Low gamma,17,32
+82,MRN,MRN,High gamma,0,31
+82,MRN,MRN,High gamma,1,31
+82,MRN,MRN,High gamma,2,34
+82,MRN,MRN,High gamma,3,34
+82,MRN,MRN,High gamma,4,24
+82,MRN,MRN,High gamma,5,24
+82,MRN,MRN,High gamma,6,31
+82,MRN,MRN,High gamma,7,35
+82,MRN,MRN,High gamma,8,17
+82,MRN,MRN,High gamma,9,26
+82,MRN,MRN,High gamma,10,26
+82,MRN,MRN,High gamma,11,23
+82,MRN,MRN,High gamma,12,25
+82,MRN,MRN,High gamma,13,30
+82,MRN,MRN,High gamma,14,32
+82,MRN,MRN,High gamma,15,38
+82,MRN,MRN,High gamma,16,30
+82,MRN,MRN,High gamma,17,35
+91,MRN,MRN,Theta,0,0
+91,MRN,MRN,Theta,1,2
+91,MRN,MRN,Theta,2,2
+91,MRN,MRN,Theta,3,2
+91,MRN,MRN,Theta,4,0
+91,MRN,MRN,Theta,5,1
+91,MRN,MRN,Theta,6,2
+91,MRN,MRN,Theta,7,4
+91,MRN,MRN,Theta,8,1
+91,MRN,MRN,Theta,9,2
+91,MRN,MRN,Theta,10,5
+91,MRN,MRN,Theta,11,4
+91,MRN,MRN,Theta,12,1
+91,MRN,MRN,Theta,13,3
+91,MRN,MRN,Theta,14,2
+91,MRN,MRN,Theta,15,3
+91,MRN,MRN,Theta,16,0
+91,MRN,MRN,Theta,17,2
+91,MRN,MRN,Alpha-like,0,2
+91,MRN,MRN,Alpha-like,1,2
+91,MRN,MRN,Alpha-like,2,1
+91,MRN,MRN,Alpha-like,3,4
+91,MRN,MRN,Alpha-like,4,1
+91,MRN,MRN,Alpha-like,5,3
+91,MRN,MRN,Alpha-like,6,0
+91,MRN,MRN,Alpha-like,7,2
+91,MRN,MRN,Alpha-like,8,2
+91,MRN,MRN,Alpha-like,9,2
+91,MRN,MRN,Alpha-like,10,4
+91,MRN,MRN,Alpha-like,11,3
+91,MRN,MRN,Alpha-like,12,1
+91,MRN,MRN,Alpha-like,13,5
+91,MRN,MRN,Alpha-like,14,1
+91,MRN,MRN,Alpha-like,15,1
+91,MRN,MRN,Alpha-like,16,1
+91,MRN,MRN,Alpha-like,17,5
+91,MRN,MRN,Beta,0,2
+91,MRN,MRN,Beta,1,5
+91,MRN,MRN,Beta,2,1
+91,MRN,MRN,Beta,3,4
+91,MRN,MRN,Beta,4,1
+91,MRN,MRN,Beta,5,0
+91,MRN,MRN,Beta,6,2
+91,MRN,MRN,Beta,7,6
+91,MRN,MRN,Beta,8,2
+91,MRN,MRN,Beta,9,1
+91,MRN,MRN,Beta,10,6
+91,MRN,MRN,Beta,11,1
+91,MRN,MRN,Beta,12,2
+91,MRN,MRN,Beta,13,2
+91,MRN,MRN,Beta,14,0
+91,MRN,MRN,Beta,15,2
+91,MRN,MRN,Beta,16,1
+91,MRN,MRN,Beta,17,3
+91,MRN,MRN,Low gamma,0,0
+91,MRN,MRN,Low gamma,1,1
+91,MRN,MRN,Low gamma,2,2
+91,MRN,MRN,Low gamma,3,2
+91,MRN,MRN,Low gamma,4,0
+91,MRN,MRN,Low gamma,5,5
+91,MRN,MRN,Low gamma,6,2
+91,MRN,MRN,Low gamma,7,3
+91,MRN,MRN,Low gamma,8,1
+91,MRN,MRN,Low gamma,9,2
+91,MRN,MRN,Low gamma,10,6
+91,MRN,MRN,Low gamma,11,4
+91,MRN,MRN,Low gamma,12,1
+91,MRN,MRN,Low gamma,13,2
+91,MRN,MRN,Low gamma,14,5
+91,MRN,MRN,Low gamma,15,0
+91,MRN,MRN,Low gamma,16,3
+91,MRN,MRN,Low gamma,17,2
+91,MRN,MRN,High gamma,0,2
+91,MRN,MRN,High gamma,1,4
+91,MRN,MRN,High gamma,2,5
+91,MRN,MRN,High gamma,3,2
+91,MRN,MRN,High gamma,4,1
+91,MRN,MRN,High gamma,5,4
+91,MRN,MRN,High gamma,6,2
+91,MRN,MRN,High gamma,7,2
+91,MRN,MRN,High gamma,8,4
+91,MRN,MRN,High gamma,9,5
+91,MRN,MRN,High gamma,10,1
+91,MRN,MRN,High gamma,11,0
+91,MRN,MRN,High gamma,12,2
+91,MRN,MRN,High gamma,13,2
+91,MRN,MRN,High gamma,14,0
+91,MRN,MRN,High gamma,15,2
+91,MRN,MRN,High gamma,16,3
+91,MRN,MRN,High gamma,17,2
+100,MRN,MRN,Theta,0,75
+100,MRN,MRN,Theta,1,81
+100,MRN,MRN,Theta,2,82
+100,MRN,MRN,Theta,3,83
+100,MRN,MRN,Theta,4,80
+100,MRN,MRN,Theta,5,81
+100,MRN,MRN,Theta,6,69
+100,MRN,MRN,Theta,7,77
+100,MRN,MRN,Theta,8,78
+100,MRN,MRN,Theta,9,81
+100,MRN,MRN,Theta,10,76
+100,MRN,MRN,Theta,11,78
+100,MRN,MRN,Theta,12,88
+100,MRN,MRN,Theta,13,84
+100,MRN,MRN,Theta,14,78
+100,MRN,MRN,Theta,15,81
+100,MRN,MRN,Theta,16,73
+100,MRN,MRN,Theta,17,78
+100,MRN,MRN,Alpha-like,0,75
+100,MRN,MRN,Alpha-like,1,96
+100,MRN,MRN,Alpha-like,2,92
+100,MRN,MRN,Alpha-like,3,78
+100,MRN,MRN,Alpha-like,4,99
+100,MRN,MRN,Alpha-like,5,103
+100,MRN,MRN,Alpha-like,6,93
+100,MRN,MRN,Alpha-like,7,88
+100,MRN,MRN,Alpha-like,8,96
+100,MRN,MRN,Alpha-like,9,91
+100,MRN,MRN,Alpha-like,10,101
+100,MRN,MRN,Alpha-like,11,106
+100,MRN,MRN,Alpha-like,12,81
+100,MRN,MRN,Alpha-like,13,95
+100,MRN,MRN,Alpha-like,14,86
+100,MRN,MRN,Alpha-like,15,94
+100,MRN,MRN,Alpha-like,16,78
+100,MRN,MRN,Alpha-like,17,103
+100,MRN,MRN,Beta,0,85
+100,MRN,MRN,Beta,1,86
+100,MRN,MRN,Beta,2,94
+100,MRN,MRN,Beta,3,102
+100,MRN,MRN,Beta,4,94
+100,MRN,MRN,Beta,5,94
+100,MRN,MRN,Beta,6,104
+100,MRN,MRN,Beta,7,96
+100,MRN,MRN,Beta,8,99
+100,MRN,MRN,Beta,9,95
+100,MRN,MRN,Beta,10,107
+100,MRN,MRN,Beta,11,76
+100,MRN,MRN,Beta,12,103
+100,MRN,MRN,Beta,13,110
+100,MRN,MRN,Beta,14,79
+100,MRN,MRN,Beta,15,106
+100,MRN,MRN,Beta,16,93
+100,MRN,MRN,Beta,17,109
+100,MRN,MRN,Low gamma,0,99
+100,MRN,MRN,Low gamma,1,95
+100,MRN,MRN,Low gamma,2,116
+100,MRN,MRN,Low gamma,3,113
+100,MRN,MRN,Low gamma,4,95
+100,MRN,MRN,Low gamma,5,84
+100,MRN,MRN,Low gamma,6,102
+100,MRN,MRN,Low gamma,7,99
+100,MRN,MRN,Low gamma,8,114
+100,MRN,MRN,Low gamma,9,114
+100,MRN,MRN,Low gamma,10,98
+100,MRN,MRN,Low gamma,11,110
+100,MRN,MRN,Low gamma,12,106
+100,MRN,MRN,Low gamma,13,84
+100,MRN,MRN,Low gamma,14,99
+100,MRN,MRN,Low gamma,15,90
+100,MRN,MRN,Low gamma,16,102
+100,MRN,MRN,Low gamma,17,109
+100,MRN,MRN,High gamma,0,101
+100,MRN,MRN,High gamma,1,103
+100,MRN,MRN,High gamma,2,103
+100,MRN,MRN,High gamma,3,101
+100,MRN,MRN,High gamma,4,118
+100,MRN,MRN,High gamma,5,129
+100,MRN,MRN,High gamma,6,97
+100,MRN,MRN,High gamma,7,110
+100,MRN,MRN,High gamma,8,94
+100,MRN,MRN,High gamma,9,95
+100,MRN,MRN,High gamma,10,103
+100,MRN,MRN,High gamma,11,110
+100,MRN,MRN,High gamma,12,104
+100,MRN,MRN,High gamma,13,110
+100,MRN,MRN,High gamma,14,94
+100,MRN,MRN,High gamma,15,102
+100,MRN,MRN,High gamma,16,95
+100,MRN,MRN,High gamma,17,99
+102,MRN,MRN,Theta,0,10
+102,MRN,MRN,Theta,1,9
+102,MRN,MRN,Theta,2,12
+102,MRN,MRN,Theta,3,10
+102,MRN,MRN,Theta,4,6
+102,MRN,MRN,Theta,5,4
+102,MRN,MRN,Theta,6,10
+102,MRN,MRN,Theta,7,13
+102,MRN,MRN,Theta,8,6
+102,MRN,MRN,Theta,9,16
+102,MRN,MRN,Theta,10,14
+102,MRN,MRN,Theta,11,19
+102,MRN,MRN,Theta,12,17
+102,MRN,MRN,Theta,13,13
+102,MRN,MRN,Theta,14,7
+102,MRN,MRN,Theta,15,11
+102,MRN,MRN,Theta,16,10
+102,MRN,MRN,Theta,17,11
+102,MRN,MRN,Alpha-like,0,15
+102,MRN,MRN,Alpha-like,1,6
+102,MRN,MRN,Alpha-like,2,8
+102,MRN,MRN,Alpha-like,3,5
+102,MRN,MRN,Alpha-like,4,14
+102,MRN,MRN,Alpha-like,5,7
+102,MRN,MRN,Alpha-like,6,16
+102,MRN,MRN,Alpha-like,7,21
+102,MRN,MRN,Alpha-like,8,15
+102,MRN,MRN,Alpha-like,9,11
+102,MRN,MRN,Alpha-like,10,12
+102,MRN,MRN,Alpha-like,11,14
+102,MRN,MRN,Alpha-like,12,16
+102,MRN,MRN,Alpha-like,13,12
+102,MRN,MRN,Alpha-like,14,16
+102,MRN,MRN,Alpha-like,15,10
+102,MRN,MRN,Alpha-like,16,12
+102,MRN,MRN,Alpha-like,17,11
+102,MRN,MRN,Beta,0,13
+102,MRN,MRN,Beta,1,11
+102,MRN,MRN,Beta,2,8
+102,MRN,MRN,Beta,3,14
+102,MRN,MRN,Beta,4,9
+102,MRN,MRN,Beta,5,17
+102,MRN,MRN,Beta,6,11
+102,MRN,MRN,Beta,7,16
+102,MRN,MRN,Beta,8,11
+102,MRN,MRN,Beta,9,16
+102,MRN,MRN,Beta,10,13
+102,MRN,MRN,Beta,11,17
+102,MRN,MRN,Beta,12,15
+102,MRN,MRN,Beta,13,9
+102,MRN,MRN,Beta,14,9
+102,MRN,MRN,Beta,15,13
+102,MRN,MRN,Beta,16,8
+102,MRN,MRN,Beta,17,18
+102,MRN,MRN,Low gamma,0,12
+102,MRN,MRN,Low gamma,1,8
+102,MRN,MRN,Low gamma,2,19
+102,MRN,MRN,Low gamma,3,13
+102,MRN,MRN,Low gamma,4,15
+102,MRN,MRN,Low gamma,5,14
+102,MRN,MRN,Low gamma,6,17
+102,MRN,MRN,Low gamma,7,13
+102,MRN,MRN,Low gamma,8,17
+102,MRN,MRN,Low gamma,9,14
+102,MRN,MRN,Low gamma,10,13
+102,MRN,MRN,Low gamma,11,7
+102,MRN,MRN,Low gamma,12,10
+102,MRN,MRN,Low gamma,13,11
+102,MRN,MRN,Low gamma,14,13
+102,MRN,MRN,Low gamma,15,13
+102,MRN,MRN,Low gamma,16,14
+102,MRN,MRN,Low gamma,17,12
+102,MRN,MRN,High gamma,0,18
+102,MRN,MRN,High gamma,1,10
+102,MRN,MRN,High gamma,2,10
+102,MRN,MRN,High gamma,3,14
+102,MRN,MRN,High gamma,4,17
+102,MRN,MRN,High gamma,5,14
+102,MRN,MRN,High gamma,6,11
+102,MRN,MRN,High gamma,7,15
+102,MRN,MRN,High gamma,8,8
+102,MRN,MRN,High gamma,9,10
+102,MRN,MRN,High gamma,10,13
+102,MRN,MRN,High gamma,11,13
+102,MRN,MRN,High gamma,12,17
+102,MRN,MRN,High gamma,13,14
+102,MRN,MRN,High gamma,14,13
+102,MRN,MRN,High gamma,15,14
+102,MRN,MRN,High gamma,16,13
+102,MRN,MRN,High gamma,17,22
+104,MRN,MRN,Theta,0,10
+104,MRN,MRN,Theta,1,8
+104,MRN,MRN,Theta,2,3
+104,MRN,MRN,Theta,3,7
+104,MRN,MRN,Theta,4,1
+104,MRN,MRN,Theta,5,2
+104,MRN,MRN,Theta,6,3
+104,MRN,MRN,Theta,7,4
+104,MRN,MRN,Theta,8,5
+104,MRN,MRN,Theta,9,2
+104,MRN,MRN,Theta,10,3
+104,MRN,MRN,Theta,11,6
+104,MRN,MRN,Theta,12,10
+104,MRN,MRN,Theta,13,3
+104,MRN,MRN,Theta,14,5
+104,MRN,MRN,Theta,15,5
+104,MRN,MRN,Theta,16,8
+104,MRN,MRN,Theta,17,3
+104,MRN,MRN,Alpha-like,0,9
+104,MRN,MRN,Alpha-like,1,4
+104,MRN,MRN,Alpha-like,2,4
+104,MRN,MRN,Alpha-like,3,1
+104,MRN,MRN,Alpha-like,4,4
+104,MRN,MRN,Alpha-like,5,7
+104,MRN,MRN,Alpha-like,6,7
+104,MRN,MRN,Alpha-like,7,5
+104,MRN,MRN,Alpha-like,8,7
+104,MRN,MRN,Alpha-like,9,7
+104,MRN,MRN,Alpha-like,10,2
+104,MRN,MRN,Alpha-like,11,4
+104,MRN,MRN,Alpha-like,12,9
+104,MRN,MRN,Alpha-like,13,7
+104,MRN,MRN,Alpha-like,14,4
+104,MRN,MRN,Alpha-like,15,8
+104,MRN,MRN,Alpha-like,16,4
+104,MRN,MRN,Alpha-like,17,2
+104,MRN,MRN,Beta,0,6
+104,MRN,MRN,Beta,1,7
+104,MRN,MRN,Beta,2,5
+104,MRN,MRN,Beta,3,3
+104,MRN,MRN,Beta,4,6
+104,MRN,MRN,Beta,5,5
+104,MRN,MRN,Beta,6,7
+104,MRN,MRN,Beta,7,7
+104,MRN,MRN,Beta,8,6
+104,MRN,MRN,Beta,9,4
+104,MRN,MRN,Beta,10,5
+104,MRN,MRN,Beta,11,10
+104,MRN,MRN,Beta,12,6
+104,MRN,MRN,Beta,13,5
+104,MRN,MRN,Beta,14,5
+104,MRN,MRN,Beta,15,3
+104,MRN,MRN,Beta,16,6
+104,MRN,MRN,Beta,17,7
+104,MRN,MRN,Low gamma,0,8
+104,MRN,MRN,Low gamma,1,3
+104,MRN,MRN,Low gamma,2,9
+104,MRN,MRN,Low gamma,3,4
+104,MRN,MRN,Low gamma,4,7
+104,MRN,MRN,Low gamma,5,6
+104,MRN,MRN,Low gamma,6,9
+104,MRN,MRN,Low gamma,7,5
+104,MRN,MRN,Low gamma,8,5
+104,MRN,MRN,Low gamma,9,6
+104,MRN,MRN,Low gamma,10,7
+104,MRN,MRN,Low gamma,11,5
+104,MRN,MRN,Low gamma,12,9
+104,MRN,MRN,Low gamma,13,5
+104,MRN,MRN,Low gamma,14,7
+104,MRN,MRN,Low gamma,15,6
+104,MRN,MRN,Low gamma,16,7
+104,MRN,MRN,Low gamma,17,7
+104,MRN,MRN,High gamma,0,6
+104,MRN,MRN,High gamma,1,6
+104,MRN,MRN,High gamma,2,3
+104,MRN,MRN,High gamma,3,3
+104,MRN,MRN,High gamma,4,7
+104,MRN,MRN,High gamma,5,7
+104,MRN,MRN,High gamma,6,6
+104,MRN,MRN,High gamma,7,10
+104,MRN,MRN,High gamma,8,4
+104,MRN,MRN,High gamma,9,8
+104,MRN,MRN,High gamma,10,6
+104,MRN,MRN,High gamma,11,9
+104,MRN,MRN,High gamma,12,2
+104,MRN,MRN,High gamma,13,6
+104,MRN,MRN,High gamma,14,5
+104,MRN,MRN,High gamma,15,8
+104,MRN,MRN,High gamma,16,12
+104,MRN,MRN,High gamma,17,7
+107,MRN,MRN,Theta,0,35
+107,MRN,MRN,Theta,1,29
+107,MRN,MRN,Theta,2,23
+107,MRN,MRN,Theta,3,30
+107,MRN,MRN,Theta,4,25
+107,MRN,MRN,Theta,5,29
+107,MRN,MRN,Theta,6,32
+107,MRN,MRN,Theta,7,37
+107,MRN,MRN,Theta,8,32
+107,MRN,MRN,Theta,9,40
+107,MRN,MRN,Theta,10,33
+107,MRN,MRN,Theta,11,24
+107,MRN,MRN,Theta,12,36
+107,MRN,MRN,Theta,13,31
+107,MRN,MRN,Theta,14,36
+107,MRN,MRN,Theta,15,24
+107,MRN,MRN,Theta,16,30
+107,MRN,MRN,Theta,17,31
+107,MRN,MRN,Alpha-like,0,27
+107,MRN,MRN,Alpha-like,1,35
+107,MRN,MRN,Alpha-like,2,27
+107,MRN,MRN,Alpha-like,3,37
+107,MRN,MRN,Alpha-like,4,36
+107,MRN,MRN,Alpha-like,5,43
+107,MRN,MRN,Alpha-like,6,37
+107,MRN,MRN,Alpha-like,7,37
+107,MRN,MRN,Alpha-like,8,42
+107,MRN,MRN,Alpha-like,9,36
+107,MRN,MRN,Alpha-like,10,36
+107,MRN,MRN,Alpha-like,11,45
+107,MRN,MRN,Alpha-like,12,40
+107,MRN,MRN,Alpha-like,13,43
+107,MRN,MRN,Alpha-like,14,34
+107,MRN,MRN,Alpha-like,15,34
+107,MRN,MRN,Alpha-like,16,38
+107,MRN,MRN,Alpha-like,17,41
+107,MRN,MRN,Beta,0,29
+107,MRN,MRN,Beta,1,33
+107,MRN,MRN,Beta,2,44
+107,MRN,MRN,Beta,3,40
+107,MRN,MRN,Beta,4,45
+107,MRN,MRN,Beta,5,46
+107,MRN,MRN,Beta,6,41
+107,MRN,MRN,Beta,7,43
+107,MRN,MRN,Beta,8,43
+107,MRN,MRN,Beta,9,42
+107,MRN,MRN,Beta,10,34
+107,MRN,MRN,Beta,11,37
+107,MRN,MRN,Beta,12,36
+107,MRN,MRN,Beta,13,44
+107,MRN,MRN,Beta,14,37
+107,MRN,MRN,Beta,15,34
+107,MRN,MRN,Beta,16,35
+107,MRN,MRN,Beta,17,45
+107,MRN,MRN,Low gamma,0,47
+107,MRN,MRN,Low gamma,1,36
+107,MRN,MRN,Low gamma,2,47
+107,MRN,MRN,Low gamma,3,48
+107,MRN,MRN,Low gamma,4,37
+107,MRN,MRN,Low gamma,5,29
+107,MRN,MRN,Low gamma,6,45
+107,MRN,MRN,Low gamma,7,37
+107,MRN,MRN,Low gamma,8,46
+107,MRN,MRN,Low gamma,9,40
+107,MRN,MRN,Low gamma,10,41
+107,MRN,MRN,Low gamma,11,43
+107,MRN,MRN,Low gamma,12,41
+107,MRN,MRN,Low gamma,13,42
+107,MRN,MRN,Low gamma,14,38
+107,MRN,MRN,Low gamma,15,36
+107,MRN,MRN,Low gamma,16,58
+107,MRN,MRN,Low gamma,17,35
+107,MRN,MRN,High gamma,0,46
+107,MRN,MRN,High gamma,1,34
+107,MRN,MRN,High gamma,2,54
+107,MRN,MRN,High gamma,3,58
+107,MRN,MRN,High gamma,4,45
+107,MRN,MRN,High gamma,5,42
+107,MRN,MRN,High gamma,6,38
+107,MRN,MRN,High gamma,7,54
+107,MRN,MRN,High gamma,8,30
+107,MRN,MRN,High gamma,9,39
+107,MRN,MRN,High gamma,10,36
+107,MRN,MRN,High gamma,11,44
+107,MRN,MRN,High gamma,12,39
+107,MRN,MRN,High gamma,13,43
+107,MRN,MRN,High gamma,14,38
+107,MRN,MRN,High gamma,15,36
+107,MRN,MRN,High gamma,16,36
+107,MRN,MRN,High gamma,17,44
+113,MRN,MRN,Theta,0,42
+113,MRN,MRN,Theta,1,47
+113,MRN,MRN,Theta,2,49
+113,MRN,MRN,Theta,3,50
+113,MRN,MRN,Theta,4,50
+113,MRN,MRN,Theta,5,55
+113,MRN,MRN,Theta,6,42
+113,MRN,MRN,Theta,7,42
+113,MRN,MRN,Theta,8,50
+113,MRN,MRN,Theta,9,47
+113,MRN,MRN,Theta,10,47
+113,MRN,MRN,Theta,11,42
+113,MRN,MRN,Theta,12,56
+113,MRN,MRN,Theta,13,36
+113,MRN,MRN,Theta,14,53
+113,MRN,MRN,Theta,15,49
+113,MRN,MRN,Theta,16,42
+113,MRN,MRN,Theta,17,49
+113,MRN,MRN,Alpha-like,0,45
+113,MRN,MRN,Alpha-like,1,52
+113,MRN,MRN,Alpha-like,2,60
+113,MRN,MRN,Alpha-like,3,52
+113,MRN,MRN,Alpha-like,4,53
+113,MRN,MRN,Alpha-like,5,67
+113,MRN,MRN,Alpha-like,6,50
+113,MRN,MRN,Alpha-like,7,55
+113,MRN,MRN,Alpha-like,8,43
+113,MRN,MRN,Alpha-like,9,61
+113,MRN,MRN,Alpha-like,10,55
+113,MRN,MRN,Alpha-like,11,57
+113,MRN,MRN,Alpha-like,12,50
+113,MRN,MRN,Alpha-like,13,55
+113,MRN,MRN,Alpha-like,14,52
+113,MRN,MRN,Alpha-like,15,58
+113,MRN,MRN,Alpha-like,16,61
+113,MRN,MRN,Alpha-like,17,61
+113,MRN,MRN,Beta,0,59
+113,MRN,MRN,Beta,1,53
+113,MRN,MRN,Beta,2,58
+113,MRN,MRN,Beta,3,59
+113,MRN,MRN,Beta,4,43
+113,MRN,MRN,Beta,5,59
+113,MRN,MRN,Beta,6,72
+113,MRN,MRN,Beta,7,58
+113,MRN,MRN,Beta,8,65
+113,MRN,MRN,Beta,9,47
+113,MRN,MRN,Beta,10,52
+113,MRN,MRN,Beta,11,57
+113,MRN,MRN,Beta,12,56
+113,MRN,MRN,Beta,13,71
+113,MRN,MRN,Beta,14,52
+113,MRN,MRN,Beta,15,53
+113,MRN,MRN,Beta,16,53
+113,MRN,MRN,Beta,17,66
+113,MRN,MRN,Low gamma,0,68
+113,MRN,MRN,Low gamma,1,62
+113,MRN,MRN,Low gamma,2,46
+113,MRN,MRN,Low gamma,3,56
+113,MRN,MRN,Low gamma,4,59
+113,MRN,MRN,Low gamma,5,78
+113,MRN,MRN,Low gamma,6,66
+113,MRN,MRN,Low gamma,7,66
+113,MRN,MRN,Low gamma,8,57
+113,MRN,MRN,Low gamma,9,70
+113,MRN,MRN,Low gamma,10,60
+113,MRN,MRN,Low gamma,11,64
+113,MRN,MRN,Low gamma,12,58
+113,MRN,MRN,Low gamma,13,59
+113,MRN,MRN,Low gamma,14,65
+113,MRN,MRN,Low gamma,15,57
+113,MRN,MRN,Low gamma,16,51
+113,MRN,MRN,Low gamma,17,56
+113,MRN,MRN,High gamma,0,62
+113,MRN,MRN,High gamma,1,68
+113,MRN,MRN,High gamma,2,59
+113,MRN,MRN,High gamma,3,70
+113,MRN,MRN,High gamma,4,66
+113,MRN,MRN,High gamma,5,70
+113,MRN,MRN,High gamma,6,73
+113,MRN,MRN,High gamma,7,63
+113,MRN,MRN,High gamma,8,67
+113,MRN,MRN,High gamma,9,60
+113,MRN,MRN,High gamma,10,71
+113,MRN,MRN,High gamma,11,52
+113,MRN,MRN,High gamma,12,59
+113,MRN,MRN,High gamma,13,60
+113,MRN,MRN,High gamma,14,62
+113,MRN,MRN,High gamma,15,58
+113,MRN,MRN,High gamma,16,54
+113,MRN,MRN,High gamma,17,47
+118,MRN,MRN,Theta,0,137
+118,MRN,MRN,Theta,1,149
+118,MRN,MRN,Theta,2,126
+118,MRN,MRN,Theta,3,136
+118,MRN,MRN,Theta,4,145
+118,MRN,MRN,Theta,5,146
+118,MRN,MRN,Theta,6,125
+118,MRN,MRN,Theta,7,130
+118,MRN,MRN,Theta,8,142
+118,MRN,MRN,Theta,9,122
+118,MRN,MRN,Theta,10,129
+118,MRN,MRN,Theta,11,134
+118,MRN,MRN,Theta,12,141
+118,MRN,MRN,Theta,13,136
+118,MRN,MRN,Theta,14,139
+118,MRN,MRN,Theta,15,140
+118,MRN,MRN,Theta,16,118
+118,MRN,MRN,Theta,17,137
+118,MRN,MRN,Alpha-like,0,143
+118,MRN,MRN,Alpha-like,1,174
+118,MRN,MRN,Alpha-like,2,164
+118,MRN,MRN,Alpha-like,3,176
+118,MRN,MRN,Alpha-like,4,136
+118,MRN,MRN,Alpha-like,5,161
+118,MRN,MRN,Alpha-like,6,154
+118,MRN,MRN,Alpha-like,7,157
+118,MRN,MRN,Alpha-like,8,147
+118,MRN,MRN,Alpha-like,9,141
+118,MRN,MRN,Alpha-like,10,167
+118,MRN,MRN,Alpha-like,11,166
+118,MRN,MRN,Alpha-like,12,137
+118,MRN,MRN,Alpha-like,13,172
+118,MRN,MRN,Alpha-like,14,142
+118,MRN,MRN,Alpha-like,15,163
+118,MRN,MRN,Alpha-like,16,156
+118,MRN,MRN,Alpha-like,17,168
+118,MRN,MRN,Beta,0,180
+118,MRN,MRN,Beta,1,177
+118,MRN,MRN,Beta,2,162
+118,MRN,MRN,Beta,3,184
+118,MRN,MRN,Beta,4,164
+118,MRN,MRN,Beta,5,171
+118,MRN,MRN,Beta,6,158
+118,MRN,MRN,Beta,7,146
+118,MRN,MRN,Beta,8,151
+118,MRN,MRN,Beta,9,154
+118,MRN,MRN,Beta,10,150
+118,MRN,MRN,Beta,11,170
+118,MRN,MRN,Beta,12,156
+118,MRN,MRN,Beta,13,159
+118,MRN,MRN,Beta,14,177
+118,MRN,MRN,Beta,15,158
+118,MRN,MRN,Beta,16,162
+118,MRN,MRN,Beta,17,178
+118,MRN,MRN,Low gamma,0,218
+118,MRN,MRN,Low gamma,1,197
+118,MRN,MRN,Low gamma,2,177
+118,MRN,MRN,Low gamma,3,178
+118,MRN,MRN,Low gamma,4,145
+118,MRN,MRN,Low gamma,5,188
+118,MRN,MRN,Low gamma,6,166
+118,MRN,MRN,Low gamma,7,143
+118,MRN,MRN,Low gamma,8,176
+118,MRN,MRN,Low gamma,9,134
+118,MRN,MRN,Low gamma,10,158
+118,MRN,MRN,Low gamma,11,142
+118,MRN,MRN,Low gamma,12,175
+118,MRN,MRN,Low gamma,13,169
+118,MRN,MRN,Low gamma,14,190
+118,MRN,MRN,Low gamma,15,182
+118,MRN,MRN,Low gamma,16,175
+118,MRN,MRN,Low gamma,17,190
+118,MRN,MRN,High gamma,0,192
+118,MRN,MRN,High gamma,1,191
+118,MRN,MRN,High gamma,2,172
+118,MRN,MRN,High gamma,3,179
+118,MRN,MRN,High gamma,4,180
+118,MRN,MRN,High gamma,5,142
+118,MRN,MRN,High gamma,6,152
+118,MRN,MRN,High gamma,7,138
+118,MRN,MRN,High gamma,8,148
+118,MRN,MRN,High gamma,9,166
+118,MRN,MRN,High gamma,10,156
+118,MRN,MRN,High gamma,11,148
+118,MRN,MRN,High gamma,12,174
+118,MRN,MRN,High gamma,13,195
+118,MRN,MRN,High gamma,14,200
+118,MRN,MRN,High gamma,15,208
+118,MRN,MRN,High gamma,16,214
+118,MRN,MRN,High gamma,17,201
+128,MRN,MRN,Theta,0,17
+128,MRN,MRN,Theta,1,19
+128,MRN,MRN,Theta,2,24
+128,MRN,MRN,Theta,3,18
+128,MRN,MRN,Theta,4,25
+128,MRN,MRN,Theta,5,20
+128,MRN,MRN,Theta,6,26
+128,MRN,MRN,Theta,7,22
+128,MRN,MRN,Theta,8,12
+128,MRN,MRN,Theta,9,30
+128,MRN,MRN,Theta,10,21
+128,MRN,MRN,Theta,11,24
+128,MRN,MRN,Theta,12,16
+128,MRN,MRN,Theta,13,16
+128,MRN,MRN,Theta,14,20
+128,MRN,MRN,Theta,15,23
+128,MRN,MRN,Theta,16,24
+128,MRN,MRN,Theta,17,26
+128,MRN,MRN,Alpha-like,0,21
+128,MRN,MRN,Alpha-like,1,32
+128,MRN,MRN,Alpha-like,2,27
+128,MRN,MRN,Alpha-like,3,22
+128,MRN,MRN,Alpha-like,4,19
+128,MRN,MRN,Alpha-like,5,31
+128,MRN,MRN,Alpha-like,6,35
+128,MRN,MRN,Alpha-like,7,35
+128,MRN,MRN,Alpha-like,8,21
+128,MRN,MRN,Alpha-like,9,25
+128,MRN,MRN,Alpha-like,10,27
+128,MRN,MRN,Alpha-like,11,27
+128,MRN,MRN,Alpha-like,12,18
+128,MRN,MRN,Alpha-like,13,23
+128,MRN,MRN,Alpha-like,14,27
+128,MRN,MRN,Alpha-like,15,22
+128,MRN,MRN,Alpha-like,16,24
+128,MRN,MRN,Alpha-like,17,17
+128,MRN,MRN,Beta,0,22
+128,MRN,MRN,Beta,1,32
+128,MRN,MRN,Beta,2,30
+128,MRN,MRN,Beta,3,34
+128,MRN,MRN,Beta,4,32
+128,MRN,MRN,Beta,5,29
+128,MRN,MRN,Beta,6,10
+128,MRN,MRN,Beta,7,34
+128,MRN,MRN,Beta,8,18
+128,MRN,MRN,Beta,9,25
+128,MRN,MRN,Beta,10,29
+128,MRN,MRN,Beta,11,22
+128,MRN,MRN,Beta,12,24
+128,MRN,MRN,Beta,13,26
+128,MRN,MRN,Beta,14,33
+128,MRN,MRN,Beta,15,25
+128,MRN,MRN,Beta,16,27
+128,MRN,MRN,Beta,17,25
+128,MRN,MRN,Low gamma,0,38
+128,MRN,MRN,Low gamma,1,28
+128,MRN,MRN,Low gamma,2,37
+128,MRN,MRN,Low gamma,3,30
+128,MRN,MRN,Low gamma,4,23
+128,MRN,MRN,Low gamma,5,24
+128,MRN,MRN,Low gamma,6,25
+128,MRN,MRN,Low gamma,7,27
+128,MRN,MRN,Low gamma,8,30
+128,MRN,MRN,Low gamma,9,26
+128,MRN,MRN,Low gamma,10,22
+128,MRN,MRN,Low gamma,11,22
+128,MRN,MRN,Low gamma,12,23
+128,MRN,MRN,Low gamma,13,32
+128,MRN,MRN,Low gamma,14,21
+128,MRN,MRN,Low gamma,15,24
+128,MRN,MRN,Low gamma,16,35
+128,MRN,MRN,Low gamma,17,29
+128,MRN,MRN,High gamma,0,32
+128,MRN,MRN,High gamma,1,29
+128,MRN,MRN,High gamma,2,33
+128,MRN,MRN,High gamma,3,33
+128,MRN,MRN,High gamma,4,29
+128,MRN,MRN,High gamma,5,28
+128,MRN,MRN,High gamma,6,27
+128,MRN,MRN,High gamma,7,23
+128,MRN,MRN,High gamma,8,27
+128,MRN,MRN,High gamma,9,26
+128,MRN,MRN,High gamma,10,27
+128,MRN,MRN,High gamma,11,15
+128,MRN,MRN,High gamma,12,26
+128,MRN,MRN,High gamma,13,31
+128,MRN,MRN,High gamma,14,29
+128,MRN,MRN,High gamma,15,28
+128,MRN,MRN,High gamma,16,30
+128,MRN,MRN,High gamma,17,29
+129,MRN,MRN,Theta,0,29
+129,MRN,MRN,Theta,1,24
+129,MRN,MRN,Theta,2,25
+129,MRN,MRN,Theta,3,24
+129,MRN,MRN,Theta,4,27
+129,MRN,MRN,Theta,5,34
+129,MRN,MRN,Theta,6,25
+129,MRN,MRN,Theta,7,33
+129,MRN,MRN,Theta,8,28
+129,MRN,MRN,Theta,9,25
+129,MRN,MRN,Theta,10,28
+129,MRN,MRN,Theta,11,24
+129,MRN,MRN,Theta,12,25
+129,MRN,MRN,Theta,13,32
+129,MRN,MRN,Theta,14,27
+129,MRN,MRN,Theta,15,26
+129,MRN,MRN,Theta,16,25
+129,MRN,MRN,Theta,17,29
+129,MRN,MRN,Alpha-like,0,27
+129,MRN,MRN,Alpha-like,1,38
+129,MRN,MRN,Alpha-like,2,30
+129,MRN,MRN,Alpha-like,3,30
+129,MRN,MRN,Alpha-like,4,23
+129,MRN,MRN,Alpha-like,5,34
+129,MRN,MRN,Alpha-like,6,32
+129,MRN,MRN,Alpha-like,7,35
+129,MRN,MRN,Alpha-like,8,26
+129,MRN,MRN,Alpha-like,9,35
+129,MRN,MRN,Alpha-like,10,32
+129,MRN,MRN,Alpha-like,11,28
+129,MRN,MRN,Alpha-like,12,28
+129,MRN,MRN,Alpha-like,13,30
+129,MRN,MRN,Alpha-like,14,40
+129,MRN,MRN,Alpha-like,15,38
+129,MRN,MRN,Alpha-like,16,35
+129,MRN,MRN,Alpha-like,17,31
+129,MRN,MRN,Beta,0,40
+129,MRN,MRN,Beta,1,29
+129,MRN,MRN,Beta,2,28
+129,MRN,MRN,Beta,3,31
+129,MRN,MRN,Beta,4,42
+129,MRN,MRN,Beta,5,25
+129,MRN,MRN,Beta,6,36
+129,MRN,MRN,Beta,7,31
+129,MRN,MRN,Beta,8,35
+129,MRN,MRN,Beta,9,35
+129,MRN,MRN,Beta,10,34
+129,MRN,MRN,Beta,11,43
+129,MRN,MRN,Beta,12,30
+129,MRN,MRN,Beta,13,37
+129,MRN,MRN,Beta,14,25
+129,MRN,MRN,Beta,15,25
+129,MRN,MRN,Beta,16,30
+129,MRN,MRN,Beta,17,44
+129,MRN,MRN,Low gamma,0,36
+129,MRN,MRN,Low gamma,1,36
+129,MRN,MRN,Low gamma,2,40
+129,MRN,MRN,Low gamma,3,40
+129,MRN,MRN,Low gamma,4,39
+129,MRN,MRN,Low gamma,5,38
+129,MRN,MRN,Low gamma,6,26
+129,MRN,MRN,Low gamma,7,40
+129,MRN,MRN,Low gamma,8,34
+129,MRN,MRN,Low gamma,9,36
+129,MRN,MRN,Low gamma,10,31
+129,MRN,MRN,Low gamma,11,46
+129,MRN,MRN,Low gamma,12,46
+129,MRN,MRN,Low gamma,13,31
+129,MRN,MRN,Low gamma,14,29
+129,MRN,MRN,Low gamma,15,30
+129,MRN,MRN,Low gamma,16,28
+129,MRN,MRN,Low gamma,17,36
+129,MRN,MRN,High gamma,0,31
+129,MRN,MRN,High gamma,1,36
+129,MRN,MRN,High gamma,2,39
+129,MRN,MRN,High gamma,3,39
+129,MRN,MRN,High gamma,4,36
+129,MRN,MRN,High gamma,5,32
+129,MRN,MRN,High gamma,6,36
+129,MRN,MRN,High gamma,7,31
+129,MRN,MRN,High gamma,8,41
+129,MRN,MRN,High gamma,9,40
+129,MRN,MRN,High gamma,10,35
+129,MRN,MRN,High gamma,11,35
+129,MRN,MRN,High gamma,12,35
+129,MRN,MRN,High gamma,13,43
+129,MRN,MRN,High gamma,14,27
+129,MRN,MRN,High gamma,15,43
+129,MRN,MRN,High gamma,16,46
+129,MRN,MRN,High gamma,17,27
+131,MRN,MRN,Theta,0,43
+131,MRN,MRN,Theta,1,37
+131,MRN,MRN,Theta,2,55
+131,MRN,MRN,Theta,3,34
+131,MRN,MRN,Theta,4,48
+131,MRN,MRN,Theta,5,42
+131,MRN,MRN,Theta,6,46
+131,MRN,MRN,Theta,7,42
+131,MRN,MRN,Theta,8,41
+131,MRN,MRN,Theta,9,44
+131,MRN,MRN,Theta,10,41
+131,MRN,MRN,Theta,11,40
+131,MRN,MRN,Theta,12,43
+131,MRN,MRN,Theta,13,46
+131,MRN,MRN,Theta,14,37
+131,MRN,MRN,Theta,15,41
+131,MRN,MRN,Theta,16,51
+131,MRN,MRN,Theta,17,42
+131,MRN,MRN,Alpha-like,0,52
+131,MRN,MRN,Alpha-like,1,48
+131,MRN,MRN,Alpha-like,2,54
+131,MRN,MRN,Alpha-like,3,44
+131,MRN,MRN,Alpha-like,4,57
+131,MRN,MRN,Alpha-like,5,46
+131,MRN,MRN,Alpha-like,6,52
+131,MRN,MRN,Alpha-like,7,40
+131,MRN,MRN,Alpha-like,8,54
+131,MRN,MRN,Alpha-like,9,55
+131,MRN,MRN,Alpha-like,10,41
+131,MRN,MRN,Alpha-like,11,59
+131,MRN,MRN,Alpha-like,12,42
+131,MRN,MRN,Alpha-like,13,50
+131,MRN,MRN,Alpha-like,14,54
+131,MRN,MRN,Alpha-like,15,44
+131,MRN,MRN,Alpha-like,16,54
+131,MRN,MRN,Alpha-like,17,47
+131,MRN,MRN,Beta,0,58
+131,MRN,MRN,Beta,1,55
+131,MRN,MRN,Beta,2,53
+131,MRN,MRN,Beta,3,52
+131,MRN,MRN,Beta,4,53
+131,MRN,MRN,Beta,5,40
+131,MRN,MRN,Beta,6,61
+131,MRN,MRN,Beta,7,51
+131,MRN,MRN,Beta,8,54
+131,MRN,MRN,Beta,9,45
+131,MRN,MRN,Beta,10,43
+131,MRN,MRN,Beta,11,53
+131,MRN,MRN,Beta,12,60
+131,MRN,MRN,Beta,13,49
+131,MRN,MRN,Beta,14,53
+131,MRN,MRN,Beta,15,59
+131,MRN,MRN,Beta,16,50
+131,MRN,MRN,Beta,17,44
+131,MRN,MRN,Low gamma,0,59
+131,MRN,MRN,Low gamma,1,45
+131,MRN,MRN,Low gamma,2,57
+131,MRN,MRN,Low gamma,3,60
+131,MRN,MRN,Low gamma,4,62
+131,MRN,MRN,Low gamma,5,56
+131,MRN,MRN,Low gamma,6,66
+131,MRN,MRN,Low gamma,7,52
+131,MRN,MRN,Low gamma,8,50
+131,MRN,MRN,Low gamma,9,56
+131,MRN,MRN,Low gamma,10,60
+131,MRN,MRN,Low gamma,11,53
+131,MRN,MRN,Low gamma,12,52
+131,MRN,MRN,Low gamma,13,54
+131,MRN,MRN,Low gamma,14,53
+131,MRN,MRN,Low gamma,15,52
+131,MRN,MRN,Low gamma,16,52
+131,MRN,MRN,Low gamma,17,42
+131,MRN,MRN,High gamma,0,55
+131,MRN,MRN,High gamma,1,60
+131,MRN,MRN,High gamma,2,53
+131,MRN,MRN,High gamma,3,56
+131,MRN,MRN,High gamma,4,63
+131,MRN,MRN,High gamma,5,69
+131,MRN,MRN,High gamma,6,66
+131,MRN,MRN,High gamma,7,54
+131,MRN,MRN,High gamma,8,53
+131,MRN,MRN,High gamma,9,60
+131,MRN,MRN,High gamma,10,64
+131,MRN,MRN,High gamma,11,44
+131,MRN,MRN,High gamma,12,54
+131,MRN,MRN,High gamma,13,43
+131,MRN,MRN,High gamma,14,47
+131,MRN,MRN,High gamma,15,45
+131,MRN,MRN,High gamma,16,52
+131,MRN,MRN,High gamma,17,57
+136,MRN,MRN,Theta,0,2
+136,MRN,MRN,Theta,1,1
+136,MRN,MRN,Theta,2,5
+136,MRN,MRN,Theta,3,0
+136,MRN,MRN,Theta,4,2
+136,MRN,MRN,Theta,5,3
+136,MRN,MRN,Theta,6,2
+136,MRN,MRN,Theta,7,7
+136,MRN,MRN,Theta,8,3
+136,MRN,MRN,Theta,9,2
+136,MRN,MRN,Theta,10,8
+136,MRN,MRN,Theta,11,4
+136,MRN,MRN,Theta,12,1
+136,MRN,MRN,Theta,13,1
+136,MRN,MRN,Theta,14,2
+136,MRN,MRN,Theta,15,1
+136,MRN,MRN,Theta,16,5
+136,MRN,MRN,Theta,17,2
+136,MRN,MRN,Alpha-like,0,6
+136,MRN,MRN,Alpha-like,1,2
+136,MRN,MRN,Alpha-like,2,8
+136,MRN,MRN,Alpha-like,3,4
+136,MRN,MRN,Alpha-like,4,6
+136,MRN,MRN,Alpha-like,5,2
+136,MRN,MRN,Alpha-like,6,1
+136,MRN,MRN,Alpha-like,7,6
+136,MRN,MRN,Alpha-like,8,4
+136,MRN,MRN,Alpha-like,9,2
+136,MRN,MRN,Alpha-like,10,3
+136,MRN,MRN,Alpha-like,11,3
+136,MRN,MRN,Alpha-like,12,1
+136,MRN,MRN,Alpha-like,13,1
+136,MRN,MRN,Alpha-like,14,3
+136,MRN,MRN,Alpha-like,15,2
+136,MRN,MRN,Alpha-like,16,2
+136,MRN,MRN,Alpha-like,17,1
+136,MRN,MRN,Beta,0,0
+136,MRN,MRN,Beta,1,1
+136,MRN,MRN,Beta,2,3
+136,MRN,MRN,Beta,3,3
+136,MRN,MRN,Beta,4,2
+136,MRN,MRN,Beta,5,4
+136,MRN,MRN,Beta,6,4
+136,MRN,MRN,Beta,7,3
+136,MRN,MRN,Beta,8,9
+136,MRN,MRN,Beta,9,4
+136,MRN,MRN,Beta,10,2
+136,MRN,MRN,Beta,11,3
+136,MRN,MRN,Beta,12,5
+136,MRN,MRN,Beta,13,3
+136,MRN,MRN,Beta,14,2
+136,MRN,MRN,Beta,15,2
+136,MRN,MRN,Beta,16,3
+136,MRN,MRN,Beta,17,6
+136,MRN,MRN,Low gamma,0,6
+136,MRN,MRN,Low gamma,1,2
+136,MRN,MRN,Low gamma,2,5
+136,MRN,MRN,Low gamma,3,2
+136,MRN,MRN,Low gamma,4,0
+136,MRN,MRN,Low gamma,5,3
+136,MRN,MRN,Low gamma,6,3
+136,MRN,MRN,Low gamma,7,4
+136,MRN,MRN,Low gamma,8,5
+136,MRN,MRN,Low gamma,9,4
+136,MRN,MRN,Low gamma,10,2
+136,MRN,MRN,Low gamma,11,3
+136,MRN,MRN,Low gamma,12,6
+136,MRN,MRN,Low gamma,13,3
+136,MRN,MRN,Low gamma,14,5
+136,MRN,MRN,Low gamma,15,4
+136,MRN,MRN,Low gamma,16,5
+136,MRN,MRN,Low gamma,17,5
+136,MRN,MRN,High gamma,0,3
+136,MRN,MRN,High gamma,1,6
+136,MRN,MRN,High gamma,2,3
+136,MRN,MRN,High gamma,3,5
+136,MRN,MRN,High gamma,4,5
+136,MRN,MRN,High gamma,5,6
+136,MRN,MRN,High gamma,6,7
+136,MRN,MRN,High gamma,7,3
+136,MRN,MRN,High gamma,8,1
+136,MRN,MRN,High gamma,9,4
+136,MRN,MRN,High gamma,10,3
+136,MRN,MRN,High gamma,11,3
+136,MRN,MRN,High gamma,12,0
+136,MRN,MRN,High gamma,13,4
+136,MRN,MRN,High gamma,14,5
+136,MRN,MRN,High gamma,15,6
+136,MRN,MRN,High gamma,16,3
+136,MRN,MRN,High gamma,17,2
+138,MRN,MRN,Theta,0,8
+138,MRN,MRN,Theta,1,7
+138,MRN,MRN,Theta,2,7
+138,MRN,MRN,Theta,3,6
+138,MRN,MRN,Theta,4,8
+138,MRN,MRN,Theta,5,7
+138,MRN,MRN,Theta,6,8
+138,MRN,MRN,Theta,7,6
+138,MRN,MRN,Theta,8,9
+138,MRN,MRN,Theta,9,9
+138,MRN,MRN,Theta,10,8
+138,MRN,MRN,Theta,11,5
+138,MRN,MRN,Theta,12,7
+138,MRN,MRN,Theta,13,4
+138,MRN,MRN,Theta,14,13
+138,MRN,MRN,Theta,15,10
+138,MRN,MRN,Theta,16,7
+138,MRN,MRN,Theta,17,11
+138,MRN,MRN,Alpha-like,0,8
+138,MRN,MRN,Alpha-like,1,9
+138,MRN,MRN,Alpha-like,2,11
+138,MRN,MRN,Alpha-like,3,10
+138,MRN,MRN,Alpha-like,4,9
+138,MRN,MRN,Alpha-like,5,8
+138,MRN,MRN,Alpha-like,6,11
+138,MRN,MRN,Alpha-like,7,4
+138,MRN,MRN,Alpha-like,8,15
+138,MRN,MRN,Alpha-like,9,13
+138,MRN,MRN,Alpha-like,10,5
+138,MRN,MRN,Alpha-like,11,10
+138,MRN,MRN,Alpha-like,12,9
+138,MRN,MRN,Alpha-like,13,11
+138,MRN,MRN,Alpha-like,14,8
+138,MRN,MRN,Alpha-like,15,5
+138,MRN,MRN,Alpha-like,16,9
+138,MRN,MRN,Alpha-like,17,8
+138,MRN,MRN,Beta,0,9
+138,MRN,MRN,Beta,1,10
+138,MRN,MRN,Beta,2,9
+138,MRN,MRN,Beta,3,12
+138,MRN,MRN,Beta,4,7
+138,MRN,MRN,Beta,5,11
+138,MRN,MRN,Beta,6,7
+138,MRN,MRN,Beta,7,11
+138,MRN,MRN,Beta,8,9
+138,MRN,MRN,Beta,9,3
+138,MRN,MRN,Beta,10,15
+138,MRN,MRN,Beta,11,9
+138,MRN,MRN,Beta,12,13
+138,MRN,MRN,Beta,13,13
+138,MRN,MRN,Beta,14,6
+138,MRN,MRN,Beta,15,8
+138,MRN,MRN,Beta,16,10
+138,MRN,MRN,Beta,17,8
+138,MRN,MRN,Low gamma,0,11
+138,MRN,MRN,Low gamma,1,11
+138,MRN,MRN,Low gamma,2,9
+138,MRN,MRN,Low gamma,3,9
+138,MRN,MRN,Low gamma,4,17
+138,MRN,MRN,Low gamma,5,8
+138,MRN,MRN,Low gamma,6,11
+138,MRN,MRN,Low gamma,7,7
+138,MRN,MRN,Low gamma,8,11
+138,MRN,MRN,Low gamma,9,8
+138,MRN,MRN,Low gamma,10,12
+138,MRN,MRN,Low gamma,11,10
+138,MRN,MRN,Low gamma,12,9
+138,MRN,MRN,Low gamma,13,11
+138,MRN,MRN,Low gamma,14,6
+138,MRN,MRN,Low gamma,15,9
+138,MRN,MRN,Low gamma,16,9
+138,MRN,MRN,Low gamma,17,12
+138,MRN,MRN,High gamma,0,10
+138,MRN,MRN,High gamma,1,9
+138,MRN,MRN,High gamma,2,8
+138,MRN,MRN,High gamma,3,12
+138,MRN,MRN,High gamma,4,7
+138,MRN,MRN,High gamma,5,8
+138,MRN,MRN,High gamma,6,7
+138,MRN,MRN,High gamma,7,12
+138,MRN,MRN,High gamma,8,14
+138,MRN,MRN,High gamma,9,14
+138,MRN,MRN,High gamma,10,11
+138,MRN,MRN,High gamma,11,7
+138,MRN,MRN,High gamma,12,11
+138,MRN,MRN,High gamma,13,13
+138,MRN,MRN,High gamma,14,5
+138,MRN,MRN,High gamma,15,14
+138,MRN,MRN,High gamma,16,12
+138,MRN,MRN,High gamma,17,10
+145,MRN,MRN,Theta,0,4
+145,MRN,MRN,Theta,1,3
+145,MRN,MRN,Theta,2,3
+145,MRN,MRN,Theta,3,5
+145,MRN,MRN,Theta,4,8
+145,MRN,MRN,Theta,5,7
+145,MRN,MRN,Theta,6,4
+145,MRN,MRN,Theta,7,9
+145,MRN,MRN,Theta,8,6
+145,MRN,MRN,Theta,9,3
+145,MRN,MRN,Theta,10,5
+145,MRN,MRN,Theta,11,4
+145,MRN,MRN,Theta,12,5
+145,MRN,MRN,Theta,13,11
+145,MRN,MRN,Theta,14,2
+145,MRN,MRN,Theta,15,7
+145,MRN,MRN,Theta,16,5
+145,MRN,MRN,Theta,17,6
+145,MRN,MRN,Alpha-like,0,7
+145,MRN,MRN,Alpha-like,1,7
+145,MRN,MRN,Alpha-like,2,4
+145,MRN,MRN,Alpha-like,3,6
+145,MRN,MRN,Alpha-like,4,6
+145,MRN,MRN,Alpha-like,5,5
+145,MRN,MRN,Alpha-like,6,14
+145,MRN,MRN,Alpha-like,7,4
+145,MRN,MRN,Alpha-like,8,7
+145,MRN,MRN,Alpha-like,9,7
+145,MRN,MRN,Alpha-like,10,8
+145,MRN,MRN,Alpha-like,11,5
+145,MRN,MRN,Alpha-like,12,8
+145,MRN,MRN,Alpha-like,13,2
+145,MRN,MRN,Alpha-like,14,5
+145,MRN,MRN,Alpha-like,15,4
+145,MRN,MRN,Alpha-like,16,5
+145,MRN,MRN,Alpha-like,17,5
+145,MRN,MRN,Beta,0,3
+145,MRN,MRN,Beta,1,6
+145,MRN,MRN,Beta,2,6
+145,MRN,MRN,Beta,3,5
+145,MRN,MRN,Beta,4,13
+145,MRN,MRN,Beta,5,7
+145,MRN,MRN,Beta,6,5
+145,MRN,MRN,Beta,7,11
+145,MRN,MRN,Beta,8,6
+145,MRN,MRN,Beta,9,9
+145,MRN,MRN,Beta,10,5
+145,MRN,MRN,Beta,11,7
+145,MRN,MRN,Beta,12,5
+145,MRN,MRN,Beta,13,3
+145,MRN,MRN,Beta,14,7
+145,MRN,MRN,Beta,15,6
+145,MRN,MRN,Beta,16,4
+145,MRN,MRN,Beta,17,7
+145,MRN,MRN,Low gamma,0,9
+145,MRN,MRN,Low gamma,1,6
+145,MRN,MRN,Low gamma,2,6
+145,MRN,MRN,Low gamma,3,7
+145,MRN,MRN,Low gamma,4,6
+145,MRN,MRN,Low gamma,5,5
+145,MRN,MRN,Low gamma,6,3
+145,MRN,MRN,Low gamma,7,9
+145,MRN,MRN,Low gamma,8,7
+145,MRN,MRN,Low gamma,9,9
+145,MRN,MRN,Low gamma,10,7
+145,MRN,MRN,Low gamma,11,8
+145,MRN,MRN,Low gamma,12,4
+145,MRN,MRN,Low gamma,13,12
+145,MRN,MRN,Low gamma,14,1
+145,MRN,MRN,Low gamma,15,7
+145,MRN,MRN,Low gamma,16,8
+145,MRN,MRN,Low gamma,17,8
+145,MRN,MRN,High gamma,0,9
+145,MRN,MRN,High gamma,1,4
+145,MRN,MRN,High gamma,2,6
+145,MRN,MRN,High gamma,3,10
+145,MRN,MRN,High gamma,4,4
+145,MRN,MRN,High gamma,5,6
+145,MRN,MRN,High gamma,6,14
+145,MRN,MRN,High gamma,7,7
+145,MRN,MRN,High gamma,8,1
+145,MRN,MRN,High gamma,9,4
+145,MRN,MRN,High gamma,10,7
+145,MRN,MRN,High gamma,11,5
+145,MRN,MRN,High gamma,12,6
+145,MRN,MRN,High gamma,13,5
+145,MRN,MRN,High gamma,14,4
+145,MRN,MRN,High gamma,15,13
+145,MRN,MRN,High gamma,16,9
+145,MRN,MRN,High gamma,17,10
+146,MRN,MRN,Theta,0,10
+146,MRN,MRN,Theta,1,11
+146,MRN,MRN,Theta,2,10
+146,MRN,MRN,Theta,3,7
+146,MRN,MRN,Theta,4,13
+146,MRN,MRN,Theta,5,16
+146,MRN,MRN,Theta,6,10
+146,MRN,MRN,Theta,7,19
+146,MRN,MRN,Theta,8,12
+146,MRN,MRN,Theta,9,9
+146,MRN,MRN,Theta,10,12
+146,MRN,MRN,Theta,11,10
+146,MRN,MRN,Theta,12,9
+146,MRN,MRN,Theta,13,15
+146,MRN,MRN,Theta,14,5
+146,MRN,MRN,Theta,15,12
+146,MRN,MRN,Theta,16,11
+146,MRN,MRN,Theta,17,8
+146,MRN,MRN,Alpha-like,0,12
+146,MRN,MRN,Alpha-like,1,11
+146,MRN,MRN,Alpha-like,2,10
+146,MRN,MRN,Alpha-like,3,14
+146,MRN,MRN,Alpha-like,4,12
+146,MRN,MRN,Alpha-like,5,13
+146,MRN,MRN,Alpha-like,6,21
+146,MRN,MRN,Alpha-like,7,15
+146,MRN,MRN,Alpha-like,8,14
+146,MRN,MRN,Alpha-like,9,15
+146,MRN,MRN,Alpha-like,10,11
+146,MRN,MRN,Alpha-like,11,10
+146,MRN,MRN,Alpha-like,12,15
+146,MRN,MRN,Alpha-like,13,9
+146,MRN,MRN,Alpha-like,14,9
+146,MRN,MRN,Alpha-like,15,10
+146,MRN,MRN,Alpha-like,16,10
+146,MRN,MRN,Alpha-like,17,13
+146,MRN,MRN,Beta,0,9
+146,MRN,MRN,Beta,1,10
+146,MRN,MRN,Beta,2,14
+146,MRN,MRN,Beta,3,12
+146,MRN,MRN,Beta,4,17
+146,MRN,MRN,Beta,5,14
+146,MRN,MRN,Beta,6,17
+146,MRN,MRN,Beta,7,23
+146,MRN,MRN,Beta,8,15
+146,MRN,MRN,Beta,9,16
+146,MRN,MRN,Beta,10,11
+146,MRN,MRN,Beta,11,16
+146,MRN,MRN,Beta,12,12
+146,MRN,MRN,Beta,13,10
+146,MRN,MRN,Beta,14,8
+146,MRN,MRN,Beta,15,11
+146,MRN,MRN,Beta,16,11
+146,MRN,MRN,Beta,17,12
+146,MRN,MRN,Low gamma,0,14
+146,MRN,MRN,Low gamma,1,14
+146,MRN,MRN,Low gamma,2,15
+146,MRN,MRN,Low gamma,3,10
+146,MRN,MRN,Low gamma,4,18
+146,MRN,MRN,Low gamma,5,24
+146,MRN,MRN,Low gamma,6,13
+146,MRN,MRN,Low gamma,7,11
+146,MRN,MRN,Low gamma,8,13
+146,MRN,MRN,Low gamma,9,16
+146,MRN,MRN,Low gamma,10,12
+146,MRN,MRN,Low gamma,11,14
+146,MRN,MRN,Low gamma,12,10
+146,MRN,MRN,Low gamma,13,20
+146,MRN,MRN,Low gamma,14,5
+146,MRN,MRN,Low gamma,15,15
+146,MRN,MRN,Low gamma,16,16
+146,MRN,MRN,Low gamma,17,13
+146,MRN,MRN,High gamma,0,18
+146,MRN,MRN,High gamma,1,18
+146,MRN,MRN,High gamma,2,14
+146,MRN,MRN,High gamma,3,15
+146,MRN,MRN,High gamma,4,11
+146,MRN,MRN,High gamma,5,12
+146,MRN,MRN,High gamma,6,14
+146,MRN,MRN,High gamma,7,14
+146,MRN,MRN,High gamma,8,8
+146,MRN,MRN,High gamma,9,14
+146,MRN,MRN,High gamma,10,15
+146,MRN,MRN,High gamma,11,18
+146,MRN,MRN,High gamma,12,15
+146,MRN,MRN,High gamma,13,11
+146,MRN,MRN,High gamma,14,14
+146,MRN,MRN,High gamma,15,18
+146,MRN,MRN,High gamma,16,17
+146,MRN,MRN,High gamma,17,11
+163,MRN,MRN,Theta,0,25
+163,MRN,MRN,Theta,1,28
+163,MRN,MRN,Theta,2,26
+163,MRN,MRN,Theta,3,27
+163,MRN,MRN,Theta,4,23
+163,MRN,MRN,Theta,5,30
+163,MRN,MRN,Theta,6,19
+163,MRN,MRN,Theta,7,27
+163,MRN,MRN,Theta,8,19
+163,MRN,MRN,Theta,9,24
+163,MRN,MRN,Theta,10,26
+163,MRN,MRN,Theta,11,26
+163,MRN,MRN,Theta,12,25
+163,MRN,MRN,Theta,13,26
+163,MRN,MRN,Theta,14,24
+163,MRN,MRN,Theta,15,31
+163,MRN,MRN,Theta,16,30
+163,MRN,MRN,Theta,17,25
+163,MRN,MRN,Alpha-like,0,33
+163,MRN,MRN,Alpha-like,1,28
+163,MRN,MRN,Alpha-like,2,35
+163,MRN,MRN,Alpha-like,3,29
+163,MRN,MRN,Alpha-like,4,37
+163,MRN,MRN,Alpha-like,5,29
+163,MRN,MRN,Alpha-like,6,39
+163,MRN,MRN,Alpha-like,7,17
+163,MRN,MRN,Alpha-like,8,31
+163,MRN,MRN,Alpha-like,9,29
+163,MRN,MRN,Alpha-like,10,41
+163,MRN,MRN,Alpha-like,11,16
+163,MRN,MRN,Alpha-like,12,42
+163,MRN,MRN,Alpha-like,13,26
+163,MRN,MRN,Alpha-like,14,28
+163,MRN,MRN,Alpha-like,15,33
+163,MRN,MRN,Alpha-like,16,24
+163,MRN,MRN,Alpha-like,17,30
+163,MRN,MRN,Beta,0,41
+163,MRN,MRN,Beta,1,34
+163,MRN,MRN,Beta,2,30
+163,MRN,MRN,Beta,3,38
+163,MRN,MRN,Beta,4,37
+163,MRN,MRN,Beta,5,23
+163,MRN,MRN,Beta,6,28
+163,MRN,MRN,Beta,7,40
+163,MRN,MRN,Beta,8,25
+163,MRN,MRN,Beta,9,38
+163,MRN,MRN,Beta,10,39
+163,MRN,MRN,Beta,11,27
+163,MRN,MRN,Beta,12,19
+163,MRN,MRN,Beta,13,41
+163,MRN,MRN,Beta,14,28
+163,MRN,MRN,Beta,15,38
+163,MRN,MRN,Beta,16,26
+163,MRN,MRN,Beta,17,21
+163,MRN,MRN,Low gamma,0,31
+163,MRN,MRN,Low gamma,1,40
+163,MRN,MRN,Low gamma,2,36
+163,MRN,MRN,Low gamma,3,31
+163,MRN,MRN,Low gamma,4,37
+163,MRN,MRN,Low gamma,5,34
+163,MRN,MRN,Low gamma,6,27
+163,MRN,MRN,Low gamma,7,32
+163,MRN,MRN,Low gamma,8,31
+163,MRN,MRN,Low gamma,9,30
+163,MRN,MRN,Low gamma,10,42
+163,MRN,MRN,Low gamma,11,33
+163,MRN,MRN,Low gamma,12,41
+163,MRN,MRN,Low gamma,13,30
+163,MRN,MRN,Low gamma,14,43
+163,MRN,MRN,Low gamma,15,36
+163,MRN,MRN,Low gamma,16,24
+163,MRN,MRN,Low gamma,17,28
+163,MRN,MRN,High gamma,0,37
+163,MRN,MRN,High gamma,1,36
+163,MRN,MRN,High gamma,2,28
+163,MRN,MRN,High gamma,3,30
+163,MRN,MRN,High gamma,4,38
+163,MRN,MRN,High gamma,5,24
+163,MRN,MRN,High gamma,6,29
+163,MRN,MRN,High gamma,7,40
+163,MRN,MRN,High gamma,8,37
+163,MRN,MRN,High gamma,9,31
+163,MRN,MRN,High gamma,10,30
+163,MRN,MRN,High gamma,11,38
+163,MRN,MRN,High gamma,12,39
+163,MRN,MRN,High gamma,13,33
+163,MRN,MRN,High gamma,14,34
+163,MRN,MRN,High gamma,15,38
+163,MRN,MRN,High gamma,16,42
+163,MRN,MRN,High gamma,17,32
+190,MRN,MRN,Theta,0,7
+190,MRN,MRN,Theta,1,4
+190,MRN,MRN,Theta,2,8
+190,MRN,MRN,Theta,3,3
+190,MRN,MRN,Theta,4,4
+190,MRN,MRN,Theta,5,5
+190,MRN,MRN,Theta,6,4
+190,MRN,MRN,Theta,7,4
+190,MRN,MRN,Theta,8,6
+190,MRN,MRN,Theta,9,10
+190,MRN,MRN,Theta,10,7
+190,MRN,MRN,Theta,11,4
+190,MRN,MRN,Theta,12,4
+190,MRN,MRN,Theta,13,3
+190,MRN,MRN,Theta,14,6
+190,MRN,MRN,Theta,15,5
+190,MRN,MRN,Theta,16,4
+190,MRN,MRN,Theta,17,7
+190,MRN,MRN,Alpha-like,0,7
+190,MRN,MRN,Alpha-like,1,7
+190,MRN,MRN,Alpha-like,2,5
+190,MRN,MRN,Alpha-like,3,6
+190,MRN,MRN,Alpha-like,4,2
+190,MRN,MRN,Alpha-like,5,8
+190,MRN,MRN,Alpha-like,6,10
+190,MRN,MRN,Alpha-like,7,9
+190,MRN,MRN,Alpha-like,8,4
+190,MRN,MRN,Alpha-like,9,5
+190,MRN,MRN,Alpha-like,10,5
+190,MRN,MRN,Alpha-like,11,6
+190,MRN,MRN,Alpha-like,12,8
+190,MRN,MRN,Alpha-like,13,7
+190,MRN,MRN,Alpha-like,14,5
+190,MRN,MRN,Alpha-like,15,5
+190,MRN,MRN,Alpha-like,16,3
+190,MRN,MRN,Alpha-like,17,5
+190,MRN,MRN,Beta,0,10
+190,MRN,MRN,Beta,1,9
+190,MRN,MRN,Beta,2,6
+190,MRN,MRN,Beta,3,5
+190,MRN,MRN,Beta,4,6
+190,MRN,MRN,Beta,5,4
+190,MRN,MRN,Beta,6,6
+190,MRN,MRN,Beta,7,2
+190,MRN,MRN,Beta,8,4
+190,MRN,MRN,Beta,9,3
+190,MRN,MRN,Beta,10,5
+190,MRN,MRN,Beta,11,13
+190,MRN,MRN,Beta,12,2
+190,MRN,MRN,Beta,13,7
+190,MRN,MRN,Beta,14,5
+190,MRN,MRN,Beta,15,8
+190,MRN,MRN,Beta,16,11
+190,MRN,MRN,Beta,17,5
+190,MRN,MRN,Low gamma,0,7
+190,MRN,MRN,Low gamma,1,11
+190,MRN,MRN,Low gamma,2,8
+190,MRN,MRN,Low gamma,3,6
+190,MRN,MRN,Low gamma,4,9
+190,MRN,MRN,Low gamma,5,8
+190,MRN,MRN,Low gamma,6,7
+190,MRN,MRN,Low gamma,7,6
+190,MRN,MRN,Low gamma,8,5
+190,MRN,MRN,Low gamma,9,7
+190,MRN,MRN,Low gamma,10,4
+190,MRN,MRN,Low gamma,11,7
+190,MRN,MRN,Low gamma,12,9
+190,MRN,MRN,Low gamma,13,9
+190,MRN,MRN,Low gamma,14,9
+190,MRN,MRN,Low gamma,15,3
+190,MRN,MRN,Low gamma,16,4
+190,MRN,MRN,Low gamma,17,3
+190,MRN,MRN,High gamma,0,6
+190,MRN,MRN,High gamma,1,15
+190,MRN,MRN,High gamma,2,9
+190,MRN,MRN,High gamma,3,14
+190,MRN,MRN,High gamma,4,6
+190,MRN,MRN,High gamma,5,4
+190,MRN,MRN,High gamma,6,7
+190,MRN,MRN,High gamma,7,7
+190,MRN,MRN,High gamma,8,2
+190,MRN,MRN,High gamma,9,9
+190,MRN,MRN,High gamma,10,7
+190,MRN,MRN,High gamma,11,6
+190,MRN,MRN,High gamma,12,6
+190,MRN,MRN,High gamma,13,6
+190,MRN,MRN,High gamma,14,6
+190,MRN,MRN,High gamma,15,7
+190,MRN,MRN,High gamma,16,2
+190,MRN,MRN,High gamma,17,7
+194,MRN,MRN,Theta,0,2
+194,MRN,MRN,Theta,1,10
+194,MRN,MRN,Theta,2,7
+194,MRN,MRN,Theta,3,2
+194,MRN,MRN,Theta,4,5
+194,MRN,MRN,Theta,5,4
+194,MRN,MRN,Theta,6,4
+194,MRN,MRN,Theta,7,9
+194,MRN,MRN,Theta,8,4
+194,MRN,MRN,Theta,9,9
+194,MRN,MRN,Theta,10,6
+194,MRN,MRN,Theta,11,2
+194,MRN,MRN,Theta,12,4
+194,MRN,MRN,Theta,13,10
+194,MRN,MRN,Theta,14,2
+194,MRN,MRN,Theta,15,3
+194,MRN,MRN,Theta,16,5
+194,MRN,MRN,Theta,17,7
+194,MRN,MRN,Alpha-like,0,9
+194,MRN,MRN,Alpha-like,1,6
+194,MRN,MRN,Alpha-like,2,4
+194,MRN,MRN,Alpha-like,3,5
+194,MRN,MRN,Alpha-like,4,8
+194,MRN,MRN,Alpha-like,5,5
+194,MRN,MRN,Alpha-like,6,7
+194,MRN,MRN,Alpha-like,7,11
+194,MRN,MRN,Alpha-like,8,3
+194,MRN,MRN,Alpha-like,9,4
+194,MRN,MRN,Alpha-like,10,4
+194,MRN,MRN,Alpha-like,11,8
+194,MRN,MRN,Alpha-like,12,8
+194,MRN,MRN,Alpha-like,13,3
+194,MRN,MRN,Alpha-like,14,7
+194,MRN,MRN,Alpha-like,15,6
+194,MRN,MRN,Alpha-like,16,6
+194,MRN,MRN,Alpha-like,17,4
+194,MRN,MRN,Beta,0,5
+194,MRN,MRN,Beta,1,9
+194,MRN,MRN,Beta,2,15
+194,MRN,MRN,Beta,3,7
+194,MRN,MRN,Beta,4,6
+194,MRN,MRN,Beta,5,7
+194,MRN,MRN,Beta,6,5
+194,MRN,MRN,Beta,7,2
+194,MRN,MRN,Beta,8,7
+194,MRN,MRN,Beta,9,5
+194,MRN,MRN,Beta,10,9
+194,MRN,MRN,Beta,11,6
+194,MRN,MRN,Beta,12,3
+194,MRN,MRN,Beta,13,4
+194,MRN,MRN,Beta,14,6
+194,MRN,MRN,Beta,15,9
+194,MRN,MRN,Beta,16,3
+194,MRN,MRN,Beta,17,5
+194,MRN,MRN,Low gamma,0,8
+194,MRN,MRN,Low gamma,1,4
+194,MRN,MRN,Low gamma,2,5
+194,MRN,MRN,Low gamma,3,7
+194,MRN,MRN,Low gamma,4,7
+194,MRN,MRN,Low gamma,5,5
+194,MRN,MRN,Low gamma,6,5
+194,MRN,MRN,Low gamma,7,4
+194,MRN,MRN,Low gamma,8,10
+194,MRN,MRN,Low gamma,9,7
+194,MRN,MRN,Low gamma,10,5
+194,MRN,MRN,Low gamma,11,11
+194,MRN,MRN,Low gamma,12,1
+194,MRN,MRN,Low gamma,13,7
+194,MRN,MRN,Low gamma,14,6
+194,MRN,MRN,Low gamma,15,7
+194,MRN,MRN,Low gamma,16,9
+194,MRN,MRN,Low gamma,17,12
+194,MRN,MRN,High gamma,0,7
+194,MRN,MRN,High gamma,1,10
+194,MRN,MRN,High gamma,2,8
+194,MRN,MRN,High gamma,3,11
+194,MRN,MRN,High gamma,4,4
+194,MRN,MRN,High gamma,5,8
+194,MRN,MRN,High gamma,6,6
+194,MRN,MRN,High gamma,7,11
+194,MRN,MRN,High gamma,8,4
+194,MRN,MRN,High gamma,9,7
+194,MRN,MRN,High gamma,10,4
+194,MRN,MRN,High gamma,11,10
+194,MRN,MRN,High gamma,12,3
+194,MRN,MRN,High gamma,13,7
+194,MRN,MRN,High gamma,14,7
+194,MRN,MRN,High gamma,15,6
+194,MRN,MRN,High gamma,16,3
+194,MRN,MRN,High gamma,17,8
+195,MRN,MRN,Theta,0,0
+195,MRN,MRN,Theta,1,2
+195,MRN,MRN,Theta,2,4
+195,MRN,MRN,Theta,3,5
+195,MRN,MRN,Theta,4,1
+195,MRN,MRN,Theta,5,3
+195,MRN,MRN,Theta,6,0
+195,MRN,MRN,Theta,7,3
+195,MRN,MRN,Theta,8,2
+195,MRN,MRN,Theta,9,3
+195,MRN,MRN,Theta,10,2
+195,MRN,MRN,Theta,11,2
+195,MRN,MRN,Theta,12,1
+195,MRN,MRN,Theta,13,1
+195,MRN,MRN,Theta,14,5
+195,MRN,MRN,Theta,15,6
+195,MRN,MRN,Theta,16,3
+195,MRN,MRN,Theta,17,2
+195,MRN,MRN,Alpha-like,0,0
+195,MRN,MRN,Alpha-like,1,3
+195,MRN,MRN,Alpha-like,2,3
+195,MRN,MRN,Alpha-like,3,7
+195,MRN,MRN,Alpha-like,4,0
+195,MRN,MRN,Alpha-like,5,1
+195,MRN,MRN,Alpha-like,6,3
+195,MRN,MRN,Alpha-like,7,4
+195,MRN,MRN,Alpha-like,8,0
+195,MRN,MRN,Alpha-like,9,3
+195,MRN,MRN,Alpha-like,10,6
+195,MRN,MRN,Alpha-like,11,3
+195,MRN,MRN,Alpha-like,12,4
+195,MRN,MRN,Alpha-like,13,4
+195,MRN,MRN,Alpha-like,14,2
+195,MRN,MRN,Alpha-like,15,4
+195,MRN,MRN,Alpha-like,16,2
+195,MRN,MRN,Alpha-like,17,3
+195,MRN,MRN,Beta,0,0
+195,MRN,MRN,Beta,1,3
+195,MRN,MRN,Beta,2,3
+195,MRN,MRN,Beta,3,4
+195,MRN,MRN,Beta,4,1
+195,MRN,MRN,Beta,5,2
+195,MRN,MRN,Beta,6,3
+195,MRN,MRN,Beta,7,2
+195,MRN,MRN,Beta,8,3
+195,MRN,MRN,Beta,9,4
+195,MRN,MRN,Beta,10,4
+195,MRN,MRN,Beta,11,5
+195,MRN,MRN,Beta,12,3
+195,MRN,MRN,Beta,13,4
+195,MRN,MRN,Beta,14,4
+195,MRN,MRN,Beta,15,2
+195,MRN,MRN,Beta,16,4
+195,MRN,MRN,Beta,17,2
+195,MRN,MRN,Low gamma,0,5
+195,MRN,MRN,Low gamma,1,2
+195,MRN,MRN,Low gamma,2,1
+195,MRN,MRN,Low gamma,3,3
+195,MRN,MRN,Low gamma,4,4
+195,MRN,MRN,Low gamma,5,2
+195,MRN,MRN,Low gamma,6,5
+195,MRN,MRN,Low gamma,7,1
+195,MRN,MRN,Low gamma,8,2
+195,MRN,MRN,Low gamma,9,5
+195,MRN,MRN,Low gamma,10,2
+195,MRN,MRN,Low gamma,11,2
+195,MRN,MRN,Low gamma,12,6
+195,MRN,MRN,Low gamma,13,1
+195,MRN,MRN,Low gamma,14,3
+195,MRN,MRN,Low gamma,15,5
+195,MRN,MRN,Low gamma,16,6
+195,MRN,MRN,Low gamma,17,2
+195,MRN,MRN,High gamma,0,3
+195,MRN,MRN,High gamma,1,0
+195,MRN,MRN,High gamma,2,4
+195,MRN,MRN,High gamma,3,6
+195,MRN,MRN,High gamma,4,4
+195,MRN,MRN,High gamma,5,0
+195,MRN,MRN,High gamma,6,3
+195,MRN,MRN,High gamma,7,3
+195,MRN,MRN,High gamma,8,3
+195,MRN,MRN,High gamma,9,1
+195,MRN,MRN,High gamma,10,2
+195,MRN,MRN,High gamma,11,4
+195,MRN,MRN,High gamma,12,10
+195,MRN,MRN,High gamma,13,5
+195,MRN,MRN,High gamma,14,2
+195,MRN,MRN,High gamma,15,1
+195,MRN,MRN,High gamma,16,5
+195,MRN,MRN,High gamma,17,2
+208,MRN,MRN,Theta,0,1
+208,MRN,MRN,Theta,1,2
+208,MRN,MRN,Theta,2,0
+208,MRN,MRN,Theta,3,0
+208,MRN,MRN,Theta,4,1
+208,MRN,MRN,Theta,5,2
+208,MRN,MRN,Theta,6,3
+208,MRN,MRN,Theta,7,5
+208,MRN,MRN,Theta,8,1
+208,MRN,MRN,Theta,9,2
+208,MRN,MRN,Theta,10,3
+208,MRN,MRN,Theta,11,1
+208,MRN,MRN,Theta,12,1
+208,MRN,MRN,Theta,13,1
+208,MRN,MRN,Theta,14,2
+208,MRN,MRN,Theta,15,4
+208,MRN,MRN,Theta,16,3
+208,MRN,MRN,Theta,17,2
+208,MRN,MRN,Alpha-like,0,1
+208,MRN,MRN,Alpha-like,1,3
+208,MRN,MRN,Alpha-like,2,3
+208,MRN,MRN,Alpha-like,3,2
+208,MRN,MRN,Alpha-like,4,3
+208,MRN,MRN,Alpha-like,5,2
+208,MRN,MRN,Alpha-like,6,2
+208,MRN,MRN,Alpha-like,7,1
+208,MRN,MRN,Alpha-like,8,2
+208,MRN,MRN,Alpha-like,9,4
+208,MRN,MRN,Alpha-like,10,5
+208,MRN,MRN,Alpha-like,11,2
+208,MRN,MRN,Alpha-like,12,0
+208,MRN,MRN,Alpha-like,13,2
+208,MRN,MRN,Alpha-like,14,1
+208,MRN,MRN,Alpha-like,15,3
+208,MRN,MRN,Alpha-like,16,2
+208,MRN,MRN,Alpha-like,17,3
+208,MRN,MRN,Beta,0,3
+208,MRN,MRN,Beta,1,6
+208,MRN,MRN,Beta,2,3
+208,MRN,MRN,Beta,3,4
+208,MRN,MRN,Beta,4,1
+208,MRN,MRN,Beta,5,1
+208,MRN,MRN,Beta,6,4
+208,MRN,MRN,Beta,7,1
+208,MRN,MRN,Beta,8,0
+208,MRN,MRN,Beta,9,3
+208,MRN,MRN,Beta,10,1
+208,MRN,MRN,Beta,11,0
+208,MRN,MRN,Beta,12,1
+208,MRN,MRN,Beta,13,4
+208,MRN,MRN,Beta,14,1
+208,MRN,MRN,Beta,15,3
+208,MRN,MRN,Beta,16,6
+208,MRN,MRN,Beta,17,0
+208,MRN,MRN,Low gamma,0,0
+208,MRN,MRN,Low gamma,1,2
+208,MRN,MRN,Low gamma,2,0
+208,MRN,MRN,Low gamma,3,5
+208,MRN,MRN,Low gamma,4,1
+208,MRN,MRN,Low gamma,5,2
+208,MRN,MRN,Low gamma,6,5
+208,MRN,MRN,Low gamma,7,2
+208,MRN,MRN,Low gamma,8,2
+208,MRN,MRN,Low gamma,9,0
+208,MRN,MRN,Low gamma,10,3
+208,MRN,MRN,Low gamma,11,1
+208,MRN,MRN,Low gamma,12,4
+208,MRN,MRN,Low gamma,13,3
+208,MRN,MRN,Low gamma,14,4
+208,MRN,MRN,Low gamma,15,2
+208,MRN,MRN,Low gamma,16,3
+208,MRN,MRN,Low gamma,17,4
+208,MRN,MRN,High gamma,0,1
+208,MRN,MRN,High gamma,1,1
+208,MRN,MRN,High gamma,2,2
+208,MRN,MRN,High gamma,3,3
+208,MRN,MRN,High gamma,4,2
+208,MRN,MRN,High gamma,5,1
+208,MRN,MRN,High gamma,6,5
+208,MRN,MRN,High gamma,7,2
+208,MRN,MRN,High gamma,8,4
+208,MRN,MRN,High gamma,9,3
+208,MRN,MRN,High gamma,10,3
+208,MRN,MRN,High gamma,11,1
+208,MRN,MRN,High gamma,12,2
+208,MRN,MRN,High gamma,13,1
+208,MRN,MRN,High gamma,14,1
+208,MRN,MRN,High gamma,15,5
+208,MRN,MRN,High gamma,16,5
+208,MRN,MRN,High gamma,17,3
+214,MRN,MRN,Theta,0,3
+214,MRN,MRN,Theta,1,2
+214,MRN,MRN,Theta,2,4
+214,MRN,MRN,Theta,3,2
+214,MRN,MRN,Theta,4,3
+214,MRN,MRN,Theta,5,0
+214,MRN,MRN,Theta,6,1
+214,MRN,MRN,Theta,7,1
+214,MRN,MRN,Theta,8,3
+214,MRN,MRN,Theta,9,0
+214,MRN,MRN,Theta,10,1
+214,MRN,MRN,Theta,11,1
+214,MRN,MRN,Theta,12,4
+214,MRN,MRN,Theta,13,1
+214,MRN,MRN,Theta,14,1
+214,MRN,MRN,Theta,15,2
+214,MRN,MRN,Theta,16,1
+214,MRN,MRN,Theta,17,2
+214,MRN,MRN,Alpha-like,0,1
+214,MRN,MRN,Alpha-like,1,2
+214,MRN,MRN,Alpha-like,2,2
+214,MRN,MRN,Alpha-like,3,2
+214,MRN,MRN,Alpha-like,4,1
+214,MRN,MRN,Alpha-like,5,4
+214,MRN,MRN,Alpha-like,6,3
+214,MRN,MRN,Alpha-like,7,5
+214,MRN,MRN,Alpha-like,8,1
+214,MRN,MRN,Alpha-like,9,1
+214,MRN,MRN,Alpha-like,10,4
+214,MRN,MRN,Alpha-like,11,2
+214,MRN,MRN,Alpha-like,12,0
+214,MRN,MRN,Alpha-like,13,3
+214,MRN,MRN,Alpha-like,14,3
+214,MRN,MRN,Alpha-like,15,0
+214,MRN,MRN,Alpha-like,16,3
+214,MRN,MRN,Alpha-like,17,3
+214,MRN,MRN,Beta,0,1
+214,MRN,MRN,Beta,1,3
+214,MRN,MRN,Beta,2,1
+214,MRN,MRN,Beta,3,2
+214,MRN,MRN,Beta,4,2
+214,MRN,MRN,Beta,5,1
+214,MRN,MRN,Beta,6,1
+214,MRN,MRN,Beta,7,3
+214,MRN,MRN,Beta,8,0
+214,MRN,MRN,Beta,9,3
+214,MRN,MRN,Beta,10,2
+214,MRN,MRN,Beta,11,7
+214,MRN,MRN,Beta,12,2
+214,MRN,MRN,Beta,13,3
+214,MRN,MRN,Beta,14,3
+214,MRN,MRN,Beta,15,6
+214,MRN,MRN,Beta,16,3
+214,MRN,MRN,Beta,17,0
+214,MRN,MRN,Low gamma,0,2
+214,MRN,MRN,Low gamma,1,4
+214,MRN,MRN,Low gamma,2,1
+214,MRN,MRN,Low gamma,3,2
+214,MRN,MRN,Low gamma,4,2
+214,MRN,MRN,Low gamma,5,2
+214,MRN,MRN,Low gamma,6,2
+214,MRN,MRN,Low gamma,7,5
+214,MRN,MRN,Low gamma,8,2
+214,MRN,MRN,Low gamma,9,4
+214,MRN,MRN,Low gamma,10,4
+214,MRN,MRN,Low gamma,11,4
+214,MRN,MRN,Low gamma,12,3
+214,MRN,MRN,Low gamma,13,1
+214,MRN,MRN,Low gamma,14,2
+214,MRN,MRN,Low gamma,15,2
+214,MRN,MRN,Low gamma,16,4
+214,MRN,MRN,Low gamma,17,2
+214,MRN,MRN,High gamma,0,1
+214,MRN,MRN,High gamma,1,2
+214,MRN,MRN,High gamma,2,4
+214,MRN,MRN,High gamma,3,3
+214,MRN,MRN,High gamma,4,0
+214,MRN,MRN,High gamma,5,1
+214,MRN,MRN,High gamma,6,3
+214,MRN,MRN,High gamma,7,4
+214,MRN,MRN,High gamma,8,4
+214,MRN,MRN,High gamma,9,2
+214,MRN,MRN,High gamma,10,5
+214,MRN,MRN,High gamma,11,0
+214,MRN,MRN,High gamma,12,4
+214,MRN,MRN,High gamma,13,2
+214,MRN,MRN,High gamma,14,3
+214,MRN,MRN,High gamma,15,5
+214,MRN,MRN,High gamma,16,3
+214,MRN,MRN,High gamma,17,3
+215,MRN,MRN,Theta,0,3
+215,MRN,MRN,Theta,1,4
+215,MRN,MRN,Theta,2,4
+215,MRN,MRN,Theta,3,6
+215,MRN,MRN,Theta,4,13
+215,MRN,MRN,Theta,5,3
+215,MRN,MRN,Theta,6,6
+215,MRN,MRN,Theta,7,4
+215,MRN,MRN,Theta,8,4
+215,MRN,MRN,Theta,9,5
+215,MRN,MRN,Theta,10,6
+215,MRN,MRN,Theta,11,3
+215,MRN,MRN,Theta,12,6
+215,MRN,MRN,Theta,13,2
+215,MRN,MRN,Theta,14,6
+215,MRN,MRN,Theta,15,5
+215,MRN,MRN,Theta,16,5
+215,MRN,MRN,Theta,17,5
+215,MRN,MRN,Alpha-like,0,5
+215,MRN,MRN,Alpha-like,1,4
+215,MRN,MRN,Alpha-like,2,3
+215,MRN,MRN,Alpha-like,3,5
+215,MRN,MRN,Alpha-like,4,8
+215,MRN,MRN,Alpha-like,5,5
+215,MRN,MRN,Alpha-like,6,8
+215,MRN,MRN,Alpha-like,7,9
+215,MRN,MRN,Alpha-like,8,4
+215,MRN,MRN,Alpha-like,9,6
+215,MRN,MRN,Alpha-like,10,8
+215,MRN,MRN,Alpha-like,11,2
+215,MRN,MRN,Alpha-like,12,3
+215,MRN,MRN,Alpha-like,13,12
+215,MRN,MRN,Alpha-like,14,7
+215,MRN,MRN,Alpha-like,15,7
+215,MRN,MRN,Alpha-like,16,5
+215,MRN,MRN,Alpha-like,17,7
+215,MRN,MRN,Beta,0,6
+215,MRN,MRN,Beta,1,7
+215,MRN,MRN,Beta,2,6
+215,MRN,MRN,Beta,3,8
+215,MRN,MRN,Beta,4,5
+215,MRN,MRN,Beta,5,10
+215,MRN,MRN,Beta,6,7
+215,MRN,MRN,Beta,7,3
+215,MRN,MRN,Beta,8,5
+215,MRN,MRN,Beta,9,7
+215,MRN,MRN,Beta,10,9
+215,MRN,MRN,Beta,11,9
+215,MRN,MRN,Beta,12,4
+215,MRN,MRN,Beta,13,5
+215,MRN,MRN,Beta,14,6
+215,MRN,MRN,Beta,15,6
+215,MRN,MRN,Beta,16,8
+215,MRN,MRN,Beta,17,7
+215,MRN,MRN,Low gamma,0,10
+215,MRN,MRN,Low gamma,1,4
+215,MRN,MRN,Low gamma,2,7
+215,MRN,MRN,Low gamma,3,11
+215,MRN,MRN,Low gamma,4,8
+215,MRN,MRN,Low gamma,5,7
+215,MRN,MRN,Low gamma,6,6
+215,MRN,MRN,Low gamma,7,6
+215,MRN,MRN,Low gamma,8,7
+215,MRN,MRN,Low gamma,9,7
+215,MRN,MRN,Low gamma,10,6
+215,MRN,MRN,Low gamma,11,9
+215,MRN,MRN,Low gamma,12,5
+215,MRN,MRN,Low gamma,13,2
+215,MRN,MRN,Low gamma,14,9
+215,MRN,MRN,Low gamma,15,7
+215,MRN,MRN,Low gamma,16,6
+215,MRN,MRN,Low gamma,17,13
+215,MRN,MRN,High gamma,0,14
+215,MRN,MRN,High gamma,1,3
+215,MRN,MRN,High gamma,2,7
+215,MRN,MRN,High gamma,3,10
+215,MRN,MRN,High gamma,4,7
+215,MRN,MRN,High gamma,5,11
+215,MRN,MRN,High gamma,6,11
+215,MRN,MRN,High gamma,7,11
+215,MRN,MRN,High gamma,8,6
+215,MRN,MRN,High gamma,9,3
+215,MRN,MRN,High gamma,10,8
+215,MRN,MRN,High gamma,11,7
+215,MRN,MRN,High gamma,12,4
+215,MRN,MRN,High gamma,13,4
+215,MRN,MRN,High gamma,14,7
+215,MRN,MRN,High gamma,15,7
+215,MRN,MRN,High gamma,16,7
+215,MRN,MRN,High gamma,17,5
+226,MRN,MRN,Theta,0,3
+226,MRN,MRN,Theta,1,6
+226,MRN,MRN,Theta,2,2
+226,MRN,MRN,Theta,3,3
+226,MRN,MRN,Theta,4,3
+226,MRN,MRN,Theta,5,5
+226,MRN,MRN,Theta,6,1
+226,MRN,MRN,Theta,7,2
+226,MRN,MRN,Theta,8,3
+226,MRN,MRN,Theta,9,2
+226,MRN,MRN,Theta,10,1
+226,MRN,MRN,Theta,11,4
+226,MRN,MRN,Theta,12,3
+226,MRN,MRN,Theta,13,4
+226,MRN,MRN,Theta,14,4
+226,MRN,MRN,Theta,15,2
+226,MRN,MRN,Theta,16,7
+226,MRN,MRN,Theta,17,3
+226,MRN,MRN,Alpha-like,0,3
+226,MRN,MRN,Alpha-like,1,4
+226,MRN,MRN,Alpha-like,2,1
+226,MRN,MRN,Alpha-like,3,2
+226,MRN,MRN,Alpha-like,4,7
+226,MRN,MRN,Alpha-like,5,5
+226,MRN,MRN,Alpha-like,6,6
+226,MRN,MRN,Alpha-like,7,2
+226,MRN,MRN,Alpha-like,8,0
+226,MRN,MRN,Alpha-like,9,3
+226,MRN,MRN,Alpha-like,10,5
+226,MRN,MRN,Alpha-like,11,6
+226,MRN,MRN,Alpha-like,12,4
+226,MRN,MRN,Alpha-like,13,4
+226,MRN,MRN,Alpha-like,14,2
+226,MRN,MRN,Alpha-like,15,3
+226,MRN,MRN,Alpha-like,16,5
+226,MRN,MRN,Alpha-like,17,5
+226,MRN,MRN,Beta,0,5
+226,MRN,MRN,Beta,1,1
+226,MRN,MRN,Beta,2,4
+226,MRN,MRN,Beta,3,4
+226,MRN,MRN,Beta,4,2
+226,MRN,MRN,Beta,5,6
+226,MRN,MRN,Beta,6,3
+226,MRN,MRN,Beta,7,5
+226,MRN,MRN,Beta,8,4
+226,MRN,MRN,Beta,9,5
+226,MRN,MRN,Beta,10,5
+226,MRN,MRN,Beta,11,3
+226,MRN,MRN,Beta,12,1
+226,MRN,MRN,Beta,13,7
+226,MRN,MRN,Beta,14,6
+226,MRN,MRN,Beta,15,1
+226,MRN,MRN,Beta,16,3
+226,MRN,MRN,Beta,17,2
+226,MRN,MRN,Low gamma,0,3
+226,MRN,MRN,Low gamma,1,6
+226,MRN,MRN,Low gamma,2,3
+226,MRN,MRN,Low gamma,3,1
+226,MRN,MRN,Low gamma,4,4
+226,MRN,MRN,Low gamma,5,4
+226,MRN,MRN,Low gamma,6,5
+226,MRN,MRN,Low gamma,7,4
+226,MRN,MRN,Low gamma,8,3
+226,MRN,MRN,Low gamma,9,6
+226,MRN,MRN,Low gamma,10,4
+226,MRN,MRN,Low gamma,11,1
+226,MRN,MRN,Low gamma,12,6
+226,MRN,MRN,Low gamma,13,4
+226,MRN,MRN,Low gamma,14,6
+226,MRN,MRN,Low gamma,15,8
+226,MRN,MRN,Low gamma,16,1
+226,MRN,MRN,Low gamma,17,4
+226,MRN,MRN,High gamma,0,8
+226,MRN,MRN,High gamma,1,5
+226,MRN,MRN,High gamma,2,1
+226,MRN,MRN,High gamma,3,8
+226,MRN,MRN,High gamma,4,5
+226,MRN,MRN,High gamma,5,3
+226,MRN,MRN,High gamma,6,6
+226,MRN,MRN,High gamma,7,1
+226,MRN,MRN,High gamma,8,8
+226,MRN,MRN,High gamma,9,1
+226,MRN,MRN,High gamma,10,1
+226,MRN,MRN,High gamma,11,7
+226,MRN,MRN,High gamma,12,10
+226,MRN,MRN,High gamma,13,2
+226,MRN,MRN,High gamma,14,0
+226,MRN,MRN,High gamma,15,3
+226,MRN,MRN,High gamma,16,1
+226,MRN,MRN,High gamma,17,6
+228,MRN,MRN,Theta,0,6
+228,MRN,MRN,Theta,1,3
+228,MRN,MRN,Theta,2,2
+228,MRN,MRN,Theta,3,3
+228,MRN,MRN,Theta,4,2
+228,MRN,MRN,Theta,5,3
+228,MRN,MRN,Theta,6,1
+228,MRN,MRN,Theta,7,1
+228,MRN,MRN,Theta,8,2
+228,MRN,MRN,Theta,9,2
+228,MRN,MRN,Theta,10,4
+228,MRN,MRN,Theta,11,6
+228,MRN,MRN,Theta,12,2
+228,MRN,MRN,Theta,13,3
+228,MRN,MRN,Theta,14,7
+228,MRN,MRN,Theta,15,6
+228,MRN,MRN,Theta,16,3
+228,MRN,MRN,Theta,17,1
+228,MRN,MRN,Alpha-like,0,2
+228,MRN,MRN,Alpha-like,1,3
+228,MRN,MRN,Alpha-like,2,5
+228,MRN,MRN,Alpha-like,3,5
+228,MRN,MRN,Alpha-like,4,3
+228,MRN,MRN,Alpha-like,5,2
+228,MRN,MRN,Alpha-like,6,2
+228,MRN,MRN,Alpha-like,7,1
+228,MRN,MRN,Alpha-like,8,7
+228,MRN,MRN,Alpha-like,9,5
+228,MRN,MRN,Alpha-like,10,3
+228,MRN,MRN,Alpha-like,11,1
+228,MRN,MRN,Alpha-like,12,3
+228,MRN,MRN,Alpha-like,13,7
+228,MRN,MRN,Alpha-like,14,4
+228,MRN,MRN,Alpha-like,15,4
+228,MRN,MRN,Alpha-like,16,8
+228,MRN,MRN,Alpha-like,17,2
+228,MRN,MRN,Beta,0,4
+228,MRN,MRN,Beta,1,1
+228,MRN,MRN,Beta,2,7
+228,MRN,MRN,Beta,3,4
+228,MRN,MRN,Beta,4,2
+228,MRN,MRN,Beta,5,6
+228,MRN,MRN,Beta,6,4
+228,MRN,MRN,Beta,7,3
+228,MRN,MRN,Beta,8,3
+228,MRN,MRN,Beta,9,3
+228,MRN,MRN,Beta,10,5
+228,MRN,MRN,Beta,11,4
+228,MRN,MRN,Beta,12,2
+228,MRN,MRN,Beta,13,6
+228,MRN,MRN,Beta,14,4
+228,MRN,MRN,Beta,15,4
+228,MRN,MRN,Beta,16,3
+228,MRN,MRN,Beta,17,4
+228,MRN,MRN,Low gamma,0,4
+228,MRN,MRN,Low gamma,1,4
+228,MRN,MRN,Low gamma,2,6
+228,MRN,MRN,Low gamma,3,4
+228,MRN,MRN,Low gamma,4,4
+228,MRN,MRN,Low gamma,5,3
+228,MRN,MRN,Low gamma,6,5
+228,MRN,MRN,Low gamma,7,2
+228,MRN,MRN,Low gamma,8,1
+228,MRN,MRN,Low gamma,9,7
+228,MRN,MRN,Low gamma,10,6
+228,MRN,MRN,Low gamma,11,5
+228,MRN,MRN,Low gamma,12,4
+228,MRN,MRN,Low gamma,13,4
+228,MRN,MRN,Low gamma,14,4
+228,MRN,MRN,Low gamma,15,2
+228,MRN,MRN,Low gamma,16,6
+228,MRN,MRN,Low gamma,17,3
+228,MRN,MRN,High gamma,0,6
+228,MRN,MRN,High gamma,1,4
+228,MRN,MRN,High gamma,2,4
+228,MRN,MRN,High gamma,3,2
+228,MRN,MRN,High gamma,4,2
+228,MRN,MRN,High gamma,5,7
+228,MRN,MRN,High gamma,6,3
+228,MRN,MRN,High gamma,7,4
+228,MRN,MRN,High gamma,8,6
+228,MRN,MRN,High gamma,9,5
+228,MRN,MRN,High gamma,10,0
+228,MRN,MRN,High gamma,11,6
+228,MRN,MRN,High gamma,12,7
+228,MRN,MRN,High gamma,13,6
+228,MRN,MRN,High gamma,14,2
+228,MRN,MRN,High gamma,15,1
+228,MRN,MRN,High gamma,16,7
+228,MRN,MRN,High gamma,17,5
+229,MRN,MRN,Theta,0,2
+229,MRN,MRN,Theta,1,10
+229,MRN,MRN,Theta,2,8
+229,MRN,MRN,Theta,3,10
+229,MRN,MRN,Theta,4,8
+229,MRN,MRN,Theta,5,11
+229,MRN,MRN,Theta,6,6
+229,MRN,MRN,Theta,7,12
+229,MRN,MRN,Theta,8,5
+229,MRN,MRN,Theta,9,8
+229,MRN,MRN,Theta,10,5
+229,MRN,MRN,Theta,11,8
+229,MRN,MRN,Theta,12,7
+229,MRN,MRN,Theta,13,11
+229,MRN,MRN,Theta,14,5
+229,MRN,MRN,Theta,15,9
+229,MRN,MRN,Theta,16,2
+229,MRN,MRN,Theta,17,5
+229,MRN,MRN,Alpha-like,0,7
+229,MRN,MRN,Alpha-like,1,12
+229,MRN,MRN,Alpha-like,2,9
+229,MRN,MRN,Alpha-like,3,5
+229,MRN,MRN,Alpha-like,4,11
+229,MRN,MRN,Alpha-like,5,9
+229,MRN,MRN,Alpha-like,6,8
+229,MRN,MRN,Alpha-like,7,13
+229,MRN,MRN,Alpha-like,8,9
+229,MRN,MRN,Alpha-like,9,11
+229,MRN,MRN,Alpha-like,10,6
+229,MRN,MRN,Alpha-like,11,10
+229,MRN,MRN,Alpha-like,12,1
+229,MRN,MRN,Alpha-like,13,11
+229,MRN,MRN,Alpha-like,14,8
+229,MRN,MRN,Alpha-like,15,7
+229,MRN,MRN,Alpha-like,16,12
+229,MRN,MRN,Alpha-like,17,10
+229,MRN,MRN,Beta,0,11
+229,MRN,MRN,Beta,1,14
+229,MRN,MRN,Beta,2,10
+229,MRN,MRN,Beta,3,6
+229,MRN,MRN,Beta,4,7
+229,MRN,MRN,Beta,5,8
+229,MRN,MRN,Beta,6,5
+229,MRN,MRN,Beta,7,4
+229,MRN,MRN,Beta,8,9
+229,MRN,MRN,Beta,9,10
+229,MRN,MRN,Beta,10,12
+229,MRN,MRN,Beta,11,9
+229,MRN,MRN,Beta,12,7
+229,MRN,MRN,Beta,13,8
+229,MRN,MRN,Beta,14,11
+229,MRN,MRN,Beta,15,13
+229,MRN,MRN,Beta,16,17
+229,MRN,MRN,Beta,17,7
+229,MRN,MRN,Low gamma,0,9
+229,MRN,MRN,Low gamma,1,11
+229,MRN,MRN,Low gamma,2,9
+229,MRN,MRN,Low gamma,3,11
+229,MRN,MRN,Low gamma,4,7
+229,MRN,MRN,Low gamma,5,11
+229,MRN,MRN,Low gamma,6,4
+229,MRN,MRN,Low gamma,7,12
+229,MRN,MRN,Low gamma,8,15
+229,MRN,MRN,Low gamma,9,9
+229,MRN,MRN,Low gamma,10,8
+229,MRN,MRN,Low gamma,11,14
+229,MRN,MRN,Low gamma,12,10
+229,MRN,MRN,Low gamma,13,10
+229,MRN,MRN,Low gamma,14,11
+229,MRN,MRN,Low gamma,15,13
+229,MRN,MRN,Low gamma,16,5
+229,MRN,MRN,Low gamma,17,9
+229,MRN,MRN,High gamma,0,8
+229,MRN,MRN,High gamma,1,3
+229,MRN,MRN,High gamma,2,12
+229,MRN,MRN,High gamma,3,9
+229,MRN,MRN,High gamma,4,11
+229,MRN,MRN,High gamma,5,11
+229,MRN,MRN,High gamma,6,10
+229,MRN,MRN,High gamma,7,9
+229,MRN,MRN,High gamma,8,12
+229,MRN,MRN,High gamma,9,14
+229,MRN,MRN,High gamma,10,11
+229,MRN,MRN,High gamma,11,17
+229,MRN,MRN,High gamma,12,14
+229,MRN,MRN,High gamma,13,9
+229,MRN,MRN,High gamma,14,11
+229,MRN,MRN,High gamma,15,7
+229,MRN,MRN,High gamma,16,10
+229,MRN,MRN,High gamma,17,4
+231,MRN,MRN,Theta,0,78
+231,MRN,MRN,Theta,1,88
+231,MRN,MRN,Theta,2,96
+231,MRN,MRN,Theta,3,80
+231,MRN,MRN,Theta,4,76
+231,MRN,MRN,Theta,5,94
+231,MRN,MRN,Theta,6,72
+231,MRN,MRN,Theta,7,70
+231,MRN,MRN,Theta,8,70
+231,MRN,MRN,Theta,9,65
+231,MRN,MRN,Theta,10,44
+231,MRN,MRN,Theta,11,67
+231,MRN,MRN,Theta,12,73
+231,MRN,MRN,Theta,13,91
+231,MRN,MRN,Theta,14,63
+231,MRN,MRN,Theta,15,67
+231,MRN,MRN,Theta,16,70
+231,MRN,MRN,Theta,17,62
+231,MRN,MRN,Alpha-like,0,81
+231,MRN,MRN,Alpha-like,1,90
+231,MRN,MRN,Alpha-like,2,77
+231,MRN,MRN,Alpha-like,3,90
+231,MRN,MRN,Alpha-like,4,95
+231,MRN,MRN,Alpha-like,5,103
+231,MRN,MRN,Alpha-like,6,85
+231,MRN,MRN,Alpha-like,7,91
+231,MRN,MRN,Alpha-like,8,98
+231,MRN,MRN,Alpha-like,9,93
+231,MRN,MRN,Alpha-like,10,97
+231,MRN,MRN,Alpha-like,11,95
+231,MRN,MRN,Alpha-like,12,82
+231,MRN,MRN,Alpha-like,13,74
+231,MRN,MRN,Alpha-like,14,71
+231,MRN,MRN,Alpha-like,15,74
+231,MRN,MRN,Alpha-like,16,74
+231,MRN,MRN,Alpha-like,17,79
+231,MRN,MRN,Beta,0,86
+231,MRN,MRN,Beta,1,100
+231,MRN,MRN,Beta,2,103
+231,MRN,MRN,Beta,3,92
+231,MRN,MRN,Beta,4,79
+231,MRN,MRN,Beta,5,91
+231,MRN,MRN,Beta,6,97
+231,MRN,MRN,Beta,7,91
+231,MRN,MRN,Beta,8,85
+231,MRN,MRN,Beta,9,90
+231,MRN,MRN,Beta,10,79
+231,MRN,MRN,Beta,11,82
+231,MRN,MRN,Beta,12,90
+231,MRN,MRN,Beta,13,103
+231,MRN,MRN,Beta,14,83
+231,MRN,MRN,Beta,15,81
+231,MRN,MRN,Beta,16,78
+231,MRN,MRN,Beta,17,106
+231,MRN,MRN,Low gamma,0,100
+231,MRN,MRN,Low gamma,1,99
+231,MRN,MRN,Low gamma,2,103
+231,MRN,MRN,Low gamma,3,86
+231,MRN,MRN,Low gamma,4,101
+231,MRN,MRN,Low gamma,5,90
+231,MRN,MRN,Low gamma,6,97
+231,MRN,MRN,Low gamma,7,93
+231,MRN,MRN,Low gamma,8,79
+231,MRN,MRN,Low gamma,9,87
+231,MRN,MRN,Low gamma,10,95
+231,MRN,MRN,Low gamma,11,107
+231,MRN,MRN,Low gamma,12,94
+231,MRN,MRN,Low gamma,13,101
+231,MRN,MRN,Low gamma,14,100
+231,MRN,MRN,Low gamma,15,100
+231,MRN,MRN,Low gamma,16,95
+231,MRN,MRN,Low gamma,17,111
+231,MRN,MRN,High gamma,0,103
+231,MRN,MRN,High gamma,1,89
+231,MRN,MRN,High gamma,2,88
+231,MRN,MRN,High gamma,3,106
+231,MRN,MRN,High gamma,4,91
+231,MRN,MRN,High gamma,5,99
+231,MRN,MRN,High gamma,6,95
+231,MRN,MRN,High gamma,7,89
+231,MRN,MRN,High gamma,8,100
+231,MRN,MRN,High gamma,9,86
+231,MRN,MRN,High gamma,10,90
+231,MRN,MRN,High gamma,11,109
+231,MRN,MRN,High gamma,12,102
+231,MRN,MRN,High gamma,13,107
+231,MRN,MRN,High gamma,14,114
+231,MRN,MRN,High gamma,15,106
+231,MRN,MRN,High gamma,16,89
+231,MRN,MRN,High gamma,17,108
