@@ -1,0 +1,561 @@
+domain,region,site,metric,value
+connectivity,DG-mo,DG-sg,Theta_msc,0.23206043696870005
+connectivity,DG-mo,DG-sg,Theta_imag_coh,0.13624335834854337
+connectivity,DG-mo,DG-sg,Theta_wpli,0.3419313394587495
+connectivity,DG-mo,DG-sg,Theta_pli,0.22705314009661837
+connectivity,DG-mo,DG-sg,Alpha-like_msc,0.14442266211544427
+connectivity,DG-mo,DG-sg,Alpha-like_imag_coh,-0.028795158248251462
+connectivity,DG-mo,DG-sg,Alpha-like_wpli,0.17919243753737824
+connectivity,DG-mo,DG-sg,Alpha-like_pli,0.15942028985507245
+connectivity,DG-mo,DG-sg,Beta_msc,0.039718588461068946
+connectivity,DG-mo,DG-sg,Beta_imag_coh,-0.038403015553600886
+connectivity,DG-mo,DG-sg,Beta_wpli,0.21700220724995667
+connectivity,DG-mo,DG-sg,Beta_pli,0.15158636897767336
+connectivity,DG-mo,DG-sg,Low gamma_msc,0.05509832714590905
+connectivity,DG-mo,DG-sg,Low gamma_imag_coh,0.03315409142077173
+connectivity,DG-mo,DG-sg,Low gamma_wpli,0.2661607824884358
+connectivity,DG-mo,DG-sg,Low gamma_pli,0.17476555839727195
+connectivity,DG-mo,DG-sg,High gamma_msc,0.038085262535355366
+connectivity,DG-mo,DG-sg,High gamma_imag_coh,0.011287860338992768
+connectivity,DG-mo,DG-sg,High gamma_wpli,0.19579424820769734
+connectivity,DG-mo,DG-sg,High gamma_pli,0.13778322106552354
+connectivity,DG-mo,VISp1,Theta_msc,0.0422130023982631
+connectivity,DG-mo,VISp1,Theta_imag_coh,-0.0704084790753961
+connectivity,DG-mo,VISp1,Theta_wpli,0.28700839274978307
+connectivity,DG-mo,VISp1,Theta_pli,0.14975845410628022
+connectivity,DG-mo,VISp1,Alpha-like_msc,0.05869323873101562
+connectivity,DG-mo,VISp1,Alpha-like_imag_coh,0.012654134185765954
+connectivity,DG-mo,VISp1,Alpha-like_wpli,0.17842198868423062
+connectivity,DG-mo,VISp1,Alpha-like_pli,0.13043478260869568
+connectivity,DG-mo,VISp1,Beta_msc,0.0443967485336342
+connectivity,DG-mo,VISp1,Beta_imag_coh,0.03744328909040563
+connectivity,DG-mo,VISp1,Beta_wpli,0.23805635283886056
+connectivity,DG-mo,VISp1,Beta_pli,0.16098707403055235
+connectivity,DG-mo,VISp1,Low gamma_msc,0.04686533025581528
+connectivity,DG-mo,VISp1,Low gamma_imag_coh,0.014876532547634071
+connectivity,DG-mo,VISp1,Low gamma_wpli,0.24468500717634015
+connectivity,DG-mo,VISp1,Low gamma_pli,0.15601023017902813
+connectivity,DG-mo,VISp1,High gamma_msc,0.042034829498420564
+connectivity,DG-mo,VISp1,High gamma_imag_coh,0.031851668073513535
+connectivity,DG-mo,VISp1,High gamma_wpli,0.24014967738522636
+connectivity,DG-mo,VISp1,High gamma_pli,0.17819963257807717
+connectivity,DG-mo,VISp2/3,Theta_msc,0.04520663942815274
+connectivity,DG-mo,VISp2/3,Theta_imag_coh,0.033114869998405544
+connectivity,DG-mo,VISp2/3,Theta_wpli,0.2590758904069292
+connectivity,DG-mo,VISp2/3,Theta_pli,0.14009661835748793
+connectivity,DG-mo,VISp2/3,Alpha-like_msc,0.04440217179959181
+connectivity,DG-mo,VISp2/3,Alpha-like_imag_coh,0.04290135829424699
+connectivity,DG-mo,VISp2/3,Alpha-like_wpli,0.20209219967664505
+connectivity,DG-mo,VISp2/3,Alpha-like_pli,0.16908212560386474
+connectivity,DG-mo,VISp2/3,Beta_msc,0.055939041063962705
+connectivity,DG-mo,VISp2/3,Beta_imag_coh,0.03753582996379395
+connectivity,DG-mo,VISp2/3,Beta_wpli,0.24443119137379066
+connectivity,DG-mo,VISp2/3,Beta_pli,0.16333725029377205
+connectivity,DG-mo,VISp2/3,Low gamma_msc,0.03811388796305568
+connectivity,DG-mo,VISp2/3,Low gamma_imag_coh,-0.030458419888542795
+connectivity,DG-mo,VISp2/3,Low gamma_wpli,0.1975202858051646
+connectivity,DG-mo,VISp2/3,Low gamma_pli,0.1457800511508951
+connectivity,DG-mo,VISp2/3,High gamma_msc,0.041514566787309706
+connectivity,DG-mo,VISp2/3,High gamma_imag_coh,-0.0017137129903619132
+connectivity,DG-mo,VISp2/3,High gamma_wpli,0.2481633498988423
+connectivity,DG-mo,VISp2/3,High gamma_pli,0.1659522351500306
+connectivity,DG-mo,VISp4,Theta_msc,0.05225965341056461
+connectivity,DG-mo,VISp4,Theta_imag_coh,0.05742293095854578
+connectivity,DG-mo,VISp4,Theta_wpli,0.28738424126797285
+connectivity,DG-mo,VISp4,Theta_pli,0.1497584541062802
+connectivity,DG-mo,VISp4,Alpha-like_msc,0.05470010744581808
+connectivity,DG-mo,VISp4,Alpha-like_imag_coh,-0.13519143230962136
+connectivity,DG-mo,VISp4,Alpha-like_wpli,0.2931862269134988
+connectivity,DG-mo,VISp4,Alpha-like_pli,0.13043478260869565
+connectivity,DG-mo,VISp4,Beta_msc,0.05799367174555163
+connectivity,DG-mo,VISp4,Beta_imag_coh,-0.01876498579482513
+connectivity,DG-mo,VISp4,Beta_wpli,0.25584650955663907
+connectivity,DG-mo,VISp4,Beta_pli,0.1797884841363102
+connectivity,DG-mo,VISp4,Low gamma_msc,0.058822531964577936
+connectivity,DG-mo,VISp4,Low gamma_imag_coh,-0.08215554485071955
+connectivity,DG-mo,VISp4,Low gamma_wpli,0.265383229140124
+connectivity,DG-mo,VISp4,Low gamma_pli,0.17135549872122763
+connectivity,DG-mo,VISp4,High gamma_msc,0.05411638035970336
+connectivity,DG-mo,VISp4,High gamma_imag_coh,-0.010187820203307964
+connectivity,DG-mo,VISp4,High gamma_wpli,0.23695371141895588
+connectivity,DG-mo,VISp4,High gamma_pli,0.16227801592161661
+connectivity,DG-mo,VISp5,Theta_msc,0.0364096302854696
+connectivity,DG-mo,VISp5,Theta_imag_coh,-0.02737240340594646
+connectivity,DG-mo,VISp5,Theta_wpli,0.21454571629106453
+connectivity,DG-mo,VISp5,Theta_pli,0.17874396135265702
+connectivity,DG-mo,VISp5,Alpha-like_msc,0.04544537037134666
+connectivity,DG-mo,VISp5,Alpha-like_imag_coh,0.0222475758541219
+connectivity,DG-mo,VISp5,Alpha-like_wpli,0.15057460902278982
+connectivity,DG-mo,VISp5,Alpha-like_pli,0.14009661835748793
+connectivity,DG-mo,VISp5,Beta_msc,0.02910675674223181
+connectivity,DG-mo,VISp5,Beta_imag_coh,-0.021689297387416408
+connectivity,DG-mo,VISp5,Beta_wpli,0.1709487574412545
+connectivity,DG-mo,VISp5,Beta_pli,0.13748531139835488
+connectivity,DG-mo,VISp5,Low gamma_msc,0.05440735523030312
+connectivity,DG-mo,VISp5,Low gamma_imag_coh,0.011020904355531849
+connectivity,DG-mo,VISp5,Low gamma_wpli,0.2687776324496266
+connectivity,DG-mo,VISp5,Low gamma_pli,0.18329070758738275
+connectivity,DG-mo,VISp5,High gamma_msc,0.04979147700141569
+connectivity,DG-mo,VISp5,High gamma_imag_coh,0.012675146050870561
+connectivity,DG-mo,VISp5,High gamma_wpli,0.23151027810850566
+connectivity,DG-mo,VISp5,High gamma_pli,0.15860379669320268
+connectivity,DG-mo,VISp6a,Theta_msc,0.022119363703978604
+connectivity,DG-mo,VISp6a,Theta_imag_coh,-0.09111374858344672
+connectivity,DG-mo,VISp6a,Theta_wpli,0.2082036083592706
+connectivity,DG-mo,VISp6a,Theta_pli,0.10144927536231883
+connectivity,DG-mo,VISp6a,Alpha-like_msc,0.028076547786483583
+connectivity,DG-mo,VISp6a,Alpha-like_imag_coh,-0.03699780506651844
+connectivity,DG-mo,VISp6a,Alpha-like_wpli,0.17512888576500593
+connectivity,DG-mo,VISp6a,Alpha-like_pli,0.15942028985507245
+connectivity,DG-mo,VISp6a,Beta_msc,0.03531646078033395
+connectivity,DG-mo,VISp6a,Beta_imag_coh,-0.05242178982268923
+connectivity,DG-mo,VISp6a,Beta_wpli,0.2298111233368901
+connectivity,DG-mo,VISp6a,Beta_pli,0.14453584018801413
+connectivity,DG-mo,VISp6a,Low gamma_msc,0.051923283569380696
+connectivity,DG-mo,VISp6a,Low gamma_imag_coh,-0.05005378794436849
+connectivity,DG-mo,VISp6a,Low gamma_wpli,0.2817971523999206
+connectivity,DG-mo,VISp6a,Low gamma_pli,0.1747655583972719
+connectivity,DG-mo,VISp6a,High gamma_msc,0.05198890887478476
+connectivity,DG-mo,VISp6a,High gamma_imag_coh,-0.05622974336077856
+connectivity,DG-mo,VISp6a,High gamma_wpli,0.27269793800520165
+connectivity,DG-mo,VISp6a,High gamma_pli,0.189222290263319
+connectivity,DG-mo,VISp6b,Theta_msc,0.08649369064904198
+connectivity,DG-mo,VISp6b,Theta_imag_coh,-0.0985437629049366
+connectivity,DG-mo,VISp6b,Theta_wpli,0.43773061090398874
+connectivity,DG-mo,VISp6b,Theta_pli,0.2753623188405797
+connectivity,DG-mo,VISp6b,Alpha-like_msc,0.08150099379815182
+connectivity,DG-mo,VISp6b,Alpha-like_imag_coh,-0.003024182604271559
+connectivity,DG-mo,VISp6b,Alpha-like_wpli,0.22408373488014113
+connectivity,DG-mo,VISp6b,Alpha-like_pli,0.22705314009661837
+connectivity,DG-mo,VISp6b,Beta_msc,0.03695485917277293
+connectivity,DG-mo,VISp6b,Beta_imag_coh,0.050883755325237846
+connectivity,DG-mo,VISp6b,Beta_wpli,0.21400055927333017
+connectivity,DG-mo,VISp6b,Beta_pli,0.17273795534665104
+connectivity,DG-mo,VISp6b,Low gamma_msc,0.04360428587796533
+connectivity,DG-mo,VISp6b,Low gamma_imag_coh,0.03715623605013555
+connectivity,DG-mo,VISp6b,Low gamma_wpli,0.20396739910862982
+connectivity,DG-mo,VISp6b,Low gamma_pli,0.17647058823529407
+connectivity,DG-mo,VISp6b,High gamma_msc,0.03697074109332456
+connectivity,DG-mo,VISp6b,High gamma_imag_coh,0.0027744638921764846
+connectivity,DG-mo,VISp6b,High gamma_wpli,0.2361692900246506
+connectivity,DG-mo,VISp6b,High gamma_pli,0.17819963257807714
+connectivity,DG-sg,VISp1,Theta_msc,0.030937707252160433
+connectivity,DG-sg,VISp1,Theta_imag_coh,0.10379736370173367
+connectivity,DG-sg,VISp1,Theta_wpli,0.24636863481495677
+connectivity,DG-sg,VISp1,Theta_pli,0.10144927536231883
+connectivity,DG-sg,VISp1,Alpha-like_msc,0.024275151541480005
+connectivity,DG-sg,VISp1,Alpha-like_imag_coh,0.049842064499447974
+connectivity,DG-sg,VISp1,Alpha-like_wpli,0.19350571727752067
+connectivity,DG-sg,VISp1,Alpha-like_pli,0.14009661835748793
+connectivity,DG-sg,VISp1,Beta_msc,0.028373521276296703
+connectivity,DG-sg,VISp1,Beta_imag_coh,-0.008312714917011188
+connectivity,DG-sg,VISp1,Beta_wpli,0.19755867944123978
+connectivity,DG-sg,VISp1,Beta_pli,0.16333725029377205
+connectivity,DG-sg,VISp1,Low gamma_msc,0.03744262197848497
+connectivity,DG-sg,VISp1,Low gamma_imag_coh,0.012168385631918969
+connectivity,DG-sg,VISp1,Low gamma_wpli,0.21893228446369678
+connectivity,DG-sg,VISp1,Low gamma_pli,0.15430520034100595
+connectivity,DG-sg,VISp1,High gamma_msc,0.04446798771686344
+connectivity,DG-sg,VISp1,High gamma_imag_coh,0.018560420238990915
+connectivity,DG-sg,VISp1,High gamma_wpli,0.2473003821589706
+connectivity,DG-sg,VISp1,High gamma_pli,0.15860379669320265
+connectivity,DG-sg,VISp2/3,Theta_msc,0.03374336733792324
+connectivity,DG-sg,VISp2/3,Theta_imag_coh,0.049835032276937946
+connectivity,DG-sg,VISp2/3,Theta_wpli,0.14209378433530087
+connectivity,DG-sg,VISp2/3,Theta_pli,0.12077294685990338
+connectivity,DG-sg,VISp2/3,Alpha-like_msc,0.04638158283824006
+connectivity,DG-sg,VISp2/3,Alpha-like_imag_coh,0.06551523497295596
+connectivity,DG-sg,VISp2/3,Alpha-like_wpli,0.14863570741018217
+connectivity,DG-sg,VISp2/3,Alpha-like_pli,0.1111111111111111
+connectivity,DG-sg,VISp2/3,Beta_msc,0.03774706124323342
+connectivity,DG-sg,VISp2/3,Beta_imag_coh,0.029494998624860432
+connectivity,DG-sg,VISp2/3,Beta_wpli,0.22485294448406784
+connectivity,DG-sg,VISp2/3,Beta_pli,0.15158636897767336
+connectivity,DG-sg,VISp2/3,Low gamma_msc,0.05423446542257993
+connectivity,DG-sg,VISp2/3,Low gamma_imag_coh,-0.02621392431063171
+connectivity,DG-sg,VISp2/3,Low gamma_wpli,0.21841112952693753
+connectivity,DG-sg,VISp2/3,Low gamma_pli,0.14578005115089512
+connectivity,DG-sg,VISp2/3,High gamma_msc,0.04778710800471149
+connectivity,DG-sg,VISp2/3,High gamma_imag_coh,0.005347375728432498
+connectivity,DG-sg,VISp2/3,High gamma_wpli,0.23091858620891945
+connectivity,DG-sg,VISp2/3,High gamma_pli,0.161053276178812
+connectivity,DG-sg,VISp4,Theta_msc,0.0348490338271586
+connectivity,DG-sg,VISp4,Theta_imag_coh,0.004297289413880061
+connectivity,DG-sg,VISp4,Theta_wpli,0.18124447545750508
+connectivity,DG-sg,VISp4,Theta_pli,0.10144927536231886
+connectivity,DG-sg,VISp4,Alpha-like_msc,0.04106281989761252
+connectivity,DG-sg,VISp4,Alpha-like_imag_coh,-0.015468932146838255
+connectivity,DG-sg,VISp4,Alpha-like_wpli,0.25154456414829063
+connectivity,DG-sg,VISp4,Alpha-like_pli,0.1111111111111111
+connectivity,DG-sg,VISp4,Beta_msc,0.03837106446470708
+connectivity,DG-sg,VISp4,Beta_imag_coh,0.032608772118130375
+connectivity,DG-sg,VISp4,Beta_wpli,0.24878869567320702
+connectivity,DG-sg,VISp4,Beta_pli,0.19858989424206816
+connectivity,DG-sg,VISp4,Low gamma_msc,0.050252594328898975
+connectivity,DG-sg,VISp4,Low gamma_imag_coh,-0.048583010358293245
+connectivity,DG-sg,VISp4,Low gamma_wpli,0.2473380852994379
+connectivity,DG-sg,VISp4,Low gamma_pli,0.15601023017902813
+connectivity,DG-sg,VISp4,High gamma_msc,0.03165667619260432
+connectivity,DG-sg,VISp4,High gamma_imag_coh,-0.015407071347127176
+connectivity,DG-sg,VISp4,High gamma_wpli,0.20132767086171363
+connectivity,DG-sg,VISp4,High gamma_pli,0.18064911206368642
+connectivity,DG-sg,VISp5,Theta_msc,0.051657343237603785
+connectivity,DG-sg,VISp5,Theta_imag_coh,-0.10041117875117939
+connectivity,DG-sg,VISp5,Theta_wpli,0.21144942352673085
+connectivity,DG-sg,VISp5,Theta_pli,0.16908212560386474
+connectivity,DG-sg,VISp5,Alpha-like_msc,0.048138379909974785
+connectivity,DG-sg,VISp5,Alpha-like_imag_coh,0.00852039878780948
+connectivity,DG-sg,VISp5,Alpha-like_wpli,0.12938652197936454
+connectivity,DG-sg,VISp5,Alpha-like_pli,0.1690821256038647
+connectivity,DG-sg,VISp5,Beta_msc,0.045398387572312425
+connectivity,DG-sg,VISp5,Beta_imag_coh,-0.05290553038020207
+connectivity,DG-sg,VISp5,Beta_wpli,0.27105563264981625
+connectivity,DG-sg,VISp5,Beta_pli,0.17508813160987072
+connectivity,DG-sg,VISp5,Low gamma_msc,0.04319142893353946
+connectivity,DG-sg,VISp5,Low gamma_imag_coh,-0.05881759491684774
+connectivity,DG-sg,VISp5,Low gamma_wpli,0.2441966507379288
+connectivity,DG-sg,VISp5,Low gamma_pli,0.16112531969309463
+connectivity,DG-sg,VISp5,High gamma_msc,0.0521010587197182
+connectivity,DG-sg,VISp5,High gamma_imag_coh,-0.00539934676927582
+connectivity,DG-sg,VISp5,High gamma_wpli,0.22712936098928782
+connectivity,DG-sg,VISp5,High gamma_pli,0.15615431720759337
+connectivity,DG-sg,VISp6a,Theta_msc,0.05309011389966079
+connectivity,DG-sg,VISp6a,Theta_imag_coh,-0.10336149429577172
+connectivity,DG-sg,VISp6a,Theta_wpli,0.23017540304807177
+connectivity,DG-sg,VISp6a,Theta_pli,0.15942028985507245
+connectivity,DG-sg,VISp6a,Alpha-like_msc,0.05544845145849579
+connectivity,DG-sg,VISp6a,Alpha-like_imag_coh,-0.16233298215450126
+connectivity,DG-sg,VISp6a,Alpha-like_wpli,0.3112009874338748
+connectivity,DG-sg,VISp6a,Alpha-like_pli,0.21739130434782608
+connectivity,DG-sg,VISp6a,Beta_msc,0.041549440218271526
+connectivity,DG-sg,VISp6a,Beta_imag_coh,-0.0235437671959813
+connectivity,DG-sg,VISp6a,Beta_wpli,0.2574879177200349
+connectivity,DG-sg,VISp6a,Beta_pli,0.16333725029377202
+connectivity,DG-sg,VISp6a,Low gamma_msc,0.05282467806459099
+connectivity,DG-sg,VISp6a,Low gamma_imag_coh,-0.01522210254898235
+connectivity,DG-sg,VISp6a,Low gamma_wpli,0.2283060360943893
+connectivity,DG-sg,VISp6a,Low gamma_pli,0.15089514066496165
+connectivity,DG-sg,VISp6a,High gamma_msc,0.03969788648232047
+connectivity,DG-sg,VISp6a,High gamma_imag_coh,0.028666534914639972
+connectivity,DG-sg,VISp6a,High gamma_wpli,0.2469435081339438
+connectivity,DG-sg,VISp6a,High gamma_pli,0.1855480710349051
+connectivity,DG-sg,VISp6b,Theta_msc,0.06476937144960765
+connectivity,DG-sg,VISp6b,Theta_imag_coh,-0.11409516050938685
+connectivity,DG-sg,VISp6b,Theta_wpli,0.276133788054436
+connectivity,DG-sg,VISp6b,Theta_pli,0.14009661835748793
+connectivity,DG-sg,VISp6b,Alpha-like_msc,0.058514245398689546
+connectivity,DG-sg,VISp6b,Alpha-like_imag_coh,-0.09962589009302811
+connectivity,DG-sg,VISp6b,Alpha-like_wpli,0.25924863196550124
+connectivity,DG-sg,VISp6b,Alpha-like_pli,0.19806763285024157
+connectivity,DG-sg,VISp6b,Beta_msc,0.046400281605011154
+connectivity,DG-sg,VISp6b,Beta_imag_coh,-0.005779258857277529
+connectivity,DG-sg,VISp6b,Beta_wpli,0.23402153363834688
+connectivity,DG-sg,VISp6b,Beta_pli,0.14688601645123384
+connectivity,DG-sg,VISp6b,Low gamma_msc,0.034489573694319986
+connectivity,DG-sg,VISp6b,Low gamma_imag_coh,-0.0003224276499558091
+connectivity,DG-sg,VISp6b,Low gamma_wpli,0.2062984801526034
+connectivity,DG-sg,VISp6b,Low gamma_pli,0.16794543904518328
+connectivity,DG-sg,VISp6b,High gamma_msc,0.04440556474812317
+connectivity,DG-sg,VISp6b,High gamma_imag_coh,0.007860734123887584
+connectivity,DG-sg,VISp6b,High gamma_wpli,0.2423338362132018
+connectivity,DG-sg,VISp6b,High gamma_pli,0.16962645437844454
+connectivity,VISp1,VISp2/3,Theta_msc,0.14390332224542723
+connectivity,VISp1,VISp2/3,Theta_imag_coh,-0.19784250905741388
+connectivity,VISp1,VISp2/3,Theta_wpli,0.3945923247822286
+connectivity,VISp1,VISp2/3,Theta_pli,0.15942028985507245
+connectivity,VISp1,VISp2/3,Alpha-like_msc,0.05586699059870386
+connectivity,VISp1,VISp2/3,Alpha-like_imag_coh,0.03934716317080145
+connectivity,VISp1,VISp2/3,Alpha-like_wpli,0.2808758714536015
+connectivity,VISp1,VISp2/3,Alpha-like_pli,0.2173913043478261
+connectivity,VISp1,VISp2/3,Beta_msc,0.04016111243946744
+connectivity,VISp1,VISp2/3,Beta_imag_coh,-0.005085987601611489
+connectivity,VISp1,VISp2/3,Beta_wpli,0.23038192321671247
+connectivity,VISp1,VISp2/3,Beta_pli,0.16568742655699178
+connectivity,VISp1,VISp2/3,Low gamma_msc,0.05120746117910594
+connectivity,VISp1,VISp2/3,Low gamma_imag_coh,-0.028315754231858056
+connectivity,VISp1,VISp2/3,Low gamma_wpli,0.28498516455020895
+connectivity,VISp1,VISp2/3,Low gamma_pli,0.16794543904518325
+connectivity,VISp1,VISp2/3,High gamma_msc,0.047617602579058234
+connectivity,VISp1,VISp2/3,High gamma_imag_coh,0.02522053883414322
+connectivity,VISp1,VISp2/3,High gamma_wpli,0.23361015145668262
+connectivity,VISp1,VISp2/3,High gamma_pli,0.15615431720759335
+connectivity,VISp1,VISp4,Theta_msc,0.11341021260292293
+connectivity,VISp1,VISp4,Theta_imag_coh,0.11765603091422926
+connectivity,VISp1,VISp4,Theta_wpli,0.32066753134512144
+connectivity,VISp1,VISp4,Theta_pli,0.14975845410628022
+connectivity,VISp1,VISp4,Alpha-like_msc,0.07369387511411075
+connectivity,VISp1,VISp4,Alpha-like_imag_coh,0.23505536834754925
+connectivity,VISp1,VISp4,Alpha-like_wpli,0.4462231084161083
+connectivity,VISp1,VISp4,Alpha-like_pli,0.22705314009661834
+connectivity,VISp1,VISp4,Beta_msc,0.0364300165530917
+connectivity,VISp1,VISp4,Beta_imag_coh,0.02355978023377003
+connectivity,VISp1,VISp4,Beta_wpli,0.21477412810361524
+connectivity,VISp1,VISp4,Beta_pli,0.17978848413631027
+connectivity,VISp1,VISp4,Low gamma_msc,0.047579370644616786
+connectivity,VISp1,VISp4,Low gamma_imag_coh,-0.04162645165944976
+connectivity,VISp1,VISp4,Low gamma_wpli,0.24187142308327006
+connectivity,VISp1,VISp4,Low gamma_pli,0.16794543904518325
+connectivity,VISp1,VISp4,High gamma_msc,0.03870563188173891
+connectivity,VISp1,VISp4,High gamma_imag_coh,-0.019167715072150242
+connectivity,VISp1,VISp4,High gamma_wpli,0.23905518454548189
+connectivity,VISp1,VISp4,High gamma_pli,0.1659522351500306
+connectivity,VISp1,VISp5,Theta_msc,0.035985250373075935
+connectivity,VISp1,VISp5,Theta_imag_coh,-0.03066877272591207
+connectivity,VISp1,VISp5,Theta_wpli,0.23681655709794983
+connectivity,VISp1,VISp5,Theta_pli,0.1690821256038647
+connectivity,VISp1,VISp5,Alpha-like_msc,0.017541201626218195
+connectivity,VISp1,VISp5,Alpha-like_imag_coh,0.00040689016375738344
+connectivity,VISp1,VISp5,Alpha-like_wpli,0.15961478359281278
+connectivity,VISp1,VISp5,Alpha-like_pli,0.1690821256038647
+connectivity,VISp1,VISp5,Beta_msc,0.046922084700829064
+connectivity,VISp1,VISp5,Beta_imag_coh,0.07864558102247858
+connectivity,VISp1,VISp5,Beta_wpli,0.23533096236902762
+connectivity,VISp1,VISp5,Beta_pli,0.15628672150411282
+connectivity,VISp1,VISp5,Low gamma_msc,0.03462008598089821
+connectivity,VISp1,VISp5,Low gamma_imag_coh,0.024606144055265386
+connectivity,VISp1,VISp5,Low gamma_wpli,0.20105961959568042
+connectivity,VISp1,VISp5,Low gamma_pli,0.13725490196078433
+connectivity,VISp1,VISp5,High gamma_msc,0.040748812993276644
+connectivity,VISp1,VISp5,High gamma_imag_coh,-0.017213676033491304
+connectivity,VISp1,VISp5,High gamma_wpli,0.22357341607924677
+connectivity,VISp1,VISp5,High gamma_pli,0.16962645437844456
+connectivity,VISp1,VISp6a,Theta_msc,0.04525971114683096
+connectivity,VISp1,VISp6a,Theta_imag_coh,-0.01465342754427857
+connectivity,VISp1,VISp6a,Theta_wpli,0.15415193244708464
+connectivity,VISp1,VISp6a,Theta_pli,0.2560386473429952
+connectivity,VISp1,VISp6a,Alpha-like_msc,0.07147296968030334
+connectivity,VISp1,VISp6a,Alpha-like_imag_coh,-0.14888168518690115
+connectivity,VISp1,VISp6a,Alpha-like_wpli,0.314685107774193
+connectivity,VISp1,VISp6a,Alpha-like_pli,0.22705314009661834
+connectivity,VISp1,VISp6a,Beta_msc,0.027951823329906235
+connectivity,VISp1,VISp6a,Beta_imag_coh,0.004181861592992067
+connectivity,VISp1,VISp6a,Beta_wpli,0.1989502263716749
+connectivity,VISp1,VISp6a,Beta_pli,0.16098707403055232
+connectivity,VISp1,VISp6a,Low gamma_msc,0.04596316232382373
+connectivity,VISp1,VISp6a,Low gamma_imag_coh,0.0483948514565372
+connectivity,VISp1,VISp6a,Low gamma_wpli,0.27580368453684584
+connectivity,VISp1,VISp6a,Low gamma_pli,0.15942028985507245
+connectivity,VISp1,VISp6a,High gamma_msc,0.05109489404534474
+connectivity,VISp1,VISp6a,High gamma_imag_coh,-0.00789832822541559
+connectivity,VISp1,VISp6a,High gamma_wpli,0.21704236468740548
+connectivity,VISp1,VISp6a,High gamma_pli,0.1598285364360073
+connectivity,VISp1,VISp6b,Theta_msc,0.04388470549436586
+connectivity,VISp1,VISp6b,Theta_imag_coh,-0.022733640889434796
+connectivity,VISp1,VISp6b,Theta_wpli,0.2678074433685331
+connectivity,VISp1,VISp6b,Theta_pli,0.1111111111111111
+connectivity,VISp1,VISp6b,Alpha-like_msc,0.062481221314069045
+connectivity,VISp1,VISp6b,Alpha-like_imag_coh,-0.03836243990354557
+connectivity,VISp1,VISp6b,Alpha-like_wpli,0.2235909147430861
+connectivity,VISp1,VISp6b,Alpha-like_pli,0.18840579710144928
+connectivity,VISp1,VISp6b,Beta_msc,0.05217547313833491
+connectivity,VISp1,VISp6b,Beta_imag_coh,0.042069855038873546
+connectivity,VISp1,VISp6b,Beta_wpli,0.24678476919033265
+connectivity,VISp1,VISp6b,Beta_pli,0.17743830787309048
+connectivity,VISp1,VISp6b,Low gamma_msc,0.0360377641870064
+connectivity,VISp1,VISp6b,Low gamma_imag_coh,-0.020634159881191782
+connectivity,VISp1,VISp6b,Low gamma_wpli,0.20043842432474773
+connectivity,VISp1,VISp6b,Low gamma_pli,0.15260017050298383
+connectivity,VISp1,VISp6b,High gamma_msc,0.04580491507966343
+connectivity,VISp1,VISp6b,High gamma_imag_coh,0.022575736312532343
+connectivity,VISp1,VISp6b,High gamma_wpli,0.25130052612245257
+connectivity,VISp1,VISp6b,High gamma_pli,0.1696264543784446
+connectivity,VISp2/3,VISp4,Theta_msc,0.22026290325710024
+connectivity,VISp2/3,VISp4,Theta_imag_coh,-0.2050002580048993
+connectivity,VISp2/3,VISp4,Theta_wpli,0.44988550277711326
+connectivity,VISp2/3,VISp4,Theta_pli,0.2077294685990338
+connectivity,VISp2/3,VISp4,Alpha-like_msc,0.08694213596944357
+connectivity,VISp2/3,VISp4,Alpha-like_imag_coh,0.07278235746206475
+connectivity,VISp2/3,VISp4,Alpha-like_wpli,0.1524236109071372
+connectivity,VISp2/3,VISp4,Alpha-like_pli,0.13043478260869568
+connectivity,VISp2/3,VISp4,Beta_msc,0.03427638926884529
+connectivity,VISp2/3,VISp4,Beta_imag_coh,-0.010010562029999575
+connectivity,VISp2/3,VISp4,Beta_wpli,0.18608609048330108
+connectivity,VISp2/3,VISp4,Beta_pli,0.16568742655699176
+connectivity,VISp2/3,VISp4,Low gamma_msc,0.05149950083630517
+connectivity,VISp2/3,VISp4,Low gamma_imag_coh,0.020806609463505873
+connectivity,VISp2/3,VISp4,Low gamma_wpli,0.23473154948799185
+connectivity,VISp2/3,VISp4,Low gamma_pli,0.16624040920716107
+connectivity,VISp2/3,VISp4,High gamma_msc,0.04919841979197132
+connectivity,VISp2/3,VISp4,High gamma_imag_coh,0.007060506986700103
+connectivity,VISp2/3,VISp4,High gamma_wpli,0.195328680491325
+connectivity,VISp2/3,VISp4,High gamma_pli,0.16472749540722592
+connectivity,VISp2/3,VISp5,Theta_msc,0.0721928731905679
+connectivity,VISp2/3,VISp5,Theta_imag_coh,0.14367453282945805
+connectivity,VISp2/3,VISp5,Theta_wpli,0.37408583669359907
+connectivity,VISp2/3,VISp5,Theta_pli,0.22705314009661837
+connectivity,VISp2/3,VISp5,Alpha-like_msc,0.07088057063025063
+connectivity,VISp2/3,VISp5,Alpha-like_imag_coh,0.1397334306777118
+connectivity,VISp2/3,VISp5,Alpha-like_wpli,0.2732411962540592
+connectivity,VISp2/3,VISp5,Alpha-like_pli,0.2946859903381643
+connectivity,VISp2/3,VISp5,Beta_msc,0.05066200590192671
+connectivity,VISp2/3,VISp5,Beta_imag_coh,-0.019891830433957116
+connectivity,VISp2/3,VISp5,Beta_wpli,0.2645529906209635
+connectivity,VISp2/3,VISp5,Beta_pli,0.18448883666274973
+connectivity,VISp2/3,VISp5,Low gamma_msc,0.0558354166554552
+connectivity,VISp2/3,VISp5,Low gamma_imag_coh,-0.01979259550850741
+connectivity,VISp2/3,VISp5,Low gamma_wpli,0.2396707736988669
+connectivity,VISp2/3,VISp5,Low gamma_pli,0.15260017050298377
+connectivity,VISp2/3,VISp5,High gamma_msc,0.059648677232268334
+connectivity,VISp2/3,VISp5,High gamma_imag_coh,0.008683383250581534
+connectivity,VISp2/3,VISp5,High gamma_wpli,0.2532881559090623
+connectivity,VISp2/3,VISp5,High gamma_pli,0.192896509491733
+connectivity,VISp2/3,VISp6a,Theta_msc,0.05203046002448738
+connectivity,VISp2/3,VISp6a,Theta_imag_coh,0.0504826962138929
+connectivity,VISp2/3,VISp6a,Theta_wpli,0.19908175900215974
+connectivity,VISp2/3,VISp6a,Theta_pli,0.1497584541062802
+connectivity,VISp2/3,VISp6a,Alpha-like_msc,0.0635752456493351
+connectivity,VISp2/3,VISp6a,Alpha-like_imag_coh,0.08467633700523036
+connectivity,VISp2/3,VISp6a,Alpha-like_wpli,0.20654656311853867
+connectivity,VISp2/3,VISp6a,Alpha-like_pli,0.18840579710144928
+connectivity,VISp2/3,VISp6a,Beta_msc,0.038373460884391856
+connectivity,VISp2/3,VISp6a,Beta_imag_coh,0.05271425624645902
+connectivity,VISp2/3,VISp6a,Beta_wpli,0.22882940672265373
+connectivity,VISp2/3,VISp6a,Beta_pli,0.20799059929494712
+connectivity,VISp2/3,VISp6a,Low gamma_msc,0.05987734259301316
+connectivity,VISp2/3,VISp6a,Low gamma_imag_coh,-0.03295122993663369
+connectivity,VISp2/3,VISp6a,Low gamma_wpli,0.22889969533419688
+connectivity,VISp2/3,VISp6a,Low gamma_pli,0.17647058823529407
+connectivity,VISp2/3,VISp6a,High gamma_msc,0.04562312609725981
+connectivity,VISp2/3,VISp6a,High gamma_imag_coh,-0.025652238527999444
+connectivity,VISp2/3,VISp6a,High gamma_wpli,0.2460003874013327
+connectivity,VISp2/3,VISp6a,High gamma_pli,0.14880587875076542
+connectivity,VISp2/3,VISp6b,Theta_msc,0.04830228070037391
+connectivity,VISp2/3,VISp6b,Theta_imag_coh,0.05164606834259324
+connectivity,VISp2/3,VISp6b,Theta_wpli,0.1580909823688467
+connectivity,VISp2/3,VISp6b,Theta_pli,0.12077294685990338
+connectivity,VISp2/3,VISp6b,Alpha-like_msc,0.07092306899186983
+connectivity,VISp2/3,VISp6b,Alpha-like_imag_coh,0.07664269509298502
+connectivity,VISp2/3,VISp6b,Alpha-like_wpli,0.28330624757112
+connectivity,VISp2/3,VISp6b,Alpha-like_pli,0.26570048309178745
+connectivity,VISp2/3,VISp6b,Beta_msc,0.06226859593107728
+connectivity,VISp2/3,VISp6b,Beta_imag_coh,0.072652247046913
+connectivity,VISp2/3,VISp6b,Beta_wpli,0.2642661895905956
+connectivity,VISp2/3,VISp6b,Beta_pli,0.21739130434782608
+connectivity,VISp2/3,VISp6b,Low gamma_msc,0.049026394477086045
+connectivity,VISp2/3,VISp6b,Low gamma_imag_coh,0.01454472417697615
+connectivity,VISp2/3,VISp6b,Low gamma_wpli,0.2524550089117156
+connectivity,VISp2/3,VISp6b,Low gamma_pli,0.17476555839727195
+connectivity,VISp2/3,VISp6b,High gamma_msc,0.0550392686534185
+connectivity,VISp2/3,VISp6b,High gamma_imag_coh,0.04102019875397828
+connectivity,VISp2/3,VISp6b,High gamma_wpli,0.2620845015095288
+connectivity,VISp2/3,VISp6b,High gamma_pli,0.16962645437844454
+connectivity,VISp4,VISp5,Theta_msc,0.12423557837936161
+connectivity,VISp4,VISp5,Theta_imag_coh,0.21753266227729753
+connectivity,VISp4,VISp5,Theta_wpli,0.45172476196600325
+connectivity,VISp4,VISp5,Theta_pli,0.21739130434782605
+connectivity,VISp4,VISp5,Alpha-like_msc,0.14048652456368085
+connectivity,VISp4,VISp5,Alpha-like_imag_coh,0.2260800589225441
+connectivity,VISp4,VISp5,Alpha-like_wpli,0.43853381585214357
+connectivity,VISp4,VISp5,Alpha-like_pli,0.2657004830917875
+connectivity,VISp4,VISp5,Beta_msc,0.07675232300870867
+connectivity,VISp4,VISp5,Beta_imag_coh,-0.03250210150569442
+connectivity,VISp4,VISp5,Beta_wpli,0.23989119627657018
+connectivity,VISp4,VISp5,Beta_pli,0.20329024676850765
+connectivity,VISp4,VISp5,Low gamma_msc,0.08447555704988201
+connectivity,VISp4,VISp5,Low gamma_imag_coh,-0.1638401394384308
+connectivity,VISp4,VISp5,Low gamma_wpli,0.3591202333137889
+connectivity,VISp4,VISp5,Low gamma_pli,0.20886615515771526
+connectivity,VISp4,VISp5,High gamma_msc,0.07887117751103596
+connectivity,VISp4,VISp5,High gamma_imag_coh,-0.10055706862503465
+connectivity,VISp4,VISp5,High gamma_wpli,0.28495378762372775
+connectivity,VISp4,VISp5,High gamma_pli,0.18432333129210043
+connectivity,VISp4,VISp6a,Theta_msc,0.08615447517534215
+connectivity,VISp4,VISp6a,Theta_imag_coh,0.13412504656322463
+connectivity,VISp4,VISp6a,Theta_wpli,0.28271314795742153
+connectivity,VISp4,VISp6a,Theta_pli,0.2367149758454106
+connectivity,VISp4,VISp6a,Alpha-like_msc,0.046681640075431935
+connectivity,VISp4,VISp6a,Alpha-like_imag_coh,0.04098365769628935
+connectivity,VISp4,VISp6a,Alpha-like_wpli,0.1280743885299198
+connectivity,VISp4,VISp6a,Alpha-like_pli,0.16908212560386474
+connectivity,VISp4,VISp6a,Beta_msc,0.07914909665329883
+connectivity,VISp4,VISp6a,Beta_imag_coh,0.052100811749859643
+connectivity,VISp4,VISp6a,Beta_wpli,0.2146154093859321
+connectivity,VISp4,VISp6a,Beta_pli,0.17508813160987077
+connectivity,VISp4,VISp6a,Low gamma_msc,0.060026130191766315
+connectivity,VISp4,VISp6a,Low gamma_imag_coh,-0.03491477860723825
+connectivity,VISp4,VISp6a,Low gamma_wpli,0.18775770637456005
+connectivity,VISp4,VISp6a,Low gamma_pli,0.18329070758738278
+connectivity,VISp4,VISp6a,High gamma_msc,0.058570371109586586
+connectivity,VISp4,VISp6a,High gamma_imag_coh,0.011369500344521366
+connectivity,VISp4,VISp6a,High gamma_wpli,0.2425807030933165
+connectivity,VISp4,VISp6a,High gamma_pli,0.15125535823637476
+connectivity,VISp4,VISp6b,Theta_msc,0.1687778904694708
+connectivity,VISp4,VISp6b,Theta_imag_coh,0.10116497763697599
+connectivity,VISp4,VISp6b,Theta_wpli,0.28206540630719945
+connectivity,VISp4,VISp6b,Theta_pli,0.1497584541062802
+connectivity,VISp4,VISp6b,Alpha-like_msc,0.12084981192176869
+connectivity,VISp4,VISp6b,Alpha-like_imag_coh,0.10873109376910825
+connectivity,VISp4,VISp6b,Alpha-like_wpli,0.2845314127278051
+connectivity,VISp4,VISp6b,Alpha-like_pli,0.23671497584541065
+connectivity,VISp4,VISp6b,Beta_msc,0.07588957620206788
+connectivity,VISp4,VISp6b,Beta_imag_coh,0.10867698440474967
+connectivity,VISp4,VISp6b,Beta_wpli,0.25068998419800514
+connectivity,VISp4,VISp6b,Beta_pli,0.14218566392479437
+connectivity,VISp4,VISp6b,Low gamma_msc,0.05853614465652358
+connectivity,VISp4,VISp6b,Low gamma_imag_coh,0.07128049577298622
+connectivity,VISp4,VISp6b,Low gamma_wpli,0.27196130749821246
+connectivity,VISp4,VISp6b,Low gamma_pli,0.20034100596760443
+connectivity,VISp4,VISp6b,High gamma_msc,0.05365070924538861
+connectivity,VISp4,VISp6b,High gamma_imag_coh,0.0470811857418444
+connectivity,VISp4,VISp6b,High gamma_wpli,0.25631777458791705
+connectivity,VISp4,VISp6b,High gamma_pli,0.1500306184935701
+connectivity,VISp5,VISp6a,Theta_msc,0.14792349399301122
+connectivity,VISp5,VISp6a,Theta_imag_coh,-0.05572188761265161
+connectivity,VISp5,VISp6a,Theta_wpli,0.3207471054161715
+connectivity,VISp5,VISp6a,Theta_pli,0.23671497584541065
+connectivity,VISp5,VISp6a,Alpha-like_msc,0.028939056804098154
+connectivity,VISp5,VISp6a,Alpha-like_imag_coh,0.017217381244565247
+connectivity,VISp5,VISp6a,Alpha-like_wpli,0.14574568528614937
+connectivity,VISp5,VISp6a,Alpha-like_pli,0.13043478260869568
+connectivity,VISp5,VISp6a,Beta_msc,0.05278343946683128
+connectivity,VISp5,VISp6a,Beta_imag_coh,-0.04590858207381368
+connectivity,VISp5,VISp6a,Beta_wpli,0.2451831629961775
+connectivity,VISp5,VISp6a,Beta_pli,0.18683901292596944
+connectivity,VISp5,VISp6a,Low gamma_msc,0.08436764708973565
+connectivity,VISp5,VISp6a,Low gamma_imag_coh,-0.19576962350720764
+connectivity,VISp5,VISp6a,Low gamma_wpli,0.4020595357095787
+connectivity,VISp5,VISp6a,Low gamma_pli,0.24808184143222503
+connectivity,VISp5,VISp6a,High gamma_msc,0.08898093675305034
+connectivity,VISp5,VISp6a,High gamma_imag_coh,-0.1969708479017769
+connectivity,VISp5,VISp6a,High gamma_wpli,0.3877835943083157
+connectivity,VISp5,VISp6a,High gamma_pli,0.2149418248622168
+connectivity,VISp5,VISp6b,Theta_msc,0.1469708449343736
+connectivity,VISp5,VISp6b,Theta_imag_coh,0.19610227994869592
+connectivity,VISp5,VISp6b,Theta_wpli,0.4019748207147458
+connectivity,VISp5,VISp6b,Theta_pli,0.23671497584541065
+connectivity,VISp5,VISp6b,Alpha-like_msc,0.11427354141045365
+connectivity,VISp5,VISp6b,Alpha-like_imag_coh,0.06482624957293827
+connectivity,VISp5,VISp6b,Alpha-like_wpli,0.13528748011891667
+connectivity,VISp5,VISp6b,Alpha-like_pli,0.1111111111111111
+connectivity,VISp5,VISp6b,Beta_msc,0.07980184169985667
+connectivity,VISp5,VISp6b,Beta_imag_coh,-0.01344696431837497
+connectivity,VISp5,VISp6b,Beta_wpli,0.22032083815768794
+connectivity,VISp5,VISp6b,Beta_pli,0.11633372502937722
+connectivity,VISp5,VISp6b,Low gamma_msc,0.07213253230021098
+connectivity,VISp5,VISp6b,Low gamma_imag_coh,-0.07363560579673718
+connectivity,VISp5,VISp6b,Low gamma_wpli,0.28392988100575084
+connectivity,VISp5,VISp6b,Low gamma_pli,0.1713554987212276
+connectivity,VISp5,VISp6b,High gamma_msc,0.05656782372491282
+connectivity,VISp5,VISp6b,High gamma_imag_coh,-0.05159322602828991
+connectivity,VISp5,VISp6b,High gamma_wpli,0.23158094885714234
+connectivity,VISp5,VISp6b,High gamma_pli,0.17085119412124922
+connectivity,VISp6a,VISp6b,Theta_msc,0.327381693645746
+connectivity,VISp6a,VISp6b,Theta_imag_coh,0.1819650544222968
+connectivity,VISp6a,VISp6b,Theta_wpli,0.4426123730195324
+connectivity,VISp6a,VISp6b,Theta_pli,0.2463768115942029
+connectivity,VISp6a,VISp6b,Alpha-like_msc,0.3604936437923032
+connectivity,VISp6a,VISp6b,Alpha-like_imag_coh,0.059259331260649466
+connectivity,VISp6a,VISp6b,Alpha-like_wpli,0.29923234195719484
+connectivity,VISp6a,VISp6b,Alpha-like_pli,0.20772946859903385
+connectivity,VISp6a,VISp6b,Beta_msc,0.11042638907493925
+connectivity,VISp6a,VISp6b,Beta_imag_coh,-0.024063943834359416
+connectivity,VISp6a,VISp6b,Beta_wpli,0.18340308799670457
+connectivity,VISp6a,VISp6b,Beta_pli,0.16098707403055232
+connectivity,VISp6a,VISp6b,Low gamma_msc,0.07165796082991573
+connectivity,VISp6a,VISp6b,Low gamma_imag_coh,-0.06169767729199067
+connectivity,VISp6a,VISp6b,Low gamma_wpli,0.23456873141525186
+connectivity,VISp6a,VISp6b,Low gamma_pli,0.16112531969309463
+connectivity,VISp6a,VISp6b,High gamma_msc,0.059949009662955854
+connectivity,VISp6a,VISp6b,High gamma_imag_coh,-0.05807427270144195
+connectivity,VISp6a,VISp6b,High gamma_wpli,0.25406664586140565
+connectivity,VISp6a,VISp6b,High gamma_pli,0.18309859154929573
