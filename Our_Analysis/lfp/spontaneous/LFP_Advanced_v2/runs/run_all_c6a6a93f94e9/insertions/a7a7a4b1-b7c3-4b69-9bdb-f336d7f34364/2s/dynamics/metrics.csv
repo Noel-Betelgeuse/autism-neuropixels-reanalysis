@@ -1,0 +1,112 @@
+domain,region,site,metric,value
+bursts,MOs,ALL,Theta_rate_hz,0.0
+bursts,MOs,ALL,Theta_occupancy,0.0
+bursts,MOs,ALL,Theta_window_rate_sd,0.0
+bursts,MOs,ALL,Alpha-like_rate_hz,0.2479023646071701
+bursts,MOs,ALL,Alpha-like_occupancy,0.10568268497330284
+bursts,MOs,ALL,Alpha-like_window_rate_sd,0.35213930802096477
+bursts,MOs,ALL,Alpha-like_duration_s,0.37
+bursts,MOs,ALL,Alpha-like_peak_uv,18.343931255228227
+bursts,MOs,ALL,Alpha-like_interburst_s,0.497
+bursts,MOs,ALL,Beta_rate_hz,0.10917030567685589
+bursts,MOs,ALL,Beta_occupancy,0.0195414847161572
+bursts,MOs,ALL,Beta_window_rate_sd,0.25987730817113724
+bursts,MOs,ALL,Beta_duration_s,0.178
+bursts,MOs,ALL,Beta_peak_uv,50.536685184500485
+bursts,MOs,ALL,Beta_interburst_s,0.632
+bursts,MOs,ALL,Low gamma_rate_hz,0.44858523119392685
+bursts,MOs,ALL,Low gamma_occupancy,0.04051069703243618
+bursts,MOs,ALL,Low gamma_window_rate_sd,0.4169443055070591
+bursts,MOs,ALL,Low gamma_duration_s,0.084
+bursts,MOs,ALL,Low gamma_peak_uv,33.21679029814905
+bursts,MOs,ALL,Low gamma_interburst_s,0.344
+bursts,MOs,ALL,High gamma_rate_hz,1.6429539295392952
+bursts,MOs,ALL,High gamma_occupancy,0.08746612466124659
+bursts,MOs,ALL,High gamma_window_rate_sd,1.0633025823658204
+bursts,MOs,ALL,High gamma_duration_s,0.046
+bursts,MOs,ALL,High gamma_peak_uv,16.401981193785705
+bursts,MOs,ALL,High gamma_interburst_s,0.245
+bursts,MOs,MOs1,Theta_rate_hz,0.02222222222222222
+bursts,MOs,MOs1,Theta_occupancy,0.013333333333333332
+bursts,MOs,MOs1,Theta_window_rate_sd,0.11967032904743342
+bursts,MOs,MOs1,Theta_duration_s,0.6
+bursts,MOs,MOs1,Theta_peak_uv,63.64088487233056
+bursts,MOs,MOs1,Alpha-like_rate_hz,0.2097635392829901
+bursts,MOs,MOs1,Alpha-like_occupancy,0.10995423340961098
+bursts,MOs,MOs1,Alpha-like_window_rate_sd,0.3127616221749948
+bursts,MOs,MOs1,Alpha-like_duration_s,0.552
+bursts,MOs,MOs1,Alpha-like_peak_uv,37.8645967976882
+bursts,MOs,MOs1,Alpha-like_interburst_s,0.916
+bursts,MOs,MOs1,Beta_rate_hz,0.0363901018922853
+bursts,MOs,MOs1,Beta_occupancy,0.005713245997088792
+bursts,MOs,MOs1,Beta_window_rate_sd,0.1361592935507257
+bursts,MOs,MOs1,Beta_duration_s,0.157
+bursts,MOs,MOs1,Beta_peak_uv,56.14978355550893
+bursts,MOs,MOs1,Low gamma_rate_hz,0.3795721187025535
+bursts,MOs,MOs1,Low gamma_occupancy,0.0349896480331263
+bursts,MOs,MOs1,Low gamma_window_rate_sd,0.498855496715009
+bursts,MOs,MOs1,Low gamma_duration_s,0.084
+bursts,MOs,MOs1,Low gamma_peak_uv,47.58917890696697
+bursts,MOs,MOs1,Low gamma_interburst_s,0.44399999999999995
+bursts,MOs,MOs1,High gamma_rate_hz,1.659891598915989
+bursts,MOs,MOs1,High gamma_occupancy,0.08485772357723578
+bursts,MOs,MOs1,High gamma_window_rate_sd,1.0572145348460187
+bursts,MOs,MOs1,High gamma_duration_s,0.048
+bursts,MOs,MOs1,High gamma_peak_uv,27.48490672297452
+bursts,MOs,MOs1,High gamma_interburst_s,0.176
+bursts,MOs,MOs2/3,Theta_rate_hz,0.0
+bursts,MOs,MOs2/3,Theta_occupancy,0.0
+bursts,MOs,MOs2/3,Theta_window_rate_sd,0.0
+bursts,MOs,MOs2/3,Alpha-like_rate_hz,0.26697177726926014
+bursts,MOs,MOs2/3,Alpha-like_occupancy,0.09794050343249429
+bursts,MOs,MOs2/3,Alpha-like_window_rate_sd,0.3536849159227957
+bursts,MOs,MOs2/3,Alpha-like_duration_s,0.353
+bursts,MOs,MOs2/3,Alpha-like_peak_uv,18.33411072413077
+bursts,MOs,MOs2/3,Alpha-like_interburst_s,0.373
+bursts,MOs,MOs2/3,Beta_rate_hz,0.12736535662299853
+bursts,MOs,MOs2/3,Beta_occupancy,0.021397379912663755
+bursts,MOs,MOs2/3,Beta_window_rate_sd,0.2704888782263193
+bursts,MOs,MOs2/3,Beta_duration_s,0.164
+bursts,MOs,MOs2/3,Beta_peak_uv,46.391806977985944
+bursts,MOs,MOs2/3,Beta_interburst_s,0.638
+bursts,MOs,MOs2/3,Low gamma_rate_hz,0.6038647342995169
+bursts,MOs,MOs2/3,Low gamma_occupancy,0.05324361628709454
+bursts,MOs,MOs2/3,Low gamma_window_rate_sd,0.48339978351007246
+bursts,MOs,MOs2/3,Low gamma_duration_s,0.084
+bursts,MOs,MOs2/3,Low gamma_peak_uv,32.88743726535971
+bursts,MOs,MOs2/3,Low gamma_interburst_s,0.29
+bursts,MOs,MOs2/3,High gamma_rate_hz,1.6937669376693765
+bursts,MOs,MOs2/3,High gamma_occupancy,0.09081978319783192
+bursts,MOs,MOs2/3,High gamma_window_rate_sd,1.1537524638161518
+bursts,MOs,MOs2/3,High gamma_duration_s,0.048
+bursts,MOs,MOs2/3,High gamma_peak_uv,17.346493752024795
+bursts,MOs,MOs2/3,High gamma_interburst_s,0.24
+bursts,MOs,MOs5,Theta_rate_hz,0.02222222222222222
+bursts,MOs,MOs5,Theta_occupancy,0.015777777777777776
+bursts,MOs,MOs5,Theta_window_rate_sd,0.11967032904743342
+bursts,MOs,MOs5,Theta_duration_s,0.71
+bursts,MOs,MOs5,Theta_peak_uv,31.73960233075153
+bursts,MOs,MOs5,Alpha-like_rate_hz,0.26697177726926014
+bursts,MOs,MOs5,Alpha-like_occupancy,0.11323417238749048
+bursts,MOs,MOs5,Alpha-like_window_rate_sd,0.3536849159227957
+bursts,MOs,MOs5,Alpha-like_duration_s,0.381
+bursts,MOs,MOs5,Alpha-like_peak_uv,18.756151974614525
+bursts,MOs,MOs5,Alpha-like_interburst_s,0.579
+bursts,MOs,MOs5,Beta_rate_hz,0.1819505094614265
+bursts,MOs,MOs5,Beta_occupancy,0.038027656477438145
+bursts,MOs,MOs5,Beta_window_rate_sd,0.4068537076964683
+bursts,MOs,MOs5,Beta_duration_s,0.201
+bursts,MOs,MOs5,Beta_peak_uv,55.77156153106941
+bursts,MOs,MOs5,Beta_interburst_s,0.346
+bursts,MOs,MOs5,Low gamma_rate_hz,0.48309178743961356
+bursts,MOs,MOs5,Low gamma_occupancy,0.04120082815734991
+bursts,MOs,MOs5,Low gamma_window_rate_sd,0.5164468442752163
+bursts,MOs,MOs5,Low gamma_duration_s,0.08
+bursts,MOs,MOs5,Low gamma_peak_uv,35.954703946023386
+bursts,MOs,MOs5,Low gamma_interburst_s,0.474
+bursts,MOs,MOs5,High gamma_rate_hz,1.6429539295392952
+bursts,MOs,MOs5,High gamma_occupancy,0.08773712737127369
+bursts,MOs,MOs5,High gamma_window_rate_sd,0.9432016119461961
+bursts,MOs,MOs5,High gamma_duration_s,0.048
+bursts,MOs,MOs5,High gamma_peak_uv,21.892004977595718
+bursts,MOs,MOs5,High gamma_interburst_s,0.238
