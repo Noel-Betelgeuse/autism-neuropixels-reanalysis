@@ -1,0 +1,11 @@
+region,site,contacts,windows,hardware_valid,tukey_valid
+DG,ALL,106,1,105,105
+DG,DG-mo,44,1,44,44
+DG,DG-sg,62,1,61,61
+VISp,ALL,126,1,126,126
+VISp,VISp1,16,1,16,16
+VISp,VISp2/3,32,1,32,32
+VISp,VISp4,18,1,18,18
+VISp,VISp5,32,1,32,32
+VISp,VISp6a,22,1,22,22
+VISp,VISp6b,6,1,6,6
