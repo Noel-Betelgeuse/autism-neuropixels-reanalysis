@@ -1,0 +1,7 @@
+region,site,contacts,windows,hardware_valid,tukey_valid
+APN,ALL,100,30,2985,2984
+CA1,ALL,74,30,2220,2215
+DG,ALL,46,30,1380,1380
+DG,DG-mo,36,30,1080,1080
+DG,DG-sg,10,30,300,300
+MRN,ALL,130,30,3900,3900
