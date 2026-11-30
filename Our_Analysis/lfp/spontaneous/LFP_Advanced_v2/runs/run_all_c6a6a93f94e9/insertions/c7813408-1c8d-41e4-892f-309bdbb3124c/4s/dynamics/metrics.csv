@@ -1,0 +1,53 @@
+domain,region,site,metric,value
+bursts,DG,ALL,Theta_rate_hz,0.0
+bursts,DG,ALL,Theta_occupancy,0.0
+bursts,DG,ALL,Theta_window_rate_sd,0.0
+bursts,DG,ALL,Alpha-like_rate_hz,0.26680896478121663
+bursts,DG,ALL,Alpha-like_occupancy,0.09818569903948772
+bursts,DG,ALL,Alpha-like_window_rate_sd,0.0
+bursts,DG,ALL,Alpha-like_duration_s,0.368
+bursts,DG,ALL,Alpha-like_peak_uv,62.15853576131397
+bursts,DG,ALL,Beta_rate_hz,0.5219206680584552
+bursts,DG,ALL,Beta_occupancy,0.10647181628392485
+bursts,DG,ALL,Beta_window_rate_sd,0.0
+bursts,DG,ALL,Beta_duration_s,0.20400000000000001
+bursts,DG,ALL,Beta_peak_uv,143.55333307007777
+bursts,DG,ALL,Beta_interburst_s,0.49
+bursts,DG,ALL,Low gamma_rate_hz,0.762970498474059
+bursts,DG,ALL,Low gamma_occupancy,0.06917599186164802
+bursts,DG,ALL,Low gamma_window_rate_sd,0.0
+bursts,DG,ALL,Low gamma_duration_s,0.078
+bursts,DG,ALL,Low gamma_peak_uv,51.87532672760769
+bursts,DG,ALL,Low gamma_interburst_s,0.659
+bursts,DG,ALL,High gamma_rate_hz,2.2681451612903225
+bursts,DG,ALL,High gamma_occupancy,0.10483870967741934
+bursts,DG,ALL,High gamma_window_rate_sd,0.0
+bursts,DG,ALL,High gamma_duration_s,0.042
+bursts,DG,ALL,High gamma_peak_uv,29.472829734263783
+bursts,DG,ALL,High gamma_interburst_s,0.222
+bursts,DG,DG-mo,Theta_rate_hz,0.0
+bursts,DG,DG-mo,Theta_occupancy,0.0
+bursts,DG,DG-mo,Theta_window_rate_sd,0.0
+bursts,DG,DG-mo,Alpha-like_rate_hz,0.26680896478121663
+bursts,DG,DG-mo,Alpha-like_occupancy,0.09818569903948772
+bursts,DG,DG-mo,Alpha-like_window_rate_sd,0.0
+bursts,DG,DG-mo,Alpha-like_duration_s,0.368
+bursts,DG,DG-mo,Alpha-like_peak_uv,62.15853576131397
+bursts,DG,DG-mo,Beta_rate_hz,0.5219206680584552
+bursts,DG,DG-mo,Beta_occupancy,0.10647181628392485
+bursts,DG,DG-mo,Beta_window_rate_sd,0.0
+bursts,DG,DG-mo,Beta_duration_s,0.20400000000000001
+bursts,DG,DG-mo,Beta_peak_uv,143.55333307007777
+bursts,DG,DG-mo,Beta_interburst_s,0.49
+bursts,DG,DG-mo,Low gamma_rate_hz,0.762970498474059
+bursts,DG,DG-mo,Low gamma_occupancy,0.06917599186164802
+bursts,DG,DG-mo,Low gamma_window_rate_sd,0.0
+bursts,DG,DG-mo,Low gamma_duration_s,0.078
+bursts,DG,DG-mo,Low gamma_peak_uv,51.87532672760769
+bursts,DG,DG-mo,Low gamma_interburst_s,0.659
+bursts,DG,DG-mo,High gamma_rate_hz,2.2681451612903225
+bursts,DG,DG-mo,High gamma_occupancy,0.10483870967741934
+bursts,DG,DG-mo,High gamma_window_rate_sd,0.0
+bursts,DG,DG-mo,High gamma_duration_s,0.042
+bursts,DG,DG-mo,High gamma_peak_uv,29.472829734263783
+bursts,DG,DG-mo,High gamma_interburst_s,0.222
