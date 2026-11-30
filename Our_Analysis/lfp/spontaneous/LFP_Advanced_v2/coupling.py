@@ -84,7 +84,9 @@ def coupling(src,row,path,out,legacy):
             hist.extend((uid,reg,site,name,i,int(c)) for i,c in enumerate(np.histogram(p,bins=np.linspace(-np.pi,np.pi,19))[0]))
     units=pd.DataFrame(unitrows)
     if len(units):
-        f=legacy.parents[1]/'Spontaneous'/'03_processed_data'/row.genotype/(row.pid+'.csv')
+        # Historical files are organized by the archived label, including unresolved lines.
+        historical_group=getattr(row,'old_group',row.genotype)
+        f=legacy.parents[1]/'Spontaneous'/'03_processed_data'/historical_group/(row.pid+'.csv')
         if f.exists():
             old=pd.read_csv(f)
             if set(old.pid)=={row.pid} and not old.cluster_id.duplicated().any():
