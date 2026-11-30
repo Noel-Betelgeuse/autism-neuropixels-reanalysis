@@ -1,0 +1,2439 @@
+pid,length,module,status,n_windows
+02165764-e0a1-46dd-a330-6c704774bb7b,2.0,acquisition,complete,30
+02165764-e0a1-46dd-a330-6c704774bb7b,2.0,spectral,complete,30
+02165764-e0a1-46dd-a330-6c704774bb7b,2.0,dynamics,complete,30
+02165764-e0a1-46dd-a330-6c704774bb7b,2.0,connectivity,complete,30
+02165764-e0a1-46dd-a330-6c704774bb7b,2.0,coupling,complete,30
+02165764-e0a1-46dd-a330-6c704774bb7b,2.0,contamination,no eligible endpoints,30
+02165764-e0a1-46dd-a330-6c704774bb7b,4.0,acquisition,failed,0
+02d544f4-aaff-4b82-a5b7-9a23f1d6fb46,2.0,acquisition,failed,0
+02d544f4-aaff-4b82-a5b7-9a23f1d6fb46,4.0,acquisition,failed,0
+041f272e-acae-47c1-9d33-f34147fd648b,2.0,acquisition,complete,30
+041f272e-acae-47c1-9d33-f34147fd648b,2.0,spectral,complete,30
+041f272e-acae-47c1-9d33-f34147fd648b,2.0,dynamics,complete,30
+041f272e-acae-47c1-9d33-f34147fd648b,2.0,connectivity,no eligible endpoints,30
+041f272e-acae-47c1-9d33-f34147fd648b,2.0,coupling,complete,30
+041f272e-acae-47c1-9d33-f34147fd648b,2.0,contamination,no eligible endpoints,30
+041f272e-acae-47c1-9d33-f34147fd648b,4.0,acquisition,failed,0
+044e3d53-8f5b-4532-8d82-ddd78b126a60,2.0,acquisition,complete,30
+044e3d53-8f5b-4532-8d82-ddd78b126a60,2.0,spectral,complete,30
+044e3d53-8f5b-4532-8d82-ddd78b126a60,2.0,dynamics,complete,30
+044e3d53-8f5b-4532-8d82-ddd78b126a60,2.0,connectivity,complete,30
+044e3d53-8f5b-4532-8d82-ddd78b126a60,2.0,coupling,no eligible endpoints,30
+044e3d53-8f5b-4532-8d82-ddd78b126a60,2.0,contamination,no eligible endpoints,30
+044e3d53-8f5b-4532-8d82-ddd78b126a60,4.0,acquisition,complete,1
+044e3d53-8f5b-4532-8d82-ddd78b126a60,4.0,spectral,complete,1
+044e3d53-8f5b-4532-8d82-ddd78b126a60,4.0,dynamics,complete,1
+044e3d53-8f5b-4532-8d82-ddd78b126a60,4.0,connectivity,no eligible endpoints,1
+044e3d53-8f5b-4532-8d82-ddd78b126a60,4.0,coupling,no eligible endpoints,1
+044e3d53-8f5b-4532-8d82-ddd78b126a60,4.0,contamination,no eligible endpoints,1
+04a449bc-547a-4989-93fe-d6605cfa5206,2.0,acquisition,complete,30
+04a449bc-547a-4989-93fe-d6605cfa5206,2.0,spectral,complete,30
+04a449bc-547a-4989-93fe-d6605cfa5206,2.0,dynamics,complete,30
+04a449bc-547a-4989-93fe-d6605cfa5206,2.0,connectivity,complete,30
+04a449bc-547a-4989-93fe-d6605cfa5206,2.0,coupling,complete,30
+04a449bc-547a-4989-93fe-d6605cfa5206,2.0,contamination,no eligible endpoints,30
+04a449bc-547a-4989-93fe-d6605cfa5206,4.0,acquisition,failed,0
+04fafabb-d237-4ce8-a738-68f98362e64d,2.0,acquisition,complete,30
+04fafabb-d237-4ce8-a738-68f98362e64d,2.0,spectral,complete,30
+04fafabb-d237-4ce8-a738-68f98362e64d,2.0,dynamics,complete,30
+04fafabb-d237-4ce8-a738-68f98362e64d,2.0,connectivity,complete,30
+04fafabb-d237-4ce8-a738-68f98362e64d,2.0,coupling,complete,30
+04fafabb-d237-4ce8-a738-68f98362e64d,2.0,contamination,no eligible endpoints,30
+04fafabb-d237-4ce8-a738-68f98362e64d,4.0,acquisition,failed,0
+05549272-e867-4a2b-9e8b-fad0bca8c504,2.0,acquisition,complete,30
+05549272-e867-4a2b-9e8b-fad0bca8c504,2.0,spectral,complete,30
+05549272-e867-4a2b-9e8b-fad0bca8c504,2.0,dynamics,complete,30
+05549272-e867-4a2b-9e8b-fad0bca8c504,2.0,connectivity,complete,30
+05549272-e867-4a2b-9e8b-fad0bca8c504,2.0,coupling,complete,30
+05549272-e867-4a2b-9e8b-fad0bca8c504,2.0,contamination,no eligible endpoints,30
+05549272-e867-4a2b-9e8b-fad0bca8c504,4.0,acquisition,failed,0
+057d659a-c648-4bd7-9eb5-e9e28330d148,2.0,acquisition,complete,24
+057d659a-c648-4bd7-9eb5-e9e28330d148,2.0,spectral,complete,24
+057d659a-c648-4bd7-9eb5-e9e28330d148,2.0,dynamics,complete,24
+057d659a-c648-4bd7-9eb5-e9e28330d148,2.0,connectivity,complete,24
+057d659a-c648-4bd7-9eb5-e9e28330d148,2.0,coupling,complete,24
+057d659a-c648-4bd7-9eb5-e9e28330d148,2.0,contamination,no eligible endpoints,24
+057d659a-c648-4bd7-9eb5-e9e28330d148,4.0,acquisition,failed,0
+05d4b19d-c2fe-4849-96fd-a074cd33cbae,2.0,acquisition,complete,30
+05d4b19d-c2fe-4849-96fd-a074cd33cbae,2.0,spectral,complete,30
+05d4b19d-c2fe-4849-96fd-a074cd33cbae,2.0,dynamics,complete,30
+05d4b19d-c2fe-4849-96fd-a074cd33cbae,2.0,connectivity,complete,30
+05d4b19d-c2fe-4849-96fd-a074cd33cbae,2.0,coupling,complete,30
+05d4b19d-c2fe-4849-96fd-a074cd33cbae,2.0,contamination,no eligible endpoints,30
+05d4b19d-c2fe-4849-96fd-a074cd33cbae,4.0,acquisition,failed,0
+05e9ff72-23ed-49cc-bfbc-a0d897a9fe13,2.0,acquisition,failed,0
+05e9ff72-23ed-49cc-bfbc-a0d897a9fe13,4.0,acquisition,failed,0
+06d37f6e-3fa4-4a31-aa2e-3cbdf8b88ae9,2.0,acquisition,complete,30
+06d37f6e-3fa4-4a31-aa2e-3cbdf8b88ae9,2.0,spectral,complete,30
+06d37f6e-3fa4-4a31-aa2e-3cbdf8b88ae9,2.0,dynamics,complete,30
+06d37f6e-3fa4-4a31-aa2e-3cbdf8b88ae9,2.0,connectivity,no eligible endpoints,30
+06d37f6e-3fa4-4a31-aa2e-3cbdf8b88ae9,2.0,coupling,complete,30
+06d37f6e-3fa4-4a31-aa2e-3cbdf8b88ae9,2.0,contamination,no eligible endpoints,30
+06d37f6e-3fa4-4a31-aa2e-3cbdf8b88ae9,4.0,acquisition,failed,0
+0734b688-3e43-4332-8c96-b9af68b54b4d,2.0,acquisition,complete,30
+0734b688-3e43-4332-8c96-b9af68b54b4d,2.0,spectral,complete,30
+0734b688-3e43-4332-8c96-b9af68b54b4d,2.0,dynamics,complete,30
+0734b688-3e43-4332-8c96-b9af68b54b4d,2.0,connectivity,complete,30
+0734b688-3e43-4332-8c96-b9af68b54b4d,2.0,coupling,complete,30
+0734b688-3e43-4332-8c96-b9af68b54b4d,2.0,contamination,no eligible endpoints,30
+0734b688-3e43-4332-8c96-b9af68b54b4d,4.0,acquisition,failed,0
+089a12f6-aa8e-4c47-ba04-5fe5f9aca884,2.0,acquisition,complete,30
+089a12f6-aa8e-4c47-ba04-5fe5f9aca884,2.0,spectral,complete,30
+089a12f6-aa8e-4c47-ba04-5fe5f9aca884,2.0,dynamics,complete,30
+089a12f6-aa8e-4c47-ba04-5fe5f9aca884,2.0,connectivity,complete,30
+089a12f6-aa8e-4c47-ba04-5fe5f9aca884,2.0,coupling,complete,30
+089a12f6-aa8e-4c47-ba04-5fe5f9aca884,2.0,contamination,no eligible endpoints,30
+089a12f6-aa8e-4c47-ba04-5fe5f9aca884,4.0,acquisition,failed,0
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,2.0,acquisition,complete,30
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,2.0,spectral,complete,30
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,2.0,dynamics,complete,30
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,2.0,connectivity,complete,30
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,2.0,coupling,complete,30
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,2.0,contamination,complete,30
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,4.0,acquisition,failed,0
+09295528-644d-43ac-a7e4-0d90658ddef9,2.0,acquisition,complete,30
+09295528-644d-43ac-a7e4-0d90658ddef9,2.0,spectral,complete,30
+09295528-644d-43ac-a7e4-0d90658ddef9,2.0,dynamics,complete,30
+09295528-644d-43ac-a7e4-0d90658ddef9,2.0,connectivity,complete,30
+09295528-644d-43ac-a7e4-0d90658ddef9,2.0,coupling,complete,30
+09295528-644d-43ac-a7e4-0d90658ddef9,2.0,contamination,no eligible endpoints,30
+09295528-644d-43ac-a7e4-0d90658ddef9,4.0,acquisition,failed,0
+0c78d3c8-9d59-4cc5-b12b-a4fb0200062e,2.0,acquisition,complete,30
+0c78d3c8-9d59-4cc5-b12b-a4fb0200062e,2.0,spectral,complete,30
+0c78d3c8-9d59-4cc5-b12b-a4fb0200062e,2.0,dynamics,complete,30
+0c78d3c8-9d59-4cc5-b12b-a4fb0200062e,2.0,connectivity,complete,30
+0c78d3c8-9d59-4cc5-b12b-a4fb0200062e,2.0,coupling,complete,30
+0c78d3c8-9d59-4cc5-b12b-a4fb0200062e,2.0,contamination,no eligible endpoints,30
+0c78d3c8-9d59-4cc5-b12b-a4fb0200062e,4.0,acquisition,failed,0
+0d3d2522-635d-4463-a090-d9f841927588,2.0,acquisition,complete,30
+0d3d2522-635d-4463-a090-d9f841927588,2.0,spectral,complete,30
+0d3d2522-635d-4463-a090-d9f841927588,2.0,dynamics,complete,30
+0d3d2522-635d-4463-a090-d9f841927588,2.0,connectivity,complete,30
+0d3d2522-635d-4463-a090-d9f841927588,2.0,coupling,no eligible endpoints,30
+0d3d2522-635d-4463-a090-d9f841927588,2.0,contamination,no eligible endpoints,30
+0d3d2522-635d-4463-a090-d9f841927588,4.0,acquisition,failed,0
+0e69747a-e39f-459a-a976-3574dcac63ee,2.0,acquisition,complete,30
+0e69747a-e39f-459a-a976-3574dcac63ee,2.0,spectral,complete,30
+0e69747a-e39f-459a-a976-3574dcac63ee,2.0,dynamics,complete,30
+0e69747a-e39f-459a-a976-3574dcac63ee,2.0,connectivity,complete,30
+0e69747a-e39f-459a-a976-3574dcac63ee,2.0,coupling,complete,30
+0e69747a-e39f-459a-a976-3574dcac63ee,2.0,contamination,no eligible endpoints,30
+0e69747a-e39f-459a-a976-3574dcac63ee,4.0,acquisition,failed,0
+0fd73cce-ad1b-4881-a3df-07d081c120d6,2.0,acquisition,complete,30
+0fd73cce-ad1b-4881-a3df-07d081c120d6,2.0,spectral,complete,30
+0fd73cce-ad1b-4881-a3df-07d081c120d6,2.0,dynamics,complete,30
+0fd73cce-ad1b-4881-a3df-07d081c120d6,2.0,connectivity,complete,30
+0fd73cce-ad1b-4881-a3df-07d081c120d6,2.0,coupling,complete,30
+0fd73cce-ad1b-4881-a3df-07d081c120d6,2.0,contamination,no eligible endpoints,30
+0fd73cce-ad1b-4881-a3df-07d081c120d6,4.0,acquisition,failed,0
+10bbb755-302b-4159-b4e4-9ffdcdbb20a8,2.0,acquisition,failed,0
+10bbb755-302b-4159-b4e4-9ffdcdbb20a8,4.0,acquisition,failed,0
+10d8d2de-7cfd-4b33-89da-8ca9bd9454c2,2.0,acquisition,complete,30
+10d8d2de-7cfd-4b33-89da-8ca9bd9454c2,2.0,spectral,complete,30
+10d8d2de-7cfd-4b33-89da-8ca9bd9454c2,2.0,dynamics,complete,30
+10d8d2de-7cfd-4b33-89da-8ca9bd9454c2,2.0,connectivity,no eligible endpoints,30
+10d8d2de-7cfd-4b33-89da-8ca9bd9454c2,2.0,coupling,complete,30
+10d8d2de-7cfd-4b33-89da-8ca9bd9454c2,2.0,contamination,no eligible endpoints,30
+10d8d2de-7cfd-4b33-89da-8ca9bd9454c2,4.0,acquisition,failed,0
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,2.0,acquisition,complete,30
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,2.0,spectral,complete,30
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,2.0,dynamics,complete,30
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,2.0,connectivity,complete,30
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,2.0,coupling,complete,30
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,2.0,contamination,complete,30
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,4.0,acquisition,failed,0
+1344933d-755d-4efc-93ee-533217ddcbd7,2.0,acquisition,complete,24
+1344933d-755d-4efc-93ee-533217ddcbd7,2.0,spectral,complete,24
+1344933d-755d-4efc-93ee-533217ddcbd7,2.0,dynamics,complete,24
+1344933d-755d-4efc-93ee-533217ddcbd7,2.0,connectivity,complete,24
+1344933d-755d-4efc-93ee-533217ddcbd7,2.0,coupling,complete,24
+1344933d-755d-4efc-93ee-533217ddcbd7,2.0,contamination,no eligible endpoints,24
+1344933d-755d-4efc-93ee-533217ddcbd7,4.0,acquisition,failed,0
+13de9d1b-99fc-420e-be9e-3c4e0094533e,2.0,acquisition,failed,0
+13de9d1b-99fc-420e-be9e-3c4e0094533e,4.0,acquisition,failed,0
+13f9cf22-d289-4ca3-8531-ddc15055501a,2.0,acquisition,complete,30
+13f9cf22-d289-4ca3-8531-ddc15055501a,2.0,spectral,complete,30
+13f9cf22-d289-4ca3-8531-ddc15055501a,2.0,dynamics,complete,30
+13f9cf22-d289-4ca3-8531-ddc15055501a,2.0,connectivity,complete,30
+13f9cf22-d289-4ca3-8531-ddc15055501a,2.0,coupling,complete,30
+13f9cf22-d289-4ca3-8531-ddc15055501a,2.0,contamination,no eligible endpoints,30
+13f9cf22-d289-4ca3-8531-ddc15055501a,4.0,acquisition,failed,0
+1440f0de-0d4b-4d96-835e-5e5e56303294,2.0,acquisition,complete,30
+1440f0de-0d4b-4d96-835e-5e5e56303294,2.0,spectral,complete,30
+1440f0de-0d4b-4d96-835e-5e5e56303294,2.0,dynamics,complete,30
+1440f0de-0d4b-4d96-835e-5e5e56303294,2.0,connectivity,complete,30
+1440f0de-0d4b-4d96-835e-5e5e56303294,2.0,coupling,complete,30
+1440f0de-0d4b-4d96-835e-5e5e56303294,2.0,contamination,no eligible endpoints,30
+1440f0de-0d4b-4d96-835e-5e5e56303294,4.0,acquisition,failed,0
+14d4b3cc-bd15-46d4-bfcf-27162c68f049,2.0,acquisition,complete,30
+14d4b3cc-bd15-46d4-bfcf-27162c68f049,2.0,spectral,complete,30
+14d4b3cc-bd15-46d4-bfcf-27162c68f049,2.0,dynamics,complete,30
+14d4b3cc-bd15-46d4-bfcf-27162c68f049,2.0,connectivity,complete,30
+14d4b3cc-bd15-46d4-bfcf-27162c68f049,2.0,coupling,complete,30
+14d4b3cc-bd15-46d4-bfcf-27162c68f049,2.0,contamination,no eligible endpoints,30
+14d4b3cc-bd15-46d4-bfcf-27162c68f049,4.0,acquisition,failed,0
+157184cf-5cad-4519-9a66-05536b2bb8d7,2.0,acquisition,complete,30
+157184cf-5cad-4519-9a66-05536b2bb8d7,2.0,spectral,complete,30
+157184cf-5cad-4519-9a66-05536b2bb8d7,2.0,dynamics,complete,30
+157184cf-5cad-4519-9a66-05536b2bb8d7,2.0,connectivity,complete,30
+157184cf-5cad-4519-9a66-05536b2bb8d7,2.0,coupling,failed,30
+157184cf-5cad-4519-9a66-05536b2bb8d7,2.0,contamination,no eligible endpoints,30
+157184cf-5cad-4519-9a66-05536b2bb8d7,4.0,acquisition,failed,0
+1627e9b2-bc85-4b79-80aa-dad342beff04,2.0,acquisition,complete,29
+1627e9b2-bc85-4b79-80aa-dad342beff04,2.0,spectral,complete,29
+1627e9b2-bc85-4b79-80aa-dad342beff04,2.0,dynamics,complete,29
+1627e9b2-bc85-4b79-80aa-dad342beff04,2.0,connectivity,complete,29
+1627e9b2-bc85-4b79-80aa-dad342beff04,2.0,coupling,complete,29
+1627e9b2-bc85-4b79-80aa-dad342beff04,2.0,contamination,no eligible endpoints,29
+1627e9b2-bc85-4b79-80aa-dad342beff04,4.0,acquisition,failed,0
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,2.0,acquisition,complete,30
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,2.0,spectral,complete,30
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,2.0,dynamics,complete,30
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,2.0,connectivity,complete,30
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,2.0,coupling,no eligible endpoints,30
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,2.0,contamination,failed,30
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,4.0,acquisition,failed,0
+169d5e41-deb1-4e21-8275-88c7cb4afc73,2.0,acquisition,complete,30
+169d5e41-deb1-4e21-8275-88c7cb4afc73,2.0,spectral,complete,30
+169d5e41-deb1-4e21-8275-88c7cb4afc73,2.0,dynamics,complete,30
+169d5e41-deb1-4e21-8275-88c7cb4afc73,2.0,connectivity,no eligible endpoints,30
+169d5e41-deb1-4e21-8275-88c7cb4afc73,2.0,coupling,complete,30
+169d5e41-deb1-4e21-8275-88c7cb4afc73,2.0,contamination,no eligible endpoints,30
+169d5e41-deb1-4e21-8275-88c7cb4afc73,4.0,acquisition,failed,0
+16fc4607-fae3-430b-a2a3-5b49214f73e4,2.0,acquisition,complete,30
+16fc4607-fae3-430b-a2a3-5b49214f73e4,2.0,spectral,complete,30
+16fc4607-fae3-430b-a2a3-5b49214f73e4,2.0,dynamics,complete,30
+16fc4607-fae3-430b-a2a3-5b49214f73e4,2.0,connectivity,complete,30
+16fc4607-fae3-430b-a2a3-5b49214f73e4,2.0,coupling,complete,30
+16fc4607-fae3-430b-a2a3-5b49214f73e4,2.0,contamination,no eligible endpoints,30
+16fc4607-fae3-430b-a2a3-5b49214f73e4,4.0,acquisition,failed,0
+174fe5c3-5671-49b0-ae66-889966b01c5d,2.0,acquisition,complete,30
+174fe5c3-5671-49b0-ae66-889966b01c5d,2.0,spectral,complete,30
+174fe5c3-5671-49b0-ae66-889966b01c5d,2.0,dynamics,complete,30
+174fe5c3-5671-49b0-ae66-889966b01c5d,2.0,connectivity,complete,30
+174fe5c3-5671-49b0-ae66-889966b01c5d,2.0,coupling,complete,30
+174fe5c3-5671-49b0-ae66-889966b01c5d,2.0,contamination,no eligible endpoints,30
+174fe5c3-5671-49b0-ae66-889966b01c5d,4.0,acquisition,failed,0
+19b4c3ef-c511-48f2-8032-4ee0d3c786dc,2.0,acquisition,complete,30
+19b4c3ef-c511-48f2-8032-4ee0d3c786dc,2.0,spectral,complete,30
+19b4c3ef-c511-48f2-8032-4ee0d3c786dc,2.0,dynamics,complete,30
+19b4c3ef-c511-48f2-8032-4ee0d3c786dc,2.0,connectivity,no eligible endpoints,30
+19b4c3ef-c511-48f2-8032-4ee0d3c786dc,2.0,coupling,complete,30
+19b4c3ef-c511-48f2-8032-4ee0d3c786dc,2.0,contamination,no eligible endpoints,30
+19b4c3ef-c511-48f2-8032-4ee0d3c786dc,4.0,acquisition,failed,0
+19c77535-3089-401d-9ee9-52debbf04f3f,2.0,acquisition,complete,30
+19c77535-3089-401d-9ee9-52debbf04f3f,2.0,spectral,complete,30
+19c77535-3089-401d-9ee9-52debbf04f3f,2.0,dynamics,complete,30
+19c77535-3089-401d-9ee9-52debbf04f3f,2.0,connectivity,complete,30
+19c77535-3089-401d-9ee9-52debbf04f3f,2.0,coupling,complete,30
+19c77535-3089-401d-9ee9-52debbf04f3f,2.0,contamination,no eligible endpoints,30
+19c77535-3089-401d-9ee9-52debbf04f3f,4.0,acquisition,failed,0
+1a94e1a3-74b6-4771-b678-7a035250d0f0,2.0,acquisition,complete,30
+1a94e1a3-74b6-4771-b678-7a035250d0f0,2.0,spectral,complete,30
+1a94e1a3-74b6-4771-b678-7a035250d0f0,2.0,dynamics,complete,30
+1a94e1a3-74b6-4771-b678-7a035250d0f0,2.0,connectivity,complete,30
+1a94e1a3-74b6-4771-b678-7a035250d0f0,2.0,coupling,complete,30
+1a94e1a3-74b6-4771-b678-7a035250d0f0,2.0,contamination,no eligible endpoints,30
+1a94e1a3-74b6-4771-b678-7a035250d0f0,4.0,acquisition,failed,0
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,2.0,acquisition,complete,30
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,2.0,spectral,complete,30
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,2.0,dynamics,complete,30
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,2.0,connectivity,complete,30
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,2.0,coupling,complete,30
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,2.0,contamination,no eligible endpoints,30
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,4.0,acquisition,complete,1
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,4.0,spectral,complete,1
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,4.0,dynamics,complete,1
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,4.0,connectivity,no eligible endpoints,1
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,4.0,coupling,no eligible endpoints,1
+1b1a6822-1a47-430d-8e3a-3032ff1e70ce,4.0,contamination,no eligible endpoints,1
+1b66a9ad-72aa-4513-9a7c-39aebdcd65d8,2.0,acquisition,failed,0
+1b66a9ad-72aa-4513-9a7c-39aebdcd65d8,4.0,acquisition,failed,0
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,2.0,acquisition,complete,30
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,2.0,spectral,complete,30
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,2.0,dynamics,complete,30
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,2.0,connectivity,complete,30
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,2.0,coupling,complete,30
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,2.0,contamination,complete,30
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,4.0,acquisition,failed,0
+1cdea672-c41d-42ec-b9c1-007d1742110d,2.0,acquisition,complete,30
+1cdea672-c41d-42ec-b9c1-007d1742110d,2.0,spectral,complete,30
+1cdea672-c41d-42ec-b9c1-007d1742110d,2.0,dynamics,complete,30
+1cdea672-c41d-42ec-b9c1-007d1742110d,2.0,connectivity,complete,30
+1cdea672-c41d-42ec-b9c1-007d1742110d,2.0,coupling,complete,30
+1cdea672-c41d-42ec-b9c1-007d1742110d,2.0,contamination,no eligible endpoints,30
+1cdea672-c41d-42ec-b9c1-007d1742110d,4.0,acquisition,failed,0
+1e798e6c-db50-4958-b7aa-f83c1585ed84,2.0,acquisition,complete,30
+1e798e6c-db50-4958-b7aa-f83c1585ed84,2.0,spectral,complete,30
+1e798e6c-db50-4958-b7aa-f83c1585ed84,2.0,dynamics,complete,30
+1e798e6c-db50-4958-b7aa-f83c1585ed84,2.0,connectivity,no eligible endpoints,30
+1e798e6c-db50-4958-b7aa-f83c1585ed84,2.0,coupling,no eligible endpoints,30
+1e798e6c-db50-4958-b7aa-f83c1585ed84,2.0,contamination,no eligible endpoints,30
+1e798e6c-db50-4958-b7aa-f83c1585ed84,4.0,acquisition,failed,0
+1efd020c-d425-4091-a51f-19396f535efa,2.0,acquisition,complete,30
+1efd020c-d425-4091-a51f-19396f535efa,2.0,spectral,complete,30
+1efd020c-d425-4091-a51f-19396f535efa,2.0,dynamics,complete,30
+1efd020c-d425-4091-a51f-19396f535efa,2.0,connectivity,complete,30
+1efd020c-d425-4091-a51f-19396f535efa,2.0,coupling,complete,30
+1efd020c-d425-4091-a51f-19396f535efa,2.0,contamination,failed,30
+1efd020c-d425-4091-a51f-19396f535efa,4.0,acquisition,failed,0
+22e571d3-d755-47ee-bdb6-2b8518e6ae82,2.0,acquisition,complete,30
+22e571d3-d755-47ee-bdb6-2b8518e6ae82,2.0,spectral,complete,30
+22e571d3-d755-47ee-bdb6-2b8518e6ae82,2.0,dynamics,complete,30
+22e571d3-d755-47ee-bdb6-2b8518e6ae82,2.0,connectivity,complete,30
+22e571d3-d755-47ee-bdb6-2b8518e6ae82,2.0,coupling,complete,30
+22e571d3-d755-47ee-bdb6-2b8518e6ae82,2.0,contamination,no eligible endpoints,30
+22e571d3-d755-47ee-bdb6-2b8518e6ae82,4.0,acquisition,failed,0
+24dedef8-dd97-4f21-a0c3-35a7b4cb6d46,2.0,acquisition,complete,30
+24dedef8-dd97-4f21-a0c3-35a7b4cb6d46,2.0,spectral,complete,30
+24dedef8-dd97-4f21-a0c3-35a7b4cb6d46,2.0,dynamics,complete,30
+24dedef8-dd97-4f21-a0c3-35a7b4cb6d46,2.0,connectivity,no eligible endpoints,30
+24dedef8-dd97-4f21-a0c3-35a7b4cb6d46,2.0,coupling,complete,30
+24dedef8-dd97-4f21-a0c3-35a7b4cb6d46,2.0,contamination,no eligible endpoints,30
+24dedef8-dd97-4f21-a0c3-35a7b4cb6d46,4.0,acquisition,failed,0
+25619adf-98d8-40d9-bd97-114717da6426,2.0,acquisition,complete,30
+25619adf-98d8-40d9-bd97-114717da6426,2.0,spectral,complete,30
+25619adf-98d8-40d9-bd97-114717da6426,2.0,dynamics,complete,30
+25619adf-98d8-40d9-bd97-114717da6426,2.0,connectivity,complete,30
+25619adf-98d8-40d9-bd97-114717da6426,2.0,coupling,no eligible endpoints,30
+25619adf-98d8-40d9-bd97-114717da6426,2.0,contamination,failed,30
+25619adf-98d8-40d9-bd97-114717da6426,4.0,acquisition,failed,0
+26b3d1e4-6434-49df-a877-180bdcc29304,2.0,acquisition,complete,30
+26b3d1e4-6434-49df-a877-180bdcc29304,2.0,spectral,complete,30
+26b3d1e4-6434-49df-a877-180bdcc29304,2.0,dynamics,complete,30
+26b3d1e4-6434-49df-a877-180bdcc29304,2.0,connectivity,complete,30
+26b3d1e4-6434-49df-a877-180bdcc29304,2.0,coupling,complete,30
+26b3d1e4-6434-49df-a877-180bdcc29304,2.0,contamination,no eligible endpoints,30
+26b3d1e4-6434-49df-a877-180bdcc29304,4.0,acquisition,failed,0
+2806b13b-422b-4c28-ba60-b4a41368af85,2.0,acquisition,complete,30
+2806b13b-422b-4c28-ba60-b4a41368af85,2.0,spectral,complete,30
+2806b13b-422b-4c28-ba60-b4a41368af85,2.0,dynamics,complete,30
+2806b13b-422b-4c28-ba60-b4a41368af85,2.0,connectivity,complete,30
+2806b13b-422b-4c28-ba60-b4a41368af85,2.0,coupling,complete,30
+2806b13b-422b-4c28-ba60-b4a41368af85,2.0,contamination,no eligible endpoints,30
+2806b13b-422b-4c28-ba60-b4a41368af85,4.0,acquisition,failed,0
+2a028ba5-0bdd-4d45-b57f-dd85097e1107,2.0,acquisition,complete,30
+2a028ba5-0bdd-4d45-b57f-dd85097e1107,2.0,spectral,complete,30
+2a028ba5-0bdd-4d45-b57f-dd85097e1107,2.0,dynamics,complete,30
+2a028ba5-0bdd-4d45-b57f-dd85097e1107,2.0,connectivity,complete,30
+2a028ba5-0bdd-4d45-b57f-dd85097e1107,2.0,coupling,complete,30
+2a028ba5-0bdd-4d45-b57f-dd85097e1107,2.0,contamination,no eligible endpoints,30
+2a028ba5-0bdd-4d45-b57f-dd85097e1107,4.0,acquisition,failed,0
+2a11169a-2bab-4fbf-81c7-88f9af752224,2.0,acquisition,failed,0
+2a11169a-2bab-4fbf-81c7-88f9af752224,4.0,acquisition,failed,0
+2ab10951-bb5b-4eeb-a93f-f7795227a9c5,2.0,acquisition,complete,30
+2ab10951-bb5b-4eeb-a93f-f7795227a9c5,2.0,spectral,complete,30
+2ab10951-bb5b-4eeb-a93f-f7795227a9c5,2.0,dynamics,complete,30
+2ab10951-bb5b-4eeb-a93f-f7795227a9c5,2.0,connectivity,complete,30
+2ab10951-bb5b-4eeb-a93f-f7795227a9c5,2.0,coupling,complete,30
+2ab10951-bb5b-4eeb-a93f-f7795227a9c5,2.0,contamination,no eligible endpoints,30
+2ab10951-bb5b-4eeb-a93f-f7795227a9c5,4.0,acquisition,failed,0
+2ca11e08-6a50-46d6-b9dd-72d604d5ce74,2.0,acquisition,complete,30
+2ca11e08-6a50-46d6-b9dd-72d604d5ce74,2.0,spectral,complete,30
+2ca11e08-6a50-46d6-b9dd-72d604d5ce74,2.0,dynamics,complete,30
+2ca11e08-6a50-46d6-b9dd-72d604d5ce74,2.0,connectivity,complete,30
+2ca11e08-6a50-46d6-b9dd-72d604d5ce74,2.0,coupling,complete,30
+2ca11e08-6a50-46d6-b9dd-72d604d5ce74,2.0,contamination,no eligible endpoints,30
+2ca11e08-6a50-46d6-b9dd-72d604d5ce74,4.0,acquisition,failed,0
+2d22a328-e08f-4cbf-9092-33a2f3872491,2.0,acquisition,complete,30
+2d22a328-e08f-4cbf-9092-33a2f3872491,2.0,spectral,complete,30
+2d22a328-e08f-4cbf-9092-33a2f3872491,2.0,dynamics,complete,30
+2d22a328-e08f-4cbf-9092-33a2f3872491,2.0,connectivity,complete,30
+2d22a328-e08f-4cbf-9092-33a2f3872491,2.0,coupling,complete,30
+2d22a328-e08f-4cbf-9092-33a2f3872491,2.0,contamination,no eligible endpoints,30
+2d22a328-e08f-4cbf-9092-33a2f3872491,4.0,acquisition,failed,0
+2e6bdb9c-627f-4968-b7e9-49e9a73dbdd2,2.0,acquisition,complete,28
+2e6bdb9c-627f-4968-b7e9-49e9a73dbdd2,2.0,spectral,complete,28
+2e6bdb9c-627f-4968-b7e9-49e9a73dbdd2,2.0,dynamics,complete,28
+2e6bdb9c-627f-4968-b7e9-49e9a73dbdd2,2.0,connectivity,complete,28
+2e6bdb9c-627f-4968-b7e9-49e9a73dbdd2,2.0,coupling,complete,28
+2e6bdb9c-627f-4968-b7e9-49e9a73dbdd2,2.0,contamination,no eligible endpoints,28
+2e6bdb9c-627f-4968-b7e9-49e9a73dbdd2,4.0,acquisition,failed,0
+2e89440b-6893-4d3f-a738-05ca18b84e37,2.0,acquisition,complete,30
+2e89440b-6893-4d3f-a738-05ca18b84e37,2.0,spectral,complete,30
+2e89440b-6893-4d3f-a738-05ca18b84e37,2.0,dynamics,complete,30
+2e89440b-6893-4d3f-a738-05ca18b84e37,2.0,connectivity,complete,30
+2e89440b-6893-4d3f-a738-05ca18b84e37,2.0,coupling,complete,30
+2e89440b-6893-4d3f-a738-05ca18b84e37,2.0,contamination,no eligible endpoints,30
+2e89440b-6893-4d3f-a738-05ca18b84e37,4.0,acquisition,failed,0
+313347a2-cbb4-4150-ab5f-64fbc16b662e,2.0,acquisition,complete,30
+313347a2-cbb4-4150-ab5f-64fbc16b662e,2.0,spectral,complete,30
+313347a2-cbb4-4150-ab5f-64fbc16b662e,2.0,dynamics,complete,30
+313347a2-cbb4-4150-ab5f-64fbc16b662e,2.0,connectivity,complete,30
+313347a2-cbb4-4150-ab5f-64fbc16b662e,2.0,coupling,complete,30
+313347a2-cbb4-4150-ab5f-64fbc16b662e,2.0,contamination,no eligible endpoints,30
+313347a2-cbb4-4150-ab5f-64fbc16b662e,4.0,acquisition,failed,0
+321c8f10-97df-4e65-b561-e9efcf4e8609,2.0,acquisition,failed,0
+321c8f10-97df-4e65-b561-e9efcf4e8609,4.0,acquisition,failed,0
+32876ab1-2699-4731-8854-227d927dcef0,2.0,acquisition,complete,30
+32876ab1-2699-4731-8854-227d927dcef0,2.0,spectral,complete,30
+32876ab1-2699-4731-8854-227d927dcef0,2.0,dynamics,complete,30
+32876ab1-2699-4731-8854-227d927dcef0,2.0,connectivity,complete,30
+32876ab1-2699-4731-8854-227d927dcef0,2.0,coupling,complete,30
+32876ab1-2699-4731-8854-227d927dcef0,2.0,contamination,no eligible endpoints,30
+32876ab1-2699-4731-8854-227d927dcef0,4.0,acquisition,failed,0
+339e7299-174c-4201-af8c-2846a271d419,2.0,acquisition,complete,30
+339e7299-174c-4201-af8c-2846a271d419,2.0,spectral,complete,30
+339e7299-174c-4201-af8c-2846a271d419,2.0,dynamics,complete,30
+339e7299-174c-4201-af8c-2846a271d419,2.0,connectivity,complete,30
+339e7299-174c-4201-af8c-2846a271d419,2.0,coupling,complete,30
+339e7299-174c-4201-af8c-2846a271d419,2.0,contamination,failed,30
+339e7299-174c-4201-af8c-2846a271d419,4.0,acquisition,failed,0
+33e8ead6-fb11-4377-8e66-278525292343,2.0,acquisition,complete,30
+33e8ead6-fb11-4377-8e66-278525292343,2.0,spectral,complete,30
+33e8ead6-fb11-4377-8e66-278525292343,2.0,dynamics,complete,30
+33e8ead6-fb11-4377-8e66-278525292343,2.0,connectivity,complete,30
+33e8ead6-fb11-4377-8e66-278525292343,2.0,coupling,complete,30
+33e8ead6-fb11-4377-8e66-278525292343,2.0,contamination,complete,30
+33e8ead6-fb11-4377-8e66-278525292343,4.0,acquisition,failed,0
+345ad470-34ed-4cb9-a6d0-a10b336cbe32,2.0,acquisition,failed,0
+345ad470-34ed-4cb9-a6d0-a10b336cbe32,4.0,acquisition,failed,0
+357085e3-5e80-4cad-a2d0-ac53a98341da,2.0,acquisition,complete,30
+357085e3-5e80-4cad-a2d0-ac53a98341da,2.0,spectral,complete,30
+357085e3-5e80-4cad-a2d0-ac53a98341da,2.0,dynamics,complete,30
+357085e3-5e80-4cad-a2d0-ac53a98341da,2.0,connectivity,complete,30
+357085e3-5e80-4cad-a2d0-ac53a98341da,2.0,coupling,complete,30
+357085e3-5e80-4cad-a2d0-ac53a98341da,2.0,contamination,no eligible endpoints,30
+357085e3-5e80-4cad-a2d0-ac53a98341da,4.0,acquisition,failed,0
+35bd8ea2-a58a-42cc-a84e-e3d3b5dbc47b,2.0,acquisition,complete,30
+35bd8ea2-a58a-42cc-a84e-e3d3b5dbc47b,2.0,spectral,complete,30
+35bd8ea2-a58a-42cc-a84e-e3d3b5dbc47b,2.0,dynamics,complete,30
+35bd8ea2-a58a-42cc-a84e-e3d3b5dbc47b,2.0,connectivity,complete,30
+35bd8ea2-a58a-42cc-a84e-e3d3b5dbc47b,2.0,coupling,complete,30
+35bd8ea2-a58a-42cc-a84e-e3d3b5dbc47b,2.0,contamination,no eligible endpoints,30
+35bd8ea2-a58a-42cc-a84e-e3d3b5dbc47b,4.0,acquisition,failed,0
+364fae28-b122-4b81-8698-ff181bebca9a,2.0,acquisition,complete,30
+364fae28-b122-4b81-8698-ff181bebca9a,2.0,spectral,complete,30
+364fae28-b122-4b81-8698-ff181bebca9a,2.0,dynamics,complete,30
+364fae28-b122-4b81-8698-ff181bebca9a,2.0,connectivity,complete,30
+364fae28-b122-4b81-8698-ff181bebca9a,2.0,coupling,complete,30
+364fae28-b122-4b81-8698-ff181bebca9a,2.0,contamination,no eligible endpoints,30
+364fae28-b122-4b81-8698-ff181bebca9a,4.0,acquisition,failed,0
+37161e44-2414-48be-ac63-84b968406ff8,2.0,acquisition,complete,30
+37161e44-2414-48be-ac63-84b968406ff8,2.0,spectral,complete,30
+37161e44-2414-48be-ac63-84b968406ff8,2.0,dynamics,complete,30
+37161e44-2414-48be-ac63-84b968406ff8,2.0,connectivity,complete,30
+37161e44-2414-48be-ac63-84b968406ff8,2.0,coupling,complete,30
+37161e44-2414-48be-ac63-84b968406ff8,2.0,contamination,no eligible endpoints,30
+37161e44-2414-48be-ac63-84b968406ff8,4.0,acquisition,failed,0
+376067f9-272c-42e5-9349-e8d381cdcbe1,2.0,acquisition,complete,16
+376067f9-272c-42e5-9349-e8d381cdcbe1,2.0,spectral,complete,16
+376067f9-272c-42e5-9349-e8d381cdcbe1,2.0,dynamics,complete,16
+376067f9-272c-42e5-9349-e8d381cdcbe1,2.0,connectivity,complete,16
+376067f9-272c-42e5-9349-e8d381cdcbe1,2.0,coupling,no eligible endpoints,16
+376067f9-272c-42e5-9349-e8d381cdcbe1,2.0,contamination,no eligible endpoints,16
+376067f9-272c-42e5-9349-e8d381cdcbe1,4.0,acquisition,failed,0
+38761bcd-8d90-4e3a-9867-3d9769db97d6,2.0,acquisition,complete,30
+38761bcd-8d90-4e3a-9867-3d9769db97d6,2.0,spectral,complete,30
+38761bcd-8d90-4e3a-9867-3d9769db97d6,2.0,dynamics,complete,30
+38761bcd-8d90-4e3a-9867-3d9769db97d6,2.0,connectivity,no eligible endpoints,30
+38761bcd-8d90-4e3a-9867-3d9769db97d6,2.0,coupling,complete,30
+38761bcd-8d90-4e3a-9867-3d9769db97d6,2.0,contamination,no eligible endpoints,30
+38761bcd-8d90-4e3a-9867-3d9769db97d6,4.0,acquisition,failed,0
+39013088-1388-4ee5-ae4b-7c8f9710d2c6,2.0,acquisition,complete,30
+39013088-1388-4ee5-ae4b-7c8f9710d2c6,2.0,spectral,complete,30
+39013088-1388-4ee5-ae4b-7c8f9710d2c6,2.0,dynamics,complete,30
+39013088-1388-4ee5-ae4b-7c8f9710d2c6,2.0,connectivity,no eligible endpoints,30
+39013088-1388-4ee5-ae4b-7c8f9710d2c6,2.0,coupling,no eligible endpoints,30
+39013088-1388-4ee5-ae4b-7c8f9710d2c6,2.0,contamination,no eligible endpoints,30
+39013088-1388-4ee5-ae4b-7c8f9710d2c6,4.0,acquisition,failed,0
+3966d143-b3a1-4117-8cb3-fe58342544de,2.0,acquisition,complete,30
+3966d143-b3a1-4117-8cb3-fe58342544de,2.0,spectral,complete,30
+3966d143-b3a1-4117-8cb3-fe58342544de,2.0,dynamics,complete,30
+3966d143-b3a1-4117-8cb3-fe58342544de,2.0,connectivity,complete,30
+3966d143-b3a1-4117-8cb3-fe58342544de,2.0,coupling,complete,30
+3966d143-b3a1-4117-8cb3-fe58342544de,2.0,contamination,no eligible endpoints,30
+3966d143-b3a1-4117-8cb3-fe58342544de,4.0,acquisition,failed,0
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,2.0,acquisition,complete,30
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,2.0,spectral,complete,30
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,2.0,dynamics,complete,30
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,2.0,connectivity,complete,30
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,2.0,coupling,complete,30
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,2.0,contamination,failed,30
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,4.0,acquisition,failed,0
+3b60c00c-4970-4252-a12a-1c2a4dadcff1,2.0,acquisition,complete,30
+3b60c00c-4970-4252-a12a-1c2a4dadcff1,2.0,spectral,complete,30
+3b60c00c-4970-4252-a12a-1c2a4dadcff1,2.0,dynamics,complete,30
+3b60c00c-4970-4252-a12a-1c2a4dadcff1,2.0,connectivity,no eligible endpoints,30
+3b60c00c-4970-4252-a12a-1c2a4dadcff1,2.0,coupling,complete,30
+3b60c00c-4970-4252-a12a-1c2a4dadcff1,2.0,contamination,no eligible endpoints,30
+3b60c00c-4970-4252-a12a-1c2a4dadcff1,4.0,acquisition,failed,0
+3bf3ce10-5e83-4663-8c52-aae35f6cfe89,2.0,acquisition,complete,30
+3bf3ce10-5e83-4663-8c52-aae35f6cfe89,2.0,spectral,complete,30
+3bf3ce10-5e83-4663-8c52-aae35f6cfe89,2.0,dynamics,complete,30
+3bf3ce10-5e83-4663-8c52-aae35f6cfe89,2.0,connectivity,complete,30
+3bf3ce10-5e83-4663-8c52-aae35f6cfe89,2.0,coupling,complete,30
+3bf3ce10-5e83-4663-8c52-aae35f6cfe89,2.0,contamination,no eligible endpoints,30
+3bf3ce10-5e83-4663-8c52-aae35f6cfe89,4.0,acquisition,failed,0
+3c914ba0-ff6c-475e-a219-36fa9ec2140a,2.0,acquisition,complete,30
+3c914ba0-ff6c-475e-a219-36fa9ec2140a,2.0,spectral,complete,30
+3c914ba0-ff6c-475e-a219-36fa9ec2140a,2.0,dynamics,complete,30
+3c914ba0-ff6c-475e-a219-36fa9ec2140a,2.0,connectivity,complete,30
+3c914ba0-ff6c-475e-a219-36fa9ec2140a,2.0,coupling,complete,30
+3c914ba0-ff6c-475e-a219-36fa9ec2140a,2.0,contamination,no eligible endpoints,30
+3c914ba0-ff6c-475e-a219-36fa9ec2140a,4.0,acquisition,failed,0
+3ca290d1-57a1-4791-921a-fa88065cc8d2,2.0,acquisition,failed,0
+3ca290d1-57a1-4791-921a-fa88065cc8d2,4.0,acquisition,failed,0
+3cf407d6-8a2e-45e3-a387-60676458bdc8,2.0,acquisition,complete,30
+3cf407d6-8a2e-45e3-a387-60676458bdc8,2.0,spectral,complete,30
+3cf407d6-8a2e-45e3-a387-60676458bdc8,2.0,dynamics,complete,30
+3cf407d6-8a2e-45e3-a387-60676458bdc8,2.0,connectivity,complete,30
+3cf407d6-8a2e-45e3-a387-60676458bdc8,2.0,coupling,complete,30
+3cf407d6-8a2e-45e3-a387-60676458bdc8,2.0,contamination,no eligible endpoints,30
+3cf407d6-8a2e-45e3-a387-60676458bdc8,4.0,acquisition,failed,0
+3d67275d-aba0-43a2-9fad-3dc0d4c6797a,2.0,acquisition,complete,30
+3d67275d-aba0-43a2-9fad-3dc0d4c6797a,2.0,spectral,complete,30
+3d67275d-aba0-43a2-9fad-3dc0d4c6797a,2.0,dynamics,complete,30
+3d67275d-aba0-43a2-9fad-3dc0d4c6797a,2.0,connectivity,complete,30
+3d67275d-aba0-43a2-9fad-3dc0d4c6797a,2.0,coupling,failed,30
+3d67275d-aba0-43a2-9fad-3dc0d4c6797a,2.0,contamination,no eligible endpoints,30
+3d67275d-aba0-43a2-9fad-3dc0d4c6797a,4.0,acquisition,failed,0
+3daa13e4-19dd-4fd6-b4cd-f15696bd8e0b,2.0,acquisition,complete,30
+3daa13e4-19dd-4fd6-b4cd-f15696bd8e0b,2.0,spectral,complete,30
+3daa13e4-19dd-4fd6-b4cd-f15696bd8e0b,2.0,dynamics,complete,30
+3daa13e4-19dd-4fd6-b4cd-f15696bd8e0b,2.0,connectivity,complete,30
+3daa13e4-19dd-4fd6-b4cd-f15696bd8e0b,2.0,coupling,complete,30
+3daa13e4-19dd-4fd6-b4cd-f15696bd8e0b,2.0,contamination,no eligible endpoints,30
+3daa13e4-19dd-4fd6-b4cd-f15696bd8e0b,4.0,acquisition,failed,0
+40068e2e-9a32-41fc-b419-9896b16cd17c,2.0,acquisition,complete,30
+40068e2e-9a32-41fc-b419-9896b16cd17c,2.0,spectral,complete,30
+40068e2e-9a32-41fc-b419-9896b16cd17c,2.0,dynamics,complete,30
+40068e2e-9a32-41fc-b419-9896b16cd17c,2.0,connectivity,complete,30
+40068e2e-9a32-41fc-b419-9896b16cd17c,2.0,coupling,complete,30
+40068e2e-9a32-41fc-b419-9896b16cd17c,2.0,contamination,failed,30
+40068e2e-9a32-41fc-b419-9896b16cd17c,4.0,acquisition,failed,0
+4159f7e9-af35-40e6-b18d-78b4b61e0eff,2.0,acquisition,complete,30
+4159f7e9-af35-40e6-b18d-78b4b61e0eff,2.0,spectral,complete,30
+4159f7e9-af35-40e6-b18d-78b4b61e0eff,2.0,dynamics,complete,30
+4159f7e9-af35-40e6-b18d-78b4b61e0eff,2.0,connectivity,complete,30
+4159f7e9-af35-40e6-b18d-78b4b61e0eff,2.0,coupling,complete,30
+4159f7e9-af35-40e6-b18d-78b4b61e0eff,2.0,contamination,no eligible endpoints,30
+4159f7e9-af35-40e6-b18d-78b4b61e0eff,4.0,acquisition,failed,0
+41c64258-b0eb-4dfc-a250-973d8535569c,2.0,acquisition,complete,30
+41c64258-b0eb-4dfc-a250-973d8535569c,2.0,spectral,complete,30
+41c64258-b0eb-4dfc-a250-973d8535569c,2.0,dynamics,complete,30
+41c64258-b0eb-4dfc-a250-973d8535569c,2.0,connectivity,complete,30
+41c64258-b0eb-4dfc-a250-973d8535569c,2.0,coupling,complete,30
+41c64258-b0eb-4dfc-a250-973d8535569c,2.0,contamination,no eligible endpoints,30
+41c64258-b0eb-4dfc-a250-973d8535569c,4.0,acquisition,failed,0
+41ce1e1b-63d1-48c1-bb2c-54a0bbb44d46,2.0,acquisition,complete,30
+41ce1e1b-63d1-48c1-bb2c-54a0bbb44d46,2.0,spectral,complete,30
+41ce1e1b-63d1-48c1-bb2c-54a0bbb44d46,2.0,dynamics,complete,30
+41ce1e1b-63d1-48c1-bb2c-54a0bbb44d46,2.0,connectivity,no eligible endpoints,30
+41ce1e1b-63d1-48c1-bb2c-54a0bbb44d46,2.0,coupling,complete,30
+41ce1e1b-63d1-48c1-bb2c-54a0bbb44d46,2.0,contamination,no eligible endpoints,30
+41ce1e1b-63d1-48c1-bb2c-54a0bbb44d46,4.0,acquisition,failed,0
+4217c7c0-9357-4818-995c-2213d8854741,2.0,acquisition,complete,30
+4217c7c0-9357-4818-995c-2213d8854741,2.0,spectral,complete,30
+4217c7c0-9357-4818-995c-2213d8854741,2.0,dynamics,complete,30
+4217c7c0-9357-4818-995c-2213d8854741,2.0,connectivity,complete,30
+4217c7c0-9357-4818-995c-2213d8854741,2.0,coupling,complete,30
+4217c7c0-9357-4818-995c-2213d8854741,2.0,contamination,no eligible endpoints,30
+4217c7c0-9357-4818-995c-2213d8854741,4.0,acquisition,failed,0
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,2.0,acquisition,complete,30
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,2.0,spectral,complete,30
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,2.0,dynamics,complete,30
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,2.0,connectivity,complete,30
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,2.0,coupling,no eligible endpoints,30
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,2.0,contamination,complete,30
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,4.0,acquisition,failed,0
+4286842b-2094-4e9b-90bd-25cc245706f0,2.0,acquisition,complete,30
+4286842b-2094-4e9b-90bd-25cc245706f0,2.0,spectral,complete,30
+4286842b-2094-4e9b-90bd-25cc245706f0,2.0,dynamics,complete,30
+4286842b-2094-4e9b-90bd-25cc245706f0,2.0,connectivity,no eligible endpoints,30
+4286842b-2094-4e9b-90bd-25cc245706f0,2.0,coupling,no eligible endpoints,30
+4286842b-2094-4e9b-90bd-25cc245706f0,2.0,contamination,no eligible endpoints,30
+4286842b-2094-4e9b-90bd-25cc245706f0,4.0,acquisition,failed,0
+4347ca72-59f6-4fc7-acd9-3c1da87c83e6,2.0,acquisition,complete,28
+4347ca72-59f6-4fc7-acd9-3c1da87c83e6,2.0,spectral,complete,28
+4347ca72-59f6-4fc7-acd9-3c1da87c83e6,2.0,dynamics,complete,28
+4347ca72-59f6-4fc7-acd9-3c1da87c83e6,2.0,connectivity,no eligible endpoints,28
+4347ca72-59f6-4fc7-acd9-3c1da87c83e6,2.0,coupling,complete,28
+4347ca72-59f6-4fc7-acd9-3c1da87c83e6,2.0,contamination,no eligible endpoints,28
+4347ca72-59f6-4fc7-acd9-3c1da87c83e6,4.0,acquisition,failed,0
+440d02a4-b6dc-4de0-b487-ed64f7a59375,2.0,acquisition,complete,30
+440d02a4-b6dc-4de0-b487-ed64f7a59375,2.0,spectral,complete,30
+440d02a4-b6dc-4de0-b487-ed64f7a59375,2.0,dynamics,complete,30
+440d02a4-b6dc-4de0-b487-ed64f7a59375,2.0,connectivity,complete,30
+440d02a4-b6dc-4de0-b487-ed64f7a59375,2.0,coupling,complete,30
+440d02a4-b6dc-4de0-b487-ed64f7a59375,2.0,contamination,no eligible endpoints,30
+440d02a4-b6dc-4de0-b487-ed64f7a59375,4.0,acquisition,failed,0
+44cdb3db-e674-479b-8122-faac83215c1c,2.0,acquisition,complete,30
+44cdb3db-e674-479b-8122-faac83215c1c,2.0,spectral,complete,30
+44cdb3db-e674-479b-8122-faac83215c1c,2.0,dynamics,complete,30
+44cdb3db-e674-479b-8122-faac83215c1c,2.0,connectivity,complete,30
+44cdb3db-e674-479b-8122-faac83215c1c,2.0,coupling,complete,30
+44cdb3db-e674-479b-8122-faac83215c1c,2.0,contamination,complete,30
+44cdb3db-e674-479b-8122-faac83215c1c,4.0,acquisition,failed,0
+45327180-3d09-4c77-b354-0eaa99493be1,2.0,acquisition,complete,30
+45327180-3d09-4c77-b354-0eaa99493be1,2.0,spectral,complete,30
+45327180-3d09-4c77-b354-0eaa99493be1,2.0,dynamics,complete,30
+45327180-3d09-4c77-b354-0eaa99493be1,2.0,connectivity,complete,30
+45327180-3d09-4c77-b354-0eaa99493be1,2.0,coupling,complete,30
+45327180-3d09-4c77-b354-0eaa99493be1,2.0,contamination,no eligible endpoints,30
+45327180-3d09-4c77-b354-0eaa99493be1,4.0,acquisition,failed,0
+457809e6-c3fa-466f-a41d-b20be7161f73,2.0,acquisition,complete,30
+457809e6-c3fa-466f-a41d-b20be7161f73,2.0,spectral,complete,30
+457809e6-c3fa-466f-a41d-b20be7161f73,2.0,dynamics,complete,30
+457809e6-c3fa-466f-a41d-b20be7161f73,2.0,connectivity,complete,30
+457809e6-c3fa-466f-a41d-b20be7161f73,2.0,coupling,complete,30
+457809e6-c3fa-466f-a41d-b20be7161f73,2.0,contamination,no eligible endpoints,30
+457809e6-c3fa-466f-a41d-b20be7161f73,4.0,acquisition,failed,0
+467c5cfa-114d-451a-a95c-e625ed0a8c2f,2.0,acquisition,complete,30
+467c5cfa-114d-451a-a95c-e625ed0a8c2f,2.0,spectral,complete,30
+467c5cfa-114d-451a-a95c-e625ed0a8c2f,2.0,dynamics,complete,30
+467c5cfa-114d-451a-a95c-e625ed0a8c2f,2.0,connectivity,no eligible endpoints,30
+467c5cfa-114d-451a-a95c-e625ed0a8c2f,2.0,coupling,complete,30
+467c5cfa-114d-451a-a95c-e625ed0a8c2f,2.0,contamination,no eligible endpoints,30
+467c5cfa-114d-451a-a95c-e625ed0a8c2f,4.0,acquisition,failed,0
+46ba0ed7-c42b-42f3-9e11-5b4bc6f6c1fa,2.0,acquisition,failed,0
+46ba0ed7-c42b-42f3-9e11-5b4bc6f6c1fa,4.0,acquisition,failed,0
+47449ed7-116b-4979-a887-5b0eac5256f8,2.0,acquisition,complete,16
+47449ed7-116b-4979-a887-5b0eac5256f8,2.0,spectral,complete,16
+47449ed7-116b-4979-a887-5b0eac5256f8,2.0,dynamics,complete,16
+47449ed7-116b-4979-a887-5b0eac5256f8,2.0,connectivity,complete,16
+47449ed7-116b-4979-a887-5b0eac5256f8,2.0,coupling,complete,16
+47449ed7-116b-4979-a887-5b0eac5256f8,2.0,contamination,no eligible endpoints,16
+47449ed7-116b-4979-a887-5b0eac5256f8,4.0,acquisition,failed,0
+477e5ad5-dca4-46f5-a89e-7098b49479c9,2.0,acquisition,complete,30
+477e5ad5-dca4-46f5-a89e-7098b49479c9,2.0,spectral,complete,30
+477e5ad5-dca4-46f5-a89e-7098b49479c9,2.0,dynamics,complete,30
+477e5ad5-dca4-46f5-a89e-7098b49479c9,2.0,connectivity,no eligible endpoints,30
+477e5ad5-dca4-46f5-a89e-7098b49479c9,2.0,coupling,complete,30
+477e5ad5-dca4-46f5-a89e-7098b49479c9,2.0,contamination,no eligible endpoints,30
+477e5ad5-dca4-46f5-a89e-7098b49479c9,4.0,acquisition,failed,0
+49036686-2ae2-4bfa-aa17-18e198aaa26e,2.0,acquisition,failed,0
+49036686-2ae2-4bfa-aa17-18e198aaa26e,4.0,acquisition,failed,0
+4b3b6ae9-4342-4a5c-8abb-3e5af2883099,2.0,acquisition,failed,0
+4b3b6ae9-4342-4a5c-8abb-3e5af2883099,4.0,acquisition,failed,0
+4c61be2b-f3b3-4c54-89b8-3f242f2dd8ef,2.0,acquisition,complete,30
+4c61be2b-f3b3-4c54-89b8-3f242f2dd8ef,2.0,spectral,complete,30
+4c61be2b-f3b3-4c54-89b8-3f242f2dd8ef,2.0,dynamics,complete,30
+4c61be2b-f3b3-4c54-89b8-3f242f2dd8ef,2.0,connectivity,complete,30
+4c61be2b-f3b3-4c54-89b8-3f242f2dd8ef,2.0,coupling,complete,30
+4c61be2b-f3b3-4c54-89b8-3f242f2dd8ef,2.0,contamination,no eligible endpoints,30
+4c61be2b-f3b3-4c54-89b8-3f242f2dd8ef,4.0,acquisition,failed,0
+4cb60c5c-d15b-4abd-8cfd-776bc5a81dbe,2.0,acquisition,complete,30
+4cb60c5c-d15b-4abd-8cfd-776bc5a81dbe,2.0,spectral,complete,30
+4cb60c5c-d15b-4abd-8cfd-776bc5a81dbe,2.0,dynamics,complete,30
+4cb60c5c-d15b-4abd-8cfd-776bc5a81dbe,2.0,connectivity,complete,30
+4cb60c5c-d15b-4abd-8cfd-776bc5a81dbe,2.0,coupling,complete,30
+4cb60c5c-d15b-4abd-8cfd-776bc5a81dbe,2.0,contamination,no eligible endpoints,30
+4cb60c5c-d15b-4abd-8cfd-776bc5a81dbe,4.0,acquisition,failed,0
+4e123ebc-322c-474b-87e4-99b08fd28a9a,2.0,acquisition,complete,30
+4e123ebc-322c-474b-87e4-99b08fd28a9a,2.0,spectral,complete,30
+4e123ebc-322c-474b-87e4-99b08fd28a9a,2.0,dynamics,complete,30
+4e123ebc-322c-474b-87e4-99b08fd28a9a,2.0,connectivity,complete,30
+4e123ebc-322c-474b-87e4-99b08fd28a9a,2.0,coupling,no eligible endpoints,30
+4e123ebc-322c-474b-87e4-99b08fd28a9a,2.0,contamination,complete,30
+4e123ebc-322c-474b-87e4-99b08fd28a9a,4.0,acquisition,failed,0
+4e5e159e-ff10-46ae-a007-75c100033900,2.0,acquisition,complete,30
+4e5e159e-ff10-46ae-a007-75c100033900,2.0,spectral,complete,30
+4e5e159e-ff10-46ae-a007-75c100033900,2.0,dynamics,complete,30
+4e5e159e-ff10-46ae-a007-75c100033900,2.0,connectivity,complete,30
+4e5e159e-ff10-46ae-a007-75c100033900,2.0,coupling,complete,30
+4e5e159e-ff10-46ae-a007-75c100033900,2.0,contamination,no eligible endpoints,30
+4e5e159e-ff10-46ae-a007-75c100033900,4.0,acquisition,failed,0
+4e927807-2f4e-4a83-912f-9491a4c695e5,2.0,acquisition,complete,30
+4e927807-2f4e-4a83-912f-9491a4c695e5,2.0,spectral,complete,30
+4e927807-2f4e-4a83-912f-9491a4c695e5,2.0,dynamics,complete,30
+4e927807-2f4e-4a83-912f-9491a4c695e5,2.0,connectivity,complete,30
+4e927807-2f4e-4a83-912f-9491a4c695e5,2.0,coupling,complete,30
+4e927807-2f4e-4a83-912f-9491a4c695e5,2.0,contamination,no eligible endpoints,30
+4e927807-2f4e-4a83-912f-9491a4c695e5,4.0,acquisition,failed,0
+4ed2ff20-376d-4074-9244-9b6b9205dfdc,2.0,acquisition,complete,30
+4ed2ff20-376d-4074-9244-9b6b9205dfdc,2.0,spectral,complete,30
+4ed2ff20-376d-4074-9244-9b6b9205dfdc,2.0,dynamics,complete,30
+4ed2ff20-376d-4074-9244-9b6b9205dfdc,2.0,connectivity,no eligible endpoints,30
+4ed2ff20-376d-4074-9244-9b6b9205dfdc,2.0,coupling,no eligible endpoints,30
+4ed2ff20-376d-4074-9244-9b6b9205dfdc,2.0,contamination,no eligible endpoints,30
+4ed2ff20-376d-4074-9244-9b6b9205dfdc,4.0,acquisition,failed,0
+4fa91e91-6af6-40b3-b54b-7a583258989c,2.0,acquisition,complete,30
+4fa91e91-6af6-40b3-b54b-7a583258989c,2.0,spectral,complete,30
+4fa91e91-6af6-40b3-b54b-7a583258989c,2.0,dynamics,complete,30
+4fa91e91-6af6-40b3-b54b-7a583258989c,2.0,connectivity,complete,30
+4fa91e91-6af6-40b3-b54b-7a583258989c,2.0,coupling,no eligible endpoints,30
+4fa91e91-6af6-40b3-b54b-7a583258989c,2.0,contamination,complete,30
+4fa91e91-6af6-40b3-b54b-7a583258989c,4.0,acquisition,failed,0
+512de92b-56ca-41e8-89bb-c0d319397ac3,2.0,acquisition,complete,24
+512de92b-56ca-41e8-89bb-c0d319397ac3,2.0,spectral,complete,24
+512de92b-56ca-41e8-89bb-c0d319397ac3,2.0,dynamics,complete,24
+512de92b-56ca-41e8-89bb-c0d319397ac3,2.0,connectivity,complete,24
+512de92b-56ca-41e8-89bb-c0d319397ac3,2.0,coupling,complete,24
+512de92b-56ca-41e8-89bb-c0d319397ac3,2.0,contamination,complete,24
+512de92b-56ca-41e8-89bb-c0d319397ac3,4.0,acquisition,failed,0
+53210982-a0f4-44fd-81a9-41012b52b0fb,2.0,acquisition,complete,30
+53210982-a0f4-44fd-81a9-41012b52b0fb,2.0,spectral,complete,30
+53210982-a0f4-44fd-81a9-41012b52b0fb,2.0,dynamics,complete,30
+53210982-a0f4-44fd-81a9-41012b52b0fb,2.0,connectivity,complete,30
+53210982-a0f4-44fd-81a9-41012b52b0fb,2.0,coupling,no eligible endpoints,30
+53210982-a0f4-44fd-81a9-41012b52b0fb,2.0,contamination,failed,30
+53210982-a0f4-44fd-81a9-41012b52b0fb,4.0,acquisition,failed,0
+55306884-2238-4279-b0f0-4d1717763cdb,2.0,acquisition,complete,30
+55306884-2238-4279-b0f0-4d1717763cdb,2.0,spectral,complete,30
+55306884-2238-4279-b0f0-4d1717763cdb,2.0,dynamics,complete,30
+55306884-2238-4279-b0f0-4d1717763cdb,2.0,connectivity,complete,30
+55306884-2238-4279-b0f0-4d1717763cdb,2.0,coupling,complete,30
+55306884-2238-4279-b0f0-4d1717763cdb,2.0,contamination,no eligible endpoints,30
+55306884-2238-4279-b0f0-4d1717763cdb,4.0,acquisition,failed,0
+570229fb-d02e-4ccc-99f8-c48040199842,2.0,acquisition,complete,30
+570229fb-d02e-4ccc-99f8-c48040199842,2.0,spectral,complete,30
+570229fb-d02e-4ccc-99f8-c48040199842,2.0,dynamics,complete,30
+570229fb-d02e-4ccc-99f8-c48040199842,2.0,connectivity,complete,30
+570229fb-d02e-4ccc-99f8-c48040199842,2.0,coupling,complete,30
+570229fb-d02e-4ccc-99f8-c48040199842,2.0,contamination,no eligible endpoints,30
+570229fb-d02e-4ccc-99f8-c48040199842,4.0,acquisition,failed,0
+57ed273f-1975-43ce-9387-152cf2dd9687,2.0,acquisition,complete,26
+57ed273f-1975-43ce-9387-152cf2dd9687,2.0,spectral,complete,26
+57ed273f-1975-43ce-9387-152cf2dd9687,2.0,dynamics,complete,26
+57ed273f-1975-43ce-9387-152cf2dd9687,2.0,connectivity,complete,26
+57ed273f-1975-43ce-9387-152cf2dd9687,2.0,coupling,no eligible endpoints,26
+57ed273f-1975-43ce-9387-152cf2dd9687,2.0,contamination,no eligible endpoints,26
+57ed273f-1975-43ce-9387-152cf2dd9687,4.0,acquisition,failed,0
+5bbdbe0f-00e5-4553-a690-7edc3712696c,2.0,acquisition,complete,30
+5bbdbe0f-00e5-4553-a690-7edc3712696c,2.0,spectral,complete,30
+5bbdbe0f-00e5-4553-a690-7edc3712696c,2.0,dynamics,complete,30
+5bbdbe0f-00e5-4553-a690-7edc3712696c,2.0,connectivity,complete,30
+5bbdbe0f-00e5-4553-a690-7edc3712696c,2.0,coupling,complete,30
+5bbdbe0f-00e5-4553-a690-7edc3712696c,2.0,contamination,no eligible endpoints,30
+5bbdbe0f-00e5-4553-a690-7edc3712696c,4.0,acquisition,failed,0
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,2.0,acquisition,complete,30
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,2.0,spectral,complete,30
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,2.0,dynamics,complete,30
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,2.0,connectivity,complete,30
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,2.0,coupling,complete,30
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,2.0,contamination,complete,30
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,4.0,acquisition,failed,0
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,2.0,acquisition,complete,30
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,2.0,spectral,complete,30
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,2.0,dynamics,complete,30
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,2.0,connectivity,complete,30
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,2.0,coupling,no eligible endpoints,30
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,2.0,contamination,complete,30
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,4.0,acquisition,failed,0
+5c92b226-f37e-4b02-b9b8-3729442bf6bd,2.0,acquisition,complete,30
+5c92b226-f37e-4b02-b9b8-3729442bf6bd,2.0,spectral,complete,30
+5c92b226-f37e-4b02-b9b8-3729442bf6bd,2.0,dynamics,complete,30
+5c92b226-f37e-4b02-b9b8-3729442bf6bd,2.0,connectivity,complete,30
+5c92b226-f37e-4b02-b9b8-3729442bf6bd,2.0,coupling,failed,30
+5c92b226-f37e-4b02-b9b8-3729442bf6bd,2.0,contamination,no eligible endpoints,30
+5c92b226-f37e-4b02-b9b8-3729442bf6bd,4.0,acquisition,failed,0
+5ddd56e1-8776-4844-a101-3dc68896bf50,2.0,acquisition,complete,30
+5ddd56e1-8776-4844-a101-3dc68896bf50,2.0,spectral,complete,30
+5ddd56e1-8776-4844-a101-3dc68896bf50,2.0,dynamics,complete,30
+5ddd56e1-8776-4844-a101-3dc68896bf50,2.0,connectivity,complete,30
+5ddd56e1-8776-4844-a101-3dc68896bf50,2.0,coupling,no eligible endpoints,30
+5ddd56e1-8776-4844-a101-3dc68896bf50,2.0,contamination,no eligible endpoints,30
+5ddd56e1-8776-4844-a101-3dc68896bf50,4.0,acquisition,failed,0
+5e214ecc-39b1-40fc-b9fb-42be2029f5f9,2.0,acquisition,complete,30
+5e214ecc-39b1-40fc-b9fb-42be2029f5f9,2.0,spectral,complete,30
+5e214ecc-39b1-40fc-b9fb-42be2029f5f9,2.0,dynamics,complete,30
+5e214ecc-39b1-40fc-b9fb-42be2029f5f9,2.0,connectivity,complete,30
+5e214ecc-39b1-40fc-b9fb-42be2029f5f9,2.0,coupling,no eligible endpoints,30
+5e214ecc-39b1-40fc-b9fb-42be2029f5f9,2.0,contamination,no eligible endpoints,30
+5e214ecc-39b1-40fc-b9fb-42be2029f5f9,4.0,acquisition,failed,0
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,2.0,acquisition,complete,30
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,2.0,spectral,complete,30
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,2.0,dynamics,complete,30
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,2.0,connectivity,complete,30
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,2.0,coupling,complete,30
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,2.0,contamination,no eligible endpoints,30
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,4.0,acquisition,complete,1
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,4.0,spectral,complete,1
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,4.0,dynamics,complete,1
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,4.0,connectivity,no eligible endpoints,1
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,4.0,coupling,no eligible endpoints,1
+5eb6cf7c-abf4-49ad-a661-ff26a31ae205,4.0,contamination,no eligible endpoints,1
+5f0ce79f-6292-47d9-ba33-c4438be80395,2.0,acquisition,complete,30
+5f0ce79f-6292-47d9-ba33-c4438be80395,2.0,spectral,complete,30
+5f0ce79f-6292-47d9-ba33-c4438be80395,2.0,dynamics,complete,30
+5f0ce79f-6292-47d9-ba33-c4438be80395,2.0,connectivity,complete,30
+5f0ce79f-6292-47d9-ba33-c4438be80395,2.0,coupling,complete,30
+5f0ce79f-6292-47d9-ba33-c4438be80395,2.0,contamination,no eligible endpoints,30
+5f0ce79f-6292-47d9-ba33-c4438be80395,4.0,acquisition,failed,0
+60385c2b-578a-47be-b057-22be267bcd1f,2.0,acquisition,complete,30
+60385c2b-578a-47be-b057-22be267bcd1f,2.0,spectral,complete,30
+60385c2b-578a-47be-b057-22be267bcd1f,2.0,dynamics,complete,30
+60385c2b-578a-47be-b057-22be267bcd1f,2.0,connectivity,complete,30
+60385c2b-578a-47be-b057-22be267bcd1f,2.0,coupling,complete,30
+60385c2b-578a-47be-b057-22be267bcd1f,2.0,contamination,no eligible endpoints,30
+60385c2b-578a-47be-b057-22be267bcd1f,4.0,acquisition,failed,0
+60f3981b-8a12-4358-8589-b056ac6fc4c9,2.0,acquisition,failed,0
+60f3981b-8a12-4358-8589-b056ac6fc4c9,4.0,acquisition,failed,0
+617f42c7-9580-4f25-a466-ec8989d89452,2.0,acquisition,complete,30
+617f42c7-9580-4f25-a466-ec8989d89452,2.0,spectral,complete,30
+617f42c7-9580-4f25-a466-ec8989d89452,2.0,dynamics,complete,30
+617f42c7-9580-4f25-a466-ec8989d89452,2.0,connectivity,complete,30
+617f42c7-9580-4f25-a466-ec8989d89452,2.0,coupling,complete,30
+617f42c7-9580-4f25-a466-ec8989d89452,2.0,contamination,no eligible endpoints,30
+617f42c7-9580-4f25-a466-ec8989d89452,4.0,acquisition,failed,0
+6195ccb0-0f30-4c38-8cc9-4014c5772c76,2.0,acquisition,failed,0
+6195ccb0-0f30-4c38-8cc9-4014c5772c76,4.0,acquisition,failed,0
+61a50dc5-361d-4fb1-8610-c20f7a45abe8,2.0,acquisition,complete,30
+61a50dc5-361d-4fb1-8610-c20f7a45abe8,2.0,spectral,complete,30
+61a50dc5-361d-4fb1-8610-c20f7a45abe8,2.0,dynamics,complete,30
+61a50dc5-361d-4fb1-8610-c20f7a45abe8,2.0,connectivity,no eligible endpoints,30
+61a50dc5-361d-4fb1-8610-c20f7a45abe8,2.0,coupling,no eligible endpoints,30
+61a50dc5-361d-4fb1-8610-c20f7a45abe8,2.0,contamination,no eligible endpoints,30
+61a50dc5-361d-4fb1-8610-c20f7a45abe8,4.0,acquisition,failed,0
+62917de8-7e32-4ed5-a241-3eb89c645c69,2.0,acquisition,failed,0
+62917de8-7e32-4ed5-a241-3eb89c645c69,4.0,acquisition,failed,0
+639b5629-43a2-4348-9dc1-d965d98e19f6,2.0,acquisition,complete,30
+639b5629-43a2-4348-9dc1-d965d98e19f6,2.0,spectral,complete,30
+639b5629-43a2-4348-9dc1-d965d98e19f6,2.0,dynamics,complete,30
+639b5629-43a2-4348-9dc1-d965d98e19f6,2.0,connectivity,complete,30
+639b5629-43a2-4348-9dc1-d965d98e19f6,2.0,coupling,complete,30
+639b5629-43a2-4348-9dc1-d965d98e19f6,2.0,contamination,no eligible endpoints,30
+639b5629-43a2-4348-9dc1-d965d98e19f6,4.0,acquisition,failed,0
+640b9e95-8375-4ac9-b7f0-cb02471cac54,2.0,acquisition,failed,0
+640b9e95-8375-4ac9-b7f0-cb02471cac54,4.0,acquisition,failed,0
+64cd37f4-21ae-4859-8f96-626a71314b65,2.0,acquisition,complete,30
+64cd37f4-21ae-4859-8f96-626a71314b65,2.0,spectral,complete,30
+64cd37f4-21ae-4859-8f96-626a71314b65,2.0,dynamics,complete,30
+64cd37f4-21ae-4859-8f96-626a71314b65,2.0,connectivity,complete,30
+64cd37f4-21ae-4859-8f96-626a71314b65,2.0,coupling,complete,30
+64cd37f4-21ae-4859-8f96-626a71314b65,2.0,contamination,failed,30
+64cd37f4-21ae-4859-8f96-626a71314b65,4.0,acquisition,failed,0
+662ccff2-8ce2-4ab5-97ae-440e9c243912,2.0,acquisition,complete,27
+662ccff2-8ce2-4ab5-97ae-440e9c243912,2.0,spectral,complete,27
+662ccff2-8ce2-4ab5-97ae-440e9c243912,2.0,dynamics,complete,27
+662ccff2-8ce2-4ab5-97ae-440e9c243912,2.0,connectivity,complete,27
+662ccff2-8ce2-4ab5-97ae-440e9c243912,2.0,coupling,no eligible endpoints,27
+662ccff2-8ce2-4ab5-97ae-440e9c243912,2.0,contamination,complete,27
+662ccff2-8ce2-4ab5-97ae-440e9c243912,4.0,acquisition,failed,0
+680d62d8-e95b-487a-976f-f297cc2ba720,2.0,acquisition,complete,30
+680d62d8-e95b-487a-976f-f297cc2ba720,2.0,spectral,complete,30
+680d62d8-e95b-487a-976f-f297cc2ba720,2.0,dynamics,complete,30
+680d62d8-e95b-487a-976f-f297cc2ba720,2.0,connectivity,complete,30
+680d62d8-e95b-487a-976f-f297cc2ba720,2.0,coupling,complete,30
+680d62d8-e95b-487a-976f-f297cc2ba720,2.0,contamination,no eligible endpoints,30
+680d62d8-e95b-487a-976f-f297cc2ba720,4.0,acquisition,failed,0
+68630e18-5316-4a37-a1da-15c81ceced4e,2.0,acquisition,complete,30
+68630e18-5316-4a37-a1da-15c81ceced4e,2.0,spectral,complete,30
+68630e18-5316-4a37-a1da-15c81ceced4e,2.0,dynamics,complete,30
+68630e18-5316-4a37-a1da-15c81ceced4e,2.0,connectivity,complete,30
+68630e18-5316-4a37-a1da-15c81ceced4e,2.0,coupling,complete,30
+68630e18-5316-4a37-a1da-15c81ceced4e,2.0,contamination,no eligible endpoints,30
+68630e18-5316-4a37-a1da-15c81ceced4e,4.0,acquisition,failed,0
+6a98c1bc-c47a-4272-b288-509dbdba4317,2.0,acquisition,complete,30
+6a98c1bc-c47a-4272-b288-509dbdba4317,2.0,spectral,complete,30
+6a98c1bc-c47a-4272-b288-509dbdba4317,2.0,dynamics,complete,30
+6a98c1bc-c47a-4272-b288-509dbdba4317,2.0,connectivity,complete,30
+6a98c1bc-c47a-4272-b288-509dbdba4317,2.0,coupling,complete,30
+6a98c1bc-c47a-4272-b288-509dbdba4317,2.0,contamination,no eligible endpoints,30
+6a98c1bc-c47a-4272-b288-509dbdba4317,4.0,acquisition,failed,0
+6d6e2fff-d200-4148-9c10-e6f63d1a4293,2.0,acquisition,complete,30
+6d6e2fff-d200-4148-9c10-e6f63d1a4293,2.0,spectral,complete,30
+6d6e2fff-d200-4148-9c10-e6f63d1a4293,2.0,dynamics,complete,30
+6d6e2fff-d200-4148-9c10-e6f63d1a4293,2.0,connectivity,complete,30
+6d6e2fff-d200-4148-9c10-e6f63d1a4293,2.0,coupling,complete,30
+6d6e2fff-d200-4148-9c10-e6f63d1a4293,2.0,contamination,no eligible endpoints,30
+6d6e2fff-d200-4148-9c10-e6f63d1a4293,4.0,acquisition,failed,0
+6dacd60c-ad45-4cb9-b443-a25f58775415,2.0,acquisition,failed,0
+6dacd60c-ad45-4cb9-b443-a25f58775415,4.0,acquisition,failed,0
+6e4172ce-8da5-4508-8552-d0a5448b7cae,2.0,acquisition,complete,30
+6e4172ce-8da5-4508-8552-d0a5448b7cae,2.0,spectral,complete,30
+6e4172ce-8da5-4508-8552-d0a5448b7cae,2.0,dynamics,complete,30
+6e4172ce-8da5-4508-8552-d0a5448b7cae,2.0,connectivity,no eligible endpoints,30
+6e4172ce-8da5-4508-8552-d0a5448b7cae,2.0,coupling,complete,30
+6e4172ce-8da5-4508-8552-d0a5448b7cae,2.0,contamination,no eligible endpoints,30
+6e4172ce-8da5-4508-8552-d0a5448b7cae,4.0,acquisition,failed,0
+6e7d1da6-8040-4e21-bf8e-1844aac972be,2.0,acquisition,complete,30
+6e7d1da6-8040-4e21-bf8e-1844aac972be,2.0,spectral,complete,30
+6e7d1da6-8040-4e21-bf8e-1844aac972be,2.0,dynamics,complete,30
+6e7d1da6-8040-4e21-bf8e-1844aac972be,2.0,connectivity,complete,30
+6e7d1da6-8040-4e21-bf8e-1844aac972be,2.0,coupling,complete,30
+6e7d1da6-8040-4e21-bf8e-1844aac972be,2.0,contamination,complete,30
+6e7d1da6-8040-4e21-bf8e-1844aac972be,4.0,acquisition,failed,0
+6f7caa46-ec71-48b2-b0b0-31eaa5847068,2.0,acquisition,complete,30
+6f7caa46-ec71-48b2-b0b0-31eaa5847068,2.0,spectral,complete,30
+6f7caa46-ec71-48b2-b0b0-31eaa5847068,2.0,dynamics,complete,30
+6f7caa46-ec71-48b2-b0b0-31eaa5847068,2.0,connectivity,complete,30
+6f7caa46-ec71-48b2-b0b0-31eaa5847068,2.0,coupling,failed,30
+6f7caa46-ec71-48b2-b0b0-31eaa5847068,2.0,contamination,no eligible endpoints,30
+6f7caa46-ec71-48b2-b0b0-31eaa5847068,4.0,acquisition,failed,0
+6fa604a5-0b15-43ca-b350-85f4ce14567b,2.0,acquisition,complete,30
+6fa604a5-0b15-43ca-b350-85f4ce14567b,2.0,spectral,complete,30
+6fa604a5-0b15-43ca-b350-85f4ce14567b,2.0,dynamics,complete,30
+6fa604a5-0b15-43ca-b350-85f4ce14567b,2.0,connectivity,complete,30
+6fa604a5-0b15-43ca-b350-85f4ce14567b,2.0,coupling,complete,30
+6fa604a5-0b15-43ca-b350-85f4ce14567b,2.0,contamination,complete,30
+6fa604a5-0b15-43ca-b350-85f4ce14567b,4.0,acquisition,failed,0
+6fa6623a-9d72-4d38-aa08-40b6d16a495a,2.0,acquisition,complete,30
+6fa6623a-9d72-4d38-aa08-40b6d16a495a,2.0,spectral,complete,30
+6fa6623a-9d72-4d38-aa08-40b6d16a495a,2.0,dynamics,complete,30
+6fa6623a-9d72-4d38-aa08-40b6d16a495a,2.0,connectivity,complete,30
+6fa6623a-9d72-4d38-aa08-40b6d16a495a,2.0,coupling,complete,30
+6fa6623a-9d72-4d38-aa08-40b6d16a495a,2.0,contamination,no eligible endpoints,30
+6fa6623a-9d72-4d38-aa08-40b6d16a495a,4.0,acquisition,failed,0
+6fd1115e-058a-4dd3-8580-5ac908e9bf4d,2.0,acquisition,failed,0
+6fd1115e-058a-4dd3-8580-5ac908e9bf4d,4.0,acquisition,failed,0
+70d04629-9ad3-4c0c-ba30-1ccc42932b26,2.0,acquisition,complete,30
+70d04629-9ad3-4c0c-ba30-1ccc42932b26,2.0,spectral,complete,30
+70d04629-9ad3-4c0c-ba30-1ccc42932b26,2.0,dynamics,complete,30
+70d04629-9ad3-4c0c-ba30-1ccc42932b26,2.0,connectivity,complete,30
+70d04629-9ad3-4c0c-ba30-1ccc42932b26,2.0,coupling,complete,30
+70d04629-9ad3-4c0c-ba30-1ccc42932b26,2.0,contamination,no eligible endpoints,30
+70d04629-9ad3-4c0c-ba30-1ccc42932b26,4.0,acquisition,failed,0
+70dfef9e-07b3-4301-b77a-ae2c75af0896,2.0,acquisition,complete,30
+70dfef9e-07b3-4301-b77a-ae2c75af0896,2.0,spectral,complete,30
+70dfef9e-07b3-4301-b77a-ae2c75af0896,2.0,dynamics,complete,30
+70dfef9e-07b3-4301-b77a-ae2c75af0896,2.0,connectivity,complete,30
+70dfef9e-07b3-4301-b77a-ae2c75af0896,2.0,coupling,no eligible endpoints,30
+70dfef9e-07b3-4301-b77a-ae2c75af0896,2.0,contamination,failed,30
+70dfef9e-07b3-4301-b77a-ae2c75af0896,4.0,acquisition,failed,0
+71275b79-12f3-42a0-8963-43f6381fbd4a,2.0,acquisition,complete,30
+71275b79-12f3-42a0-8963-43f6381fbd4a,2.0,spectral,complete,30
+71275b79-12f3-42a0-8963-43f6381fbd4a,2.0,dynamics,complete,30
+71275b79-12f3-42a0-8963-43f6381fbd4a,2.0,connectivity,no eligible endpoints,30
+71275b79-12f3-42a0-8963-43f6381fbd4a,2.0,coupling,no eligible endpoints,30
+71275b79-12f3-42a0-8963-43f6381fbd4a,2.0,contamination,no eligible endpoints,30
+71275b79-12f3-42a0-8963-43f6381fbd4a,4.0,acquisition,failed,0
+712a6f30-b261-4dae-820e-22a8d846dc53,2.0,acquisition,complete,30
+712a6f30-b261-4dae-820e-22a8d846dc53,2.0,spectral,complete,30
+712a6f30-b261-4dae-820e-22a8d846dc53,2.0,dynamics,complete,30
+712a6f30-b261-4dae-820e-22a8d846dc53,2.0,connectivity,complete,30
+712a6f30-b261-4dae-820e-22a8d846dc53,2.0,coupling,complete,30
+712a6f30-b261-4dae-820e-22a8d846dc53,2.0,contamination,no eligible endpoints,30
+712a6f30-b261-4dae-820e-22a8d846dc53,4.0,acquisition,failed,0
+718b38f2-6e47-4f2e-9c24-c93101968dc3,2.0,acquisition,complete,30
+718b38f2-6e47-4f2e-9c24-c93101968dc3,2.0,spectral,complete,30
+718b38f2-6e47-4f2e-9c24-c93101968dc3,2.0,dynamics,complete,30
+718b38f2-6e47-4f2e-9c24-c93101968dc3,2.0,connectivity,complete,30
+718b38f2-6e47-4f2e-9c24-c93101968dc3,2.0,coupling,complete,30
+718b38f2-6e47-4f2e-9c24-c93101968dc3,2.0,contamination,no eligible endpoints,30
+718b38f2-6e47-4f2e-9c24-c93101968dc3,4.0,acquisition,failed,0
+72298988-4a27-4dc3-8935-163dc6d5a00e,2.0,acquisition,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,2.0,spectral,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,2.0,dynamics,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,2.0,connectivity,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,2.0,coupling,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,2.0,contamination,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,4.0,acquisition,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,4.0,spectral,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,4.0,dynamics,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,4.0,connectivity,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,4.0,coupling,complete,30
+72298988-4a27-4dc3-8935-163dc6d5a00e,4.0,contamination,complete,30
+7292a885-e931-448b-b0f1-9f1afaec2a96,2.0,acquisition,complete,30
+7292a885-e931-448b-b0f1-9f1afaec2a96,2.0,spectral,complete,30
+7292a885-e931-448b-b0f1-9f1afaec2a96,2.0,dynamics,complete,30
+7292a885-e931-448b-b0f1-9f1afaec2a96,2.0,connectivity,complete,30
+7292a885-e931-448b-b0f1-9f1afaec2a96,2.0,coupling,complete,30
+7292a885-e931-448b-b0f1-9f1afaec2a96,2.0,contamination,no eligible endpoints,30
+7292a885-e931-448b-b0f1-9f1afaec2a96,4.0,acquisition,failed,0
+73fc292c-d1d7-4a35-8956-500abb8b0cad,2.0,acquisition,complete,30
+73fc292c-d1d7-4a35-8956-500abb8b0cad,2.0,spectral,complete,30
+73fc292c-d1d7-4a35-8956-500abb8b0cad,2.0,dynamics,complete,30
+73fc292c-d1d7-4a35-8956-500abb8b0cad,2.0,connectivity,complete,30
+73fc292c-d1d7-4a35-8956-500abb8b0cad,2.0,coupling,complete,30
+73fc292c-d1d7-4a35-8956-500abb8b0cad,2.0,contamination,no eligible endpoints,30
+73fc292c-d1d7-4a35-8956-500abb8b0cad,4.0,acquisition,failed,0
+74ab20a1-ecc6-44a0-a0b4-890c3906b532,2.0,acquisition,complete,30
+74ab20a1-ecc6-44a0-a0b4-890c3906b532,2.0,spectral,complete,30
+74ab20a1-ecc6-44a0-a0b4-890c3906b532,2.0,dynamics,complete,30
+74ab20a1-ecc6-44a0-a0b4-890c3906b532,2.0,connectivity,complete,30
+74ab20a1-ecc6-44a0-a0b4-890c3906b532,2.0,coupling,complete,30
+74ab20a1-ecc6-44a0-a0b4-890c3906b532,2.0,contamination,no eligible endpoints,30
+74ab20a1-ecc6-44a0-a0b4-890c3906b532,4.0,acquisition,failed,0
+75b1c755-c9c0-4ec2-9446-e4428564473b,2.0,acquisition,complete,30
+75b1c755-c9c0-4ec2-9446-e4428564473b,2.0,spectral,complete,30
+75b1c755-c9c0-4ec2-9446-e4428564473b,2.0,dynamics,complete,30
+75b1c755-c9c0-4ec2-9446-e4428564473b,2.0,connectivity,complete,30
+75b1c755-c9c0-4ec2-9446-e4428564473b,2.0,coupling,complete,30
+75b1c755-c9c0-4ec2-9446-e4428564473b,2.0,contamination,no eligible endpoints,30
+75b1c755-c9c0-4ec2-9446-e4428564473b,4.0,acquisition,failed,0
+75dd575f-7999-4394-aca8-993765f2bace,2.0,acquisition,complete,30
+75dd575f-7999-4394-aca8-993765f2bace,2.0,spectral,complete,30
+75dd575f-7999-4394-aca8-993765f2bace,2.0,dynamics,complete,30
+75dd575f-7999-4394-aca8-993765f2bace,2.0,connectivity,complete,30
+75dd575f-7999-4394-aca8-993765f2bace,2.0,coupling,no eligible endpoints,30
+75dd575f-7999-4394-aca8-993765f2bace,2.0,contamination,no eligible endpoints,30
+75dd575f-7999-4394-aca8-993765f2bace,4.0,acquisition,failed,0
+764a75ed-2c71-4644-8842-b5b796473972,2.0,acquisition,complete,30
+764a75ed-2c71-4644-8842-b5b796473972,2.0,spectral,complete,30
+764a75ed-2c71-4644-8842-b5b796473972,2.0,dynamics,complete,30
+764a75ed-2c71-4644-8842-b5b796473972,2.0,connectivity,complete,30
+764a75ed-2c71-4644-8842-b5b796473972,2.0,coupling,complete,30
+764a75ed-2c71-4644-8842-b5b796473972,2.0,contamination,no eligible endpoints,30
+764a75ed-2c71-4644-8842-b5b796473972,4.0,acquisition,failed,0
+76bb43ae-5e3d-430a-9f95-ec8acedba056,2.0,acquisition,complete,30
+76bb43ae-5e3d-430a-9f95-ec8acedba056,2.0,spectral,complete,30
+76bb43ae-5e3d-430a-9f95-ec8acedba056,2.0,dynamics,complete,30
+76bb43ae-5e3d-430a-9f95-ec8acedba056,2.0,connectivity,complete,30
+76bb43ae-5e3d-430a-9f95-ec8acedba056,2.0,coupling,complete,30
+76bb43ae-5e3d-430a-9f95-ec8acedba056,2.0,contamination,no eligible endpoints,30
+76bb43ae-5e3d-430a-9f95-ec8acedba056,4.0,acquisition,failed,0
+771c5aec-1320-497a-befe-001ea5d6a2fe,2.0,acquisition,complete,30
+771c5aec-1320-497a-befe-001ea5d6a2fe,2.0,spectral,complete,30
+771c5aec-1320-497a-befe-001ea5d6a2fe,2.0,dynamics,complete,30
+771c5aec-1320-497a-befe-001ea5d6a2fe,2.0,connectivity,no eligible endpoints,30
+771c5aec-1320-497a-befe-001ea5d6a2fe,2.0,coupling,complete,30
+771c5aec-1320-497a-befe-001ea5d6a2fe,2.0,contamination,no eligible endpoints,30
+771c5aec-1320-497a-befe-001ea5d6a2fe,4.0,acquisition,failed,0
+7754b3b0-d133-4cde-a416-4ca0385e548e,2.0,acquisition,complete,30
+7754b3b0-d133-4cde-a416-4ca0385e548e,2.0,spectral,complete,30
+7754b3b0-d133-4cde-a416-4ca0385e548e,2.0,dynamics,complete,30
+7754b3b0-d133-4cde-a416-4ca0385e548e,2.0,connectivity,complete,30
+7754b3b0-d133-4cde-a416-4ca0385e548e,2.0,coupling,failed,30
+7754b3b0-d133-4cde-a416-4ca0385e548e,2.0,contamination,no eligible endpoints,30
+7754b3b0-d133-4cde-a416-4ca0385e548e,4.0,acquisition,failed,0
+77ec67aa-19e8-4f75-a779-d98f0879bc02,2.0,acquisition,complete,30
+77ec67aa-19e8-4f75-a779-d98f0879bc02,2.0,spectral,complete,30
+77ec67aa-19e8-4f75-a779-d98f0879bc02,2.0,dynamics,complete,30
+77ec67aa-19e8-4f75-a779-d98f0879bc02,2.0,connectivity,complete,30
+77ec67aa-19e8-4f75-a779-d98f0879bc02,2.0,coupling,complete,30
+77ec67aa-19e8-4f75-a779-d98f0879bc02,2.0,contamination,no eligible endpoints,30
+77ec67aa-19e8-4f75-a779-d98f0879bc02,4.0,acquisition,failed,0
+77fdb06f-68ae-4a8f-8112-4ec32c48b804,2.0,acquisition,complete,30
+77fdb06f-68ae-4a8f-8112-4ec32c48b804,2.0,spectral,complete,30
+77fdb06f-68ae-4a8f-8112-4ec32c48b804,2.0,dynamics,complete,30
+77fdb06f-68ae-4a8f-8112-4ec32c48b804,2.0,connectivity,complete,30
+77fdb06f-68ae-4a8f-8112-4ec32c48b804,2.0,coupling,failed,30
+77fdb06f-68ae-4a8f-8112-4ec32c48b804,2.0,contamination,no eligible endpoints,30
+77fdb06f-68ae-4a8f-8112-4ec32c48b804,4.0,acquisition,failed,0
+78f4d56b-dd8a-4376-852b-49b451484ef2,2.0,acquisition,complete,30
+78f4d56b-dd8a-4376-852b-49b451484ef2,2.0,spectral,complete,30
+78f4d56b-dd8a-4376-852b-49b451484ef2,2.0,dynamics,complete,30
+78f4d56b-dd8a-4376-852b-49b451484ef2,2.0,connectivity,complete,30
+78f4d56b-dd8a-4376-852b-49b451484ef2,2.0,coupling,complete,30
+78f4d56b-dd8a-4376-852b-49b451484ef2,2.0,contamination,no eligible endpoints,30
+78f4d56b-dd8a-4376-852b-49b451484ef2,4.0,acquisition,failed,0
+7bcbd699-c0d8-4bcf-969e-fbbea5228556,2.0,acquisition,complete,30
+7bcbd699-c0d8-4bcf-969e-fbbea5228556,2.0,spectral,complete,30
+7bcbd699-c0d8-4bcf-969e-fbbea5228556,2.0,dynamics,complete,30
+7bcbd699-c0d8-4bcf-969e-fbbea5228556,2.0,connectivity,complete,30
+7bcbd699-c0d8-4bcf-969e-fbbea5228556,2.0,coupling,complete,30
+7bcbd699-c0d8-4bcf-969e-fbbea5228556,2.0,contamination,no eligible endpoints,30
+7bcbd699-c0d8-4bcf-969e-fbbea5228556,4.0,acquisition,failed,0
+7c83927f-c47b-440c-b48b-2c85e301e45b,2.0,acquisition,complete,30
+7c83927f-c47b-440c-b48b-2c85e301e45b,2.0,spectral,complete,30
+7c83927f-c47b-440c-b48b-2c85e301e45b,2.0,dynamics,complete,30
+7c83927f-c47b-440c-b48b-2c85e301e45b,2.0,connectivity,complete,30
+7c83927f-c47b-440c-b48b-2c85e301e45b,2.0,coupling,complete,30
+7c83927f-c47b-440c-b48b-2c85e301e45b,2.0,contamination,no eligible endpoints,30
+7c83927f-c47b-440c-b48b-2c85e301e45b,4.0,acquisition,failed,0
+7c94091d-fce9-40b5-80cc-6a7ee25129f4,2.0,acquisition,complete,30
+7c94091d-fce9-40b5-80cc-6a7ee25129f4,2.0,spectral,complete,30
+7c94091d-fce9-40b5-80cc-6a7ee25129f4,2.0,dynamics,complete,30
+7c94091d-fce9-40b5-80cc-6a7ee25129f4,2.0,connectivity,complete,30
+7c94091d-fce9-40b5-80cc-6a7ee25129f4,2.0,coupling,complete,30
+7c94091d-fce9-40b5-80cc-6a7ee25129f4,2.0,contamination,no eligible endpoints,30
+7c94091d-fce9-40b5-80cc-6a7ee25129f4,4.0,acquisition,failed,0
+7ccbc7ac-ac7e-4619-afc4-b82781966f73,2.0,acquisition,complete,30
+7ccbc7ac-ac7e-4619-afc4-b82781966f73,2.0,spectral,complete,30
+7ccbc7ac-ac7e-4619-afc4-b82781966f73,2.0,dynamics,complete,30
+7ccbc7ac-ac7e-4619-afc4-b82781966f73,2.0,connectivity,no eligible endpoints,30
+7ccbc7ac-ac7e-4619-afc4-b82781966f73,2.0,coupling,complete,30
+7ccbc7ac-ac7e-4619-afc4-b82781966f73,2.0,contamination,no eligible endpoints,30
+7ccbc7ac-ac7e-4619-afc4-b82781966f73,4.0,acquisition,failed,0
+7d475dc7-a60e-4418-837d-fa9c43a91cff,2.0,acquisition,complete,30
+7d475dc7-a60e-4418-837d-fa9c43a91cff,2.0,spectral,complete,30
+7d475dc7-a60e-4418-837d-fa9c43a91cff,2.0,dynamics,complete,30
+7d475dc7-a60e-4418-837d-fa9c43a91cff,2.0,connectivity,complete,30
+7d475dc7-a60e-4418-837d-fa9c43a91cff,2.0,coupling,complete,30
+7d475dc7-a60e-4418-837d-fa9c43a91cff,2.0,contamination,complete,30
+7d475dc7-a60e-4418-837d-fa9c43a91cff,4.0,acquisition,failed,0
+7d975fd3-6262-477a-8496-e2c38d9d119d,2.0,acquisition,complete,30
+7d975fd3-6262-477a-8496-e2c38d9d119d,2.0,spectral,complete,30
+7d975fd3-6262-477a-8496-e2c38d9d119d,2.0,dynamics,complete,30
+7d975fd3-6262-477a-8496-e2c38d9d119d,2.0,connectivity,complete,30
+7d975fd3-6262-477a-8496-e2c38d9d119d,2.0,coupling,complete,30
+7d975fd3-6262-477a-8496-e2c38d9d119d,2.0,contamination,no eligible endpoints,30
+7d975fd3-6262-477a-8496-e2c38d9d119d,4.0,acquisition,failed,0
+7e7860b7-5050-4b13-84bd-6ee22e3d39dc,2.0,acquisition,complete,30
+7e7860b7-5050-4b13-84bd-6ee22e3d39dc,2.0,spectral,complete,30
+7e7860b7-5050-4b13-84bd-6ee22e3d39dc,2.0,dynamics,complete,30
+7e7860b7-5050-4b13-84bd-6ee22e3d39dc,2.0,connectivity,complete,30
+7e7860b7-5050-4b13-84bd-6ee22e3d39dc,2.0,coupling,complete,30
+7e7860b7-5050-4b13-84bd-6ee22e3d39dc,2.0,contamination,no eligible endpoints,30
+7e7860b7-5050-4b13-84bd-6ee22e3d39dc,4.0,acquisition,failed,0
+7ec59349-b50e-4d78-bb78-b974c89c0333,2.0,acquisition,complete,30
+7ec59349-b50e-4d78-bb78-b974c89c0333,2.0,spectral,complete,30
+7ec59349-b50e-4d78-bb78-b974c89c0333,2.0,dynamics,complete,30
+7ec59349-b50e-4d78-bb78-b974c89c0333,2.0,connectivity,complete,30
+7ec59349-b50e-4d78-bb78-b974c89c0333,2.0,coupling,complete,30
+7ec59349-b50e-4d78-bb78-b974c89c0333,2.0,contamination,no eligible endpoints,30
+7ec59349-b50e-4d78-bb78-b974c89c0333,4.0,acquisition,failed,0
+7ed811d3-ac52-4600-9740-71489ae6bcbc,2.0,acquisition,complete,23
+7ed811d3-ac52-4600-9740-71489ae6bcbc,2.0,spectral,complete,23
+7ed811d3-ac52-4600-9740-71489ae6bcbc,2.0,dynamics,complete,23
+7ed811d3-ac52-4600-9740-71489ae6bcbc,2.0,connectivity,complete,23
+7ed811d3-ac52-4600-9740-71489ae6bcbc,2.0,coupling,complete,23
+7ed811d3-ac52-4600-9740-71489ae6bcbc,2.0,contamination,no eligible endpoints,23
+7ed811d3-ac52-4600-9740-71489ae6bcbc,4.0,acquisition,complete,1
+7ed811d3-ac52-4600-9740-71489ae6bcbc,4.0,spectral,complete,1
+7ed811d3-ac52-4600-9740-71489ae6bcbc,4.0,dynamics,complete,1
+7ed811d3-ac52-4600-9740-71489ae6bcbc,4.0,connectivity,no eligible endpoints,1
+7ed811d3-ac52-4600-9740-71489ae6bcbc,4.0,coupling,no eligible endpoints,1
+7ed811d3-ac52-4600-9740-71489ae6bcbc,4.0,contamination,no eligible endpoints,1
+7fa1a943-30bf-4954-906e-3ed4936744cc,2.0,acquisition,complete,30
+7fa1a943-30bf-4954-906e-3ed4936744cc,2.0,spectral,complete,30
+7fa1a943-30bf-4954-906e-3ed4936744cc,2.0,dynamics,complete,30
+7fa1a943-30bf-4954-906e-3ed4936744cc,2.0,connectivity,complete,30
+7fa1a943-30bf-4954-906e-3ed4936744cc,2.0,coupling,complete,30
+7fa1a943-30bf-4954-906e-3ed4936744cc,2.0,contamination,no eligible endpoints,30
+7fa1a943-30bf-4954-906e-3ed4936744cc,4.0,acquisition,failed,0
+80480b22-414a-425d-a029-05e58a76b130,2.0,acquisition,complete,30
+80480b22-414a-425d-a029-05e58a76b130,2.0,spectral,complete,30
+80480b22-414a-425d-a029-05e58a76b130,2.0,dynamics,complete,30
+80480b22-414a-425d-a029-05e58a76b130,2.0,connectivity,complete,30
+80480b22-414a-425d-a029-05e58a76b130,2.0,coupling,complete,30
+80480b22-414a-425d-a029-05e58a76b130,2.0,contamination,no eligible endpoints,30
+80480b22-414a-425d-a029-05e58a76b130,4.0,acquisition,failed,0
+8082a1aa-35db-4881-92dc-126e718a2c85,2.0,acquisition,complete,30
+8082a1aa-35db-4881-92dc-126e718a2c85,2.0,spectral,complete,30
+8082a1aa-35db-4881-92dc-126e718a2c85,2.0,dynamics,complete,30
+8082a1aa-35db-4881-92dc-126e718a2c85,2.0,connectivity,no eligible endpoints,30
+8082a1aa-35db-4881-92dc-126e718a2c85,2.0,coupling,no eligible endpoints,30
+8082a1aa-35db-4881-92dc-126e718a2c85,2.0,contamination,no eligible endpoints,30
+8082a1aa-35db-4881-92dc-126e718a2c85,4.0,acquisition,failed,0
+80a293c0-a5da-4fd6-ba28-4d880322e5a1,2.0,acquisition,complete,30
+80a293c0-a5da-4fd6-ba28-4d880322e5a1,2.0,spectral,complete,30
+80a293c0-a5da-4fd6-ba28-4d880322e5a1,2.0,dynamics,complete,30
+80a293c0-a5da-4fd6-ba28-4d880322e5a1,2.0,connectivity,no eligible endpoints,30
+80a293c0-a5da-4fd6-ba28-4d880322e5a1,2.0,coupling,complete,30
+80a293c0-a5da-4fd6-ba28-4d880322e5a1,2.0,contamination,no eligible endpoints,30
+80a293c0-a5da-4fd6-ba28-4d880322e5a1,4.0,acquisition,failed,0
+81b54770-1edf-4c04-93f1-142b11b86228,2.0,acquisition,complete,30
+81b54770-1edf-4c04-93f1-142b11b86228,2.0,spectral,complete,30
+81b54770-1edf-4c04-93f1-142b11b86228,2.0,dynamics,complete,30
+81b54770-1edf-4c04-93f1-142b11b86228,2.0,connectivity,no eligible endpoints,30
+81b54770-1edf-4c04-93f1-142b11b86228,2.0,coupling,complete,30
+81b54770-1edf-4c04-93f1-142b11b86228,2.0,contamination,no eligible endpoints,30
+81b54770-1edf-4c04-93f1-142b11b86228,4.0,acquisition,failed,0
+82e827aa-e71e-478c-aa37-03f59ae05d25,2.0,acquisition,complete,30
+82e827aa-e71e-478c-aa37-03f59ae05d25,2.0,spectral,complete,30
+82e827aa-e71e-478c-aa37-03f59ae05d25,2.0,dynamics,complete,30
+82e827aa-e71e-478c-aa37-03f59ae05d25,2.0,connectivity,complete,30
+82e827aa-e71e-478c-aa37-03f59ae05d25,2.0,coupling,complete,30
+82e827aa-e71e-478c-aa37-03f59ae05d25,2.0,contamination,no eligible endpoints,30
+82e827aa-e71e-478c-aa37-03f59ae05d25,4.0,acquisition,failed,0
+82f557c6-d96a-4068-8aff-afc4ab62b052,2.0,acquisition,complete,30
+82f557c6-d96a-4068-8aff-afc4ab62b052,2.0,spectral,complete,30
+82f557c6-d96a-4068-8aff-afc4ab62b052,2.0,dynamics,complete,30
+82f557c6-d96a-4068-8aff-afc4ab62b052,2.0,connectivity,complete,30
+82f557c6-d96a-4068-8aff-afc4ab62b052,2.0,coupling,complete,30
+82f557c6-d96a-4068-8aff-afc4ab62b052,2.0,contamination,no eligible endpoints,30
+82f557c6-d96a-4068-8aff-afc4ab62b052,4.0,acquisition,failed,0
+83106598-8a63-41e0-a21e-ad63830e1626,2.0,acquisition,complete,30
+83106598-8a63-41e0-a21e-ad63830e1626,2.0,spectral,complete,30
+83106598-8a63-41e0-a21e-ad63830e1626,2.0,dynamics,complete,30
+83106598-8a63-41e0-a21e-ad63830e1626,2.0,connectivity,no eligible endpoints,30
+83106598-8a63-41e0-a21e-ad63830e1626,2.0,coupling,complete,30
+83106598-8a63-41e0-a21e-ad63830e1626,2.0,contamination,no eligible endpoints,30
+83106598-8a63-41e0-a21e-ad63830e1626,4.0,acquisition,failed,0
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,2.0,acquisition,complete,30
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,2.0,spectral,complete,30
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,2.0,dynamics,complete,30
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,2.0,connectivity,complete,30
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,2.0,coupling,complete,30
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,2.0,contamination,complete,30
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,4.0,acquisition,failed,0
+8557337e-3050-4ead-b61c-286c604403fc,2.0,acquisition,complete,30
+8557337e-3050-4ead-b61c-286c604403fc,2.0,spectral,complete,30
+8557337e-3050-4ead-b61c-286c604403fc,2.0,dynamics,complete,30
+8557337e-3050-4ead-b61c-286c604403fc,2.0,connectivity,complete,30
+8557337e-3050-4ead-b61c-286c604403fc,2.0,coupling,complete,30
+8557337e-3050-4ead-b61c-286c604403fc,2.0,contamination,no eligible endpoints,30
+8557337e-3050-4ead-b61c-286c604403fc,4.0,acquisition,failed,0
+8622d539-3a49-4efe-9503-de6cdc1fad4e,2.0,acquisition,complete,30
+8622d539-3a49-4efe-9503-de6cdc1fad4e,2.0,spectral,complete,30
+8622d539-3a49-4efe-9503-de6cdc1fad4e,2.0,dynamics,complete,30
+8622d539-3a49-4efe-9503-de6cdc1fad4e,2.0,connectivity,complete,30
+8622d539-3a49-4efe-9503-de6cdc1fad4e,2.0,coupling,complete,30
+8622d539-3a49-4efe-9503-de6cdc1fad4e,2.0,contamination,no eligible endpoints,30
+8622d539-3a49-4efe-9503-de6cdc1fad4e,4.0,acquisition,failed,0
+864441cd-d1f1-4ebb-b095-7fc2e4cd3c08,2.0,acquisition,complete,30
+864441cd-d1f1-4ebb-b095-7fc2e4cd3c08,2.0,spectral,complete,30
+864441cd-d1f1-4ebb-b095-7fc2e4cd3c08,2.0,dynamics,complete,30
+864441cd-d1f1-4ebb-b095-7fc2e4cd3c08,2.0,connectivity,complete,30
+864441cd-d1f1-4ebb-b095-7fc2e4cd3c08,2.0,coupling,complete,30
+864441cd-d1f1-4ebb-b095-7fc2e4cd3c08,2.0,contamination,no eligible endpoints,30
+864441cd-d1f1-4ebb-b095-7fc2e4cd3c08,4.0,acquisition,failed,0
+87031d72-89a0-433c-9e75-400fd2c26b25,2.0,acquisition,complete,30
+87031d72-89a0-433c-9e75-400fd2c26b25,2.0,spectral,complete,30
+87031d72-89a0-433c-9e75-400fd2c26b25,2.0,dynamics,complete,30
+87031d72-89a0-433c-9e75-400fd2c26b25,2.0,connectivity,complete,30
+87031d72-89a0-433c-9e75-400fd2c26b25,2.0,coupling,complete,30
+87031d72-89a0-433c-9e75-400fd2c26b25,2.0,contamination,no eligible endpoints,30
+87031d72-89a0-433c-9e75-400fd2c26b25,4.0,acquisition,failed,0
+87c59299-4b70-4246-b211-ea46a40d2c1b,2.0,acquisition,complete,30
+87c59299-4b70-4246-b211-ea46a40d2c1b,2.0,spectral,complete,30
+87c59299-4b70-4246-b211-ea46a40d2c1b,2.0,dynamics,complete,30
+87c59299-4b70-4246-b211-ea46a40d2c1b,2.0,connectivity,complete,30
+87c59299-4b70-4246-b211-ea46a40d2c1b,2.0,coupling,complete,30
+87c59299-4b70-4246-b211-ea46a40d2c1b,2.0,contamination,no eligible endpoints,30
+87c59299-4b70-4246-b211-ea46a40d2c1b,4.0,acquisition,failed,0
+88c08ab5-c1d8-4c80-8477-b224d332fff2,2.0,acquisition,complete,30
+88c08ab5-c1d8-4c80-8477-b224d332fff2,2.0,spectral,complete,30
+88c08ab5-c1d8-4c80-8477-b224d332fff2,2.0,dynamics,complete,30
+88c08ab5-c1d8-4c80-8477-b224d332fff2,2.0,connectivity,complete,30
+88c08ab5-c1d8-4c80-8477-b224d332fff2,2.0,coupling,complete,30
+88c08ab5-c1d8-4c80-8477-b224d332fff2,2.0,contamination,no eligible endpoints,30
+88c08ab5-c1d8-4c80-8477-b224d332fff2,4.0,acquisition,failed,0
+8a05e4d5-a860-4947-81d5-9a2c90779d44,2.0,acquisition,failed,0
+8a05e4d5-a860-4947-81d5-9a2c90779d44,4.0,acquisition,failed,0
+8a315e72-6279-4e2a-ad8f-f194a645cf06,2.0,acquisition,complete,30
+8a315e72-6279-4e2a-ad8f-f194a645cf06,2.0,spectral,complete,30
+8a315e72-6279-4e2a-ad8f-f194a645cf06,2.0,dynamics,complete,30
+8a315e72-6279-4e2a-ad8f-f194a645cf06,2.0,connectivity,no eligible endpoints,30
+8a315e72-6279-4e2a-ad8f-f194a645cf06,2.0,coupling,no eligible endpoints,30
+8a315e72-6279-4e2a-ad8f-f194a645cf06,2.0,contamination,no eligible endpoints,30
+8a315e72-6279-4e2a-ad8f-f194a645cf06,4.0,acquisition,failed,0
+8a915a67-34fa-4e01-94e7-4e5b558841e2,2.0,acquisition,complete,30
+8a915a67-34fa-4e01-94e7-4e5b558841e2,2.0,spectral,complete,30
+8a915a67-34fa-4e01-94e7-4e5b558841e2,2.0,dynamics,complete,30
+8a915a67-34fa-4e01-94e7-4e5b558841e2,2.0,connectivity,complete,30
+8a915a67-34fa-4e01-94e7-4e5b558841e2,2.0,coupling,complete,30
+8a915a67-34fa-4e01-94e7-4e5b558841e2,2.0,contamination,no eligible endpoints,30
+8a915a67-34fa-4e01-94e7-4e5b558841e2,4.0,acquisition,failed,0
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,2.0,acquisition,complete,30
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,2.0,spectral,complete,30
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,2.0,dynamics,complete,30
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,2.0,connectivity,complete,30
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,2.0,coupling,complete,30
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,2.0,contamination,failed,30
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,4.0,acquisition,failed,0
+8b5f10a6-7322-4d04-a6bc-ce680a378d0f,2.0,acquisition,complete,30
+8b5f10a6-7322-4d04-a6bc-ce680a378d0f,2.0,spectral,complete,30
+8b5f10a6-7322-4d04-a6bc-ce680a378d0f,2.0,dynamics,complete,30
+8b5f10a6-7322-4d04-a6bc-ce680a378d0f,2.0,connectivity,no eligible endpoints,30
+8b5f10a6-7322-4d04-a6bc-ce680a378d0f,2.0,coupling,complete,30
+8b5f10a6-7322-4d04-a6bc-ce680a378d0f,2.0,contamination,no eligible endpoints,30
+8b5f10a6-7322-4d04-a6bc-ce680a378d0f,4.0,acquisition,failed,0
+8cc84e72-b661-4215-bc8a-657f20ec5634,2.0,acquisition,complete,30
+8cc84e72-b661-4215-bc8a-657f20ec5634,2.0,spectral,complete,30
+8cc84e72-b661-4215-bc8a-657f20ec5634,2.0,dynamics,complete,30
+8cc84e72-b661-4215-bc8a-657f20ec5634,2.0,connectivity,complete,30
+8cc84e72-b661-4215-bc8a-657f20ec5634,2.0,coupling,complete,30
+8cc84e72-b661-4215-bc8a-657f20ec5634,2.0,contamination,no eligible endpoints,30
+8cc84e72-b661-4215-bc8a-657f20ec5634,4.0,acquisition,failed,0
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,2.0,acquisition,complete,30
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,2.0,spectral,complete,30
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,2.0,dynamics,complete,30
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,2.0,connectivity,complete,30
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,2.0,coupling,complete,30
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,2.0,contamination,complete,30
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,4.0,acquisition,failed,0
+8f781875-90a7-412e-9cc5-880f98791053,2.0,acquisition,complete,30
+8f781875-90a7-412e-9cc5-880f98791053,2.0,spectral,complete,30
+8f781875-90a7-412e-9cc5-880f98791053,2.0,dynamics,complete,30
+8f781875-90a7-412e-9cc5-880f98791053,2.0,connectivity,complete,30
+8f781875-90a7-412e-9cc5-880f98791053,2.0,coupling,no eligible endpoints,30
+8f781875-90a7-412e-9cc5-880f98791053,2.0,contamination,no eligible endpoints,30
+8f781875-90a7-412e-9cc5-880f98791053,4.0,acquisition,failed,0
+8ff14841-9cec-4e94-891a-e957f02df8b7,2.0,acquisition,complete,30
+8ff14841-9cec-4e94-891a-e957f02df8b7,2.0,spectral,complete,30
+8ff14841-9cec-4e94-891a-e957f02df8b7,2.0,dynamics,complete,30
+8ff14841-9cec-4e94-891a-e957f02df8b7,2.0,connectivity,complete,30
+8ff14841-9cec-4e94-891a-e957f02df8b7,2.0,coupling,complete,30
+8ff14841-9cec-4e94-891a-e957f02df8b7,2.0,contamination,no eligible endpoints,30
+8ff14841-9cec-4e94-891a-e957f02df8b7,4.0,acquisition,failed,0
+90715766-9899-46b2-802c-058dbdd47992,2.0,acquisition,complete,30
+90715766-9899-46b2-802c-058dbdd47992,2.0,spectral,complete,30
+90715766-9899-46b2-802c-058dbdd47992,2.0,dynamics,complete,30
+90715766-9899-46b2-802c-058dbdd47992,2.0,connectivity,complete,30
+90715766-9899-46b2-802c-058dbdd47992,2.0,coupling,complete,30
+90715766-9899-46b2-802c-058dbdd47992,2.0,contamination,no eligible endpoints,30
+90715766-9899-46b2-802c-058dbdd47992,4.0,acquisition,failed,0
+90e82a63-4200-40e4-a19c-6da7e3b18fb4,2.0,acquisition,failed,0
+90e82a63-4200-40e4-a19c-6da7e3b18fb4,4.0,acquisition,failed,0
+913b9aeb-329e-4e88-b9bd-594843f9e898,2.0,acquisition,complete,30
+913b9aeb-329e-4e88-b9bd-594843f9e898,2.0,spectral,complete,30
+913b9aeb-329e-4e88-b9bd-594843f9e898,2.0,dynamics,complete,30
+913b9aeb-329e-4e88-b9bd-594843f9e898,2.0,connectivity,complete,30
+913b9aeb-329e-4e88-b9bd-594843f9e898,2.0,coupling,complete,30
+913b9aeb-329e-4e88-b9bd-594843f9e898,2.0,contamination,no eligible endpoints,30
+913b9aeb-329e-4e88-b9bd-594843f9e898,4.0,acquisition,failed,0
+91dd46ac-e809-4b21-952a-ac9a856c0186,2.0,acquisition,failed,0
+91dd46ac-e809-4b21-952a-ac9a856c0186,4.0,acquisition,failed,0
+928e7881-73db-4810-a4c1-d04e7335cf43,2.0,acquisition,complete,30
+928e7881-73db-4810-a4c1-d04e7335cf43,2.0,spectral,complete,30
+928e7881-73db-4810-a4c1-d04e7335cf43,2.0,dynamics,complete,30
+928e7881-73db-4810-a4c1-d04e7335cf43,2.0,connectivity,complete,30
+928e7881-73db-4810-a4c1-d04e7335cf43,2.0,coupling,complete,30
+928e7881-73db-4810-a4c1-d04e7335cf43,2.0,contamination,no eligible endpoints,30
+928e7881-73db-4810-a4c1-d04e7335cf43,4.0,acquisition,failed,0
+95549239-9bed-4eb3-9d41-6e3a000e17cf,2.0,acquisition,complete,30
+95549239-9bed-4eb3-9d41-6e3a000e17cf,2.0,spectral,complete,30
+95549239-9bed-4eb3-9d41-6e3a000e17cf,2.0,dynamics,complete,30
+95549239-9bed-4eb3-9d41-6e3a000e17cf,2.0,connectivity,complete,30
+95549239-9bed-4eb3-9d41-6e3a000e17cf,2.0,coupling,complete,30
+95549239-9bed-4eb3-9d41-6e3a000e17cf,2.0,contamination,no eligible endpoints,30
+95549239-9bed-4eb3-9d41-6e3a000e17cf,4.0,acquisition,failed,0
+97331bd9-1263-445a-a918-d11f33d68b9e,2.0,acquisition,complete,30
+97331bd9-1263-445a-a918-d11f33d68b9e,2.0,spectral,complete,30
+97331bd9-1263-445a-a918-d11f33d68b9e,2.0,dynamics,complete,30
+97331bd9-1263-445a-a918-d11f33d68b9e,2.0,connectivity,complete,30
+97331bd9-1263-445a-a918-d11f33d68b9e,2.0,coupling,complete,30
+97331bd9-1263-445a-a918-d11f33d68b9e,2.0,contamination,no eligible endpoints,30
+97331bd9-1263-445a-a918-d11f33d68b9e,4.0,acquisition,failed,0
+9b25aad5-c832-45bc-8618-d8f58b7f8972,2.0,acquisition,complete,30
+9b25aad5-c832-45bc-8618-d8f58b7f8972,2.0,spectral,complete,30
+9b25aad5-c832-45bc-8618-d8f58b7f8972,2.0,dynamics,complete,30
+9b25aad5-c832-45bc-8618-d8f58b7f8972,2.0,connectivity,no eligible endpoints,30
+9b25aad5-c832-45bc-8618-d8f58b7f8972,2.0,coupling,complete,30
+9b25aad5-c832-45bc-8618-d8f58b7f8972,2.0,contamination,no eligible endpoints,30
+9b25aad5-c832-45bc-8618-d8f58b7f8972,4.0,acquisition,failed,0
+9b6ac8c9-5a92-41b1-a7ab-cb7d5de735f7,2.0,acquisition,complete,30
+9b6ac8c9-5a92-41b1-a7ab-cb7d5de735f7,2.0,spectral,complete,30
+9b6ac8c9-5a92-41b1-a7ab-cb7d5de735f7,2.0,dynamics,complete,30
+9b6ac8c9-5a92-41b1-a7ab-cb7d5de735f7,2.0,connectivity,complete,30
+9b6ac8c9-5a92-41b1-a7ab-cb7d5de735f7,2.0,coupling,complete,30
+9b6ac8c9-5a92-41b1-a7ab-cb7d5de735f7,2.0,contamination,no eligible endpoints,30
+9b6ac8c9-5a92-41b1-a7ab-cb7d5de735f7,4.0,acquisition,failed,0
+9cbb7c98-2d5d-430d-b546-a02fef8d48d4,2.0,acquisition,complete,26
+9cbb7c98-2d5d-430d-b546-a02fef8d48d4,2.0,spectral,complete,26
+9cbb7c98-2d5d-430d-b546-a02fef8d48d4,2.0,dynamics,complete,26
+9cbb7c98-2d5d-430d-b546-a02fef8d48d4,2.0,connectivity,no eligible endpoints,26
+9cbb7c98-2d5d-430d-b546-a02fef8d48d4,2.0,coupling,complete,26
+9cbb7c98-2d5d-430d-b546-a02fef8d48d4,2.0,contamination,no eligible endpoints,26
+9cbb7c98-2d5d-430d-b546-a02fef8d48d4,4.0,acquisition,failed,0
+9cda0d5e-7b43-4261-936b-1a41b52d5ebf,2.0,acquisition,complete,30
+9cda0d5e-7b43-4261-936b-1a41b52d5ebf,2.0,spectral,complete,30
+9cda0d5e-7b43-4261-936b-1a41b52d5ebf,2.0,dynamics,complete,30
+9cda0d5e-7b43-4261-936b-1a41b52d5ebf,2.0,connectivity,complete,30
+9cda0d5e-7b43-4261-936b-1a41b52d5ebf,2.0,coupling,complete,30
+9cda0d5e-7b43-4261-936b-1a41b52d5ebf,2.0,contamination,no eligible endpoints,30
+9cda0d5e-7b43-4261-936b-1a41b52d5ebf,4.0,acquisition,failed,0
+9d55affd-8621-42ad-8337-0e03fd76abeb,2.0,acquisition,complete,30
+9d55affd-8621-42ad-8337-0e03fd76abeb,2.0,spectral,complete,30
+9d55affd-8621-42ad-8337-0e03fd76abeb,2.0,dynamics,complete,30
+9d55affd-8621-42ad-8337-0e03fd76abeb,2.0,connectivity,complete,30
+9d55affd-8621-42ad-8337-0e03fd76abeb,2.0,coupling,complete,30
+9d55affd-8621-42ad-8337-0e03fd76abeb,2.0,contamination,no eligible endpoints,30
+9d55affd-8621-42ad-8337-0e03fd76abeb,4.0,acquisition,failed,0
+9de2de0e-82f7-43f1-aecd-3da2f7b704fc,2.0,acquisition,complete,30
+9de2de0e-82f7-43f1-aecd-3da2f7b704fc,2.0,spectral,complete,30
+9de2de0e-82f7-43f1-aecd-3da2f7b704fc,2.0,dynamics,complete,30
+9de2de0e-82f7-43f1-aecd-3da2f7b704fc,2.0,connectivity,complete,30
+9de2de0e-82f7-43f1-aecd-3da2f7b704fc,2.0,coupling,complete,30
+9de2de0e-82f7-43f1-aecd-3da2f7b704fc,2.0,contamination,no eligible endpoints,30
+9de2de0e-82f7-43f1-aecd-3da2f7b704fc,4.0,acquisition,failed,0
+9deab1f8-13d7-4542-94ea-578e828f877c,2.0,acquisition,complete,30
+9deab1f8-13d7-4542-94ea-578e828f877c,2.0,spectral,complete,30
+9deab1f8-13d7-4542-94ea-578e828f877c,2.0,dynamics,complete,30
+9deab1f8-13d7-4542-94ea-578e828f877c,2.0,connectivity,complete,30
+9deab1f8-13d7-4542-94ea-578e828f877c,2.0,coupling,complete,30
+9deab1f8-13d7-4542-94ea-578e828f877c,2.0,contamination,no eligible endpoints,30
+9deab1f8-13d7-4542-94ea-578e828f877c,4.0,acquisition,failed,0
+9df0b2a4-6c21-491b-b1ae-4b82cb1fb835,2.0,acquisition,complete,30
+9df0b2a4-6c21-491b-b1ae-4b82cb1fb835,2.0,spectral,complete,30
+9df0b2a4-6c21-491b-b1ae-4b82cb1fb835,2.0,dynamics,complete,30
+9df0b2a4-6c21-491b-b1ae-4b82cb1fb835,2.0,connectivity,complete,30
+9df0b2a4-6c21-491b-b1ae-4b82cb1fb835,2.0,coupling,complete,30
+9df0b2a4-6c21-491b-b1ae-4b82cb1fb835,2.0,contamination,no eligible endpoints,30
+9df0b2a4-6c21-491b-b1ae-4b82cb1fb835,4.0,acquisition,failed,0
+9e15b42c-902e-4cc2-bcd1-5948967790a2,2.0,acquisition,complete,30
+9e15b42c-902e-4cc2-bcd1-5948967790a2,2.0,spectral,complete,30
+9e15b42c-902e-4cc2-bcd1-5948967790a2,2.0,dynamics,complete,30
+9e15b42c-902e-4cc2-bcd1-5948967790a2,2.0,connectivity,complete,30
+9e15b42c-902e-4cc2-bcd1-5948967790a2,2.0,coupling,complete,30
+9e15b42c-902e-4cc2-bcd1-5948967790a2,2.0,contamination,complete,30
+9e15b42c-902e-4cc2-bcd1-5948967790a2,4.0,acquisition,failed,0
+9e4bd1fa-d39c-4659-9607-b92c3c027b0b,2.0,acquisition,complete,30
+9e4bd1fa-d39c-4659-9607-b92c3c027b0b,2.0,spectral,complete,30
+9e4bd1fa-d39c-4659-9607-b92c3c027b0b,2.0,dynamics,complete,30
+9e4bd1fa-d39c-4659-9607-b92c3c027b0b,2.0,connectivity,complete,30
+9e4bd1fa-d39c-4659-9607-b92c3c027b0b,2.0,coupling,complete,30
+9e4bd1fa-d39c-4659-9607-b92c3c027b0b,2.0,contamination,no eligible endpoints,30
+9e4bd1fa-d39c-4659-9607-b92c3c027b0b,4.0,acquisition,failed,0
+9f4c7582-303e-4079-865b-4987698d9355,2.0,acquisition,failed,0
+9f4c7582-303e-4079-865b-4987698d9355,4.0,acquisition,failed,0
+9f56510e-12b1-424e-bbc1-d0223d8df344,2.0,acquisition,complete,30
+9f56510e-12b1-424e-bbc1-d0223d8df344,2.0,spectral,complete,30
+9f56510e-12b1-424e-bbc1-d0223d8df344,2.0,dynamics,complete,30
+9f56510e-12b1-424e-bbc1-d0223d8df344,2.0,connectivity,complete,30
+9f56510e-12b1-424e-bbc1-d0223d8df344,2.0,coupling,complete,30
+9f56510e-12b1-424e-bbc1-d0223d8df344,2.0,contamination,complete,30
+9f56510e-12b1-424e-bbc1-d0223d8df344,4.0,acquisition,failed,0
+a0a7d756-67c3-47b5-aea2-eecb16ca66df,2.0,acquisition,complete,27
+a0a7d756-67c3-47b5-aea2-eecb16ca66df,2.0,spectral,complete,27
+a0a7d756-67c3-47b5-aea2-eecb16ca66df,2.0,dynamics,complete,27
+a0a7d756-67c3-47b5-aea2-eecb16ca66df,2.0,connectivity,complete,27
+a0a7d756-67c3-47b5-aea2-eecb16ca66df,2.0,coupling,complete,27
+a0a7d756-67c3-47b5-aea2-eecb16ca66df,2.0,contamination,no eligible endpoints,27
+a0a7d756-67c3-47b5-aea2-eecb16ca66df,4.0,acquisition,failed,0
+a1589d94-c912-49fe-bd63-8f5e86542f00,2.0,acquisition,complete,30
+a1589d94-c912-49fe-bd63-8f5e86542f00,2.0,spectral,complete,30
+a1589d94-c912-49fe-bd63-8f5e86542f00,2.0,dynamics,complete,30
+a1589d94-c912-49fe-bd63-8f5e86542f00,2.0,connectivity,no eligible endpoints,30
+a1589d94-c912-49fe-bd63-8f5e86542f00,2.0,coupling,complete,30
+a1589d94-c912-49fe-bd63-8f5e86542f00,2.0,contamination,no eligible endpoints,30
+a1589d94-c912-49fe-bd63-8f5e86542f00,4.0,acquisition,failed,0
+a1912b5f-105c-4034-a33f-5bad53b3f6c8,2.0,acquisition,complete,30
+a1912b5f-105c-4034-a33f-5bad53b3f6c8,2.0,spectral,complete,30
+a1912b5f-105c-4034-a33f-5bad53b3f6c8,2.0,dynamics,complete,30
+a1912b5f-105c-4034-a33f-5bad53b3f6c8,2.0,connectivity,complete,30
+a1912b5f-105c-4034-a33f-5bad53b3f6c8,2.0,coupling,complete,30
+a1912b5f-105c-4034-a33f-5bad53b3f6c8,2.0,contamination,no eligible endpoints,30
+a1912b5f-105c-4034-a33f-5bad53b3f6c8,4.0,acquisition,failed,0
+a1b7e254-b5b8-4f63-895b-52a45eb61b02,2.0,acquisition,complete,30
+a1b7e254-b5b8-4f63-895b-52a45eb61b02,2.0,spectral,complete,30
+a1b7e254-b5b8-4f63-895b-52a45eb61b02,2.0,dynamics,complete,30
+a1b7e254-b5b8-4f63-895b-52a45eb61b02,2.0,connectivity,complete,30
+a1b7e254-b5b8-4f63-895b-52a45eb61b02,2.0,coupling,complete,30
+a1b7e254-b5b8-4f63-895b-52a45eb61b02,2.0,contamination,no eligible endpoints,30
+a1b7e254-b5b8-4f63-895b-52a45eb61b02,4.0,acquisition,failed,0
+a22254bc-9827-4a8c-9da8-65732791f734,2.0,acquisition,complete,30
+a22254bc-9827-4a8c-9da8-65732791f734,2.0,spectral,complete,30
+a22254bc-9827-4a8c-9da8-65732791f734,2.0,dynamics,complete,30
+a22254bc-9827-4a8c-9da8-65732791f734,2.0,connectivity,no eligible endpoints,30
+a22254bc-9827-4a8c-9da8-65732791f734,2.0,coupling,complete,30
+a22254bc-9827-4a8c-9da8-65732791f734,2.0,contamination,no eligible endpoints,30
+a22254bc-9827-4a8c-9da8-65732791f734,4.0,acquisition,failed,0
+a23684db-fecf-439b-926c-334eb8c8c99f,2.0,acquisition,complete,30
+a23684db-fecf-439b-926c-334eb8c8c99f,2.0,spectral,complete,30
+a23684db-fecf-439b-926c-334eb8c8c99f,2.0,dynamics,complete,30
+a23684db-fecf-439b-926c-334eb8c8c99f,2.0,connectivity,complete,30
+a23684db-fecf-439b-926c-334eb8c8c99f,2.0,coupling,no eligible endpoints,30
+a23684db-fecf-439b-926c-334eb8c8c99f,2.0,contamination,no eligible endpoints,30
+a23684db-fecf-439b-926c-334eb8c8c99f,4.0,acquisition,failed,0
+a24cad0d-9d17-472c-aac2-f5ee4a126bb5,2.0,acquisition,complete,30
+a24cad0d-9d17-472c-aac2-f5ee4a126bb5,2.0,spectral,complete,30
+a24cad0d-9d17-472c-aac2-f5ee4a126bb5,2.0,dynamics,complete,30
+a24cad0d-9d17-472c-aac2-f5ee4a126bb5,2.0,connectivity,complete,30
+a24cad0d-9d17-472c-aac2-f5ee4a126bb5,2.0,coupling,complete,30
+a24cad0d-9d17-472c-aac2-f5ee4a126bb5,2.0,contamination,no eligible endpoints,30
+a24cad0d-9d17-472c-aac2-f5ee4a126bb5,4.0,acquisition,failed,0
+a25738d7-7e9b-430e-8d38-84fa9edd0ed8,2.0,acquisition,complete,30
+a25738d7-7e9b-430e-8d38-84fa9edd0ed8,2.0,spectral,complete,30
+a25738d7-7e9b-430e-8d38-84fa9edd0ed8,2.0,dynamics,complete,30
+a25738d7-7e9b-430e-8d38-84fa9edd0ed8,2.0,connectivity,complete,30
+a25738d7-7e9b-430e-8d38-84fa9edd0ed8,2.0,coupling,complete,30
+a25738d7-7e9b-430e-8d38-84fa9edd0ed8,2.0,contamination,no eligible endpoints,30
+a25738d7-7e9b-430e-8d38-84fa9edd0ed8,4.0,acquisition,failed,0
+a29defa0-3c3e-4017-817d-06a83d4ad726,2.0,acquisition,failed,0
+a29defa0-3c3e-4017-817d-06a83d4ad726,4.0,acquisition,failed,0
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,2.0,acquisition,complete,30
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,2.0,spectral,complete,30
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,2.0,dynamics,complete,30
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,2.0,connectivity,complete,30
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,2.0,coupling,complete,30
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,2.0,contamination,no eligible endpoints,30
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,4.0,acquisition,complete,1
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,4.0,spectral,complete,1
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,4.0,dynamics,complete,1
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,4.0,connectivity,no eligible endpoints,1
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,4.0,coupling,no eligible endpoints,1
+a384d11a-a56f-4f0f-a9b7-ad7dddffa94a,4.0,contamination,no eligible endpoints,1
+a49ad9a8-1665-4659-a203-e8a3803b0bcf,2.0,acquisition,complete,30
+a49ad9a8-1665-4659-a203-e8a3803b0bcf,2.0,spectral,complete,30
+a49ad9a8-1665-4659-a203-e8a3803b0bcf,2.0,dynamics,complete,30
+a49ad9a8-1665-4659-a203-e8a3803b0bcf,2.0,connectivity,no eligible endpoints,30
+a49ad9a8-1665-4659-a203-e8a3803b0bcf,2.0,coupling,no eligible endpoints,30
+a49ad9a8-1665-4659-a203-e8a3803b0bcf,2.0,contamination,no eligible endpoints,30
+a49ad9a8-1665-4659-a203-e8a3803b0bcf,4.0,acquisition,failed,0
+a62a3475-7358-44e3-9eaa-d56a71b96f0f,2.0,acquisition,complete,30
+a62a3475-7358-44e3-9eaa-d56a71b96f0f,2.0,spectral,complete,30
+a62a3475-7358-44e3-9eaa-d56a71b96f0f,2.0,dynamics,complete,30
+a62a3475-7358-44e3-9eaa-d56a71b96f0f,2.0,connectivity,no eligible endpoints,30
+a62a3475-7358-44e3-9eaa-d56a71b96f0f,2.0,coupling,complete,30
+a62a3475-7358-44e3-9eaa-d56a71b96f0f,2.0,contamination,no eligible endpoints,30
+a62a3475-7358-44e3-9eaa-d56a71b96f0f,4.0,acquisition,failed,0
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,2.0,acquisition,complete,30
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,2.0,spectral,complete,30
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,2.0,dynamics,complete,30
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,2.0,connectivity,complete,30
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,2.0,coupling,no eligible endpoints,30
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,2.0,contamination,complete,30
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,4.0,acquisition,failed,0
+a6560993-25e6-49d0-9507-15fb4a83276d,2.0,acquisition,complete,30
+a6560993-25e6-49d0-9507-15fb4a83276d,2.0,spectral,complete,30
+a6560993-25e6-49d0-9507-15fb4a83276d,2.0,dynamics,complete,30
+a6560993-25e6-49d0-9507-15fb4a83276d,2.0,connectivity,complete,30
+a6560993-25e6-49d0-9507-15fb4a83276d,2.0,coupling,complete,30
+a6560993-25e6-49d0-9507-15fb4a83276d,2.0,contamination,no eligible endpoints,30
+a6560993-25e6-49d0-9507-15fb4a83276d,4.0,acquisition,failed,0
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,2.0,acquisition,complete,30
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,2.0,spectral,complete,30
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,2.0,dynamics,complete,30
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,2.0,connectivity,complete,30
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,2.0,coupling,complete,30
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,2.0,contamination,failed,30
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,4.0,acquisition,failed,0
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,2.0,acquisition,complete,30
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,2.0,spectral,complete,30
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,2.0,dynamics,complete,30
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,2.0,connectivity,complete,30
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,2.0,coupling,complete,30
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,2.0,contamination,no eligible endpoints,30
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,4.0,acquisition,failed,0
+a70d54be-e548-4a75-b310-828bd9de83bd,2.0,acquisition,complete,30
+a70d54be-e548-4a75-b310-828bd9de83bd,2.0,spectral,complete,30
+a70d54be-e548-4a75-b310-828bd9de83bd,2.0,dynamics,complete,30
+a70d54be-e548-4a75-b310-828bd9de83bd,2.0,connectivity,complete,30
+a70d54be-e548-4a75-b310-828bd9de83bd,2.0,coupling,complete,30
+a70d54be-e548-4a75-b310-828bd9de83bd,2.0,contamination,no eligible endpoints,30
+a70d54be-e548-4a75-b310-828bd9de83bd,4.0,acquisition,failed,0
+a72c46b3-5a25-45e6-8380-98e414728888,2.0,acquisition,complete,30
+a72c46b3-5a25-45e6-8380-98e414728888,2.0,spectral,complete,30
+a72c46b3-5a25-45e6-8380-98e414728888,2.0,dynamics,complete,30
+a72c46b3-5a25-45e6-8380-98e414728888,2.0,connectivity,complete,30
+a72c46b3-5a25-45e6-8380-98e414728888,2.0,coupling,complete,30
+a72c46b3-5a25-45e6-8380-98e414728888,2.0,contamination,no eligible endpoints,30
+a72c46b3-5a25-45e6-8380-98e414728888,4.0,acquisition,failed,0
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,2.0,acquisition,complete,30
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,2.0,spectral,complete,30
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,2.0,dynamics,complete,30
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,2.0,connectivity,complete,30
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,2.0,coupling,complete,30
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,2.0,contamination,failed,30
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,4.0,acquisition,failed,0
+a7bd55ff-98e5-40a8-9582-ec7cfb723cb1,2.0,acquisition,complete,30
+a7bd55ff-98e5-40a8-9582-ec7cfb723cb1,2.0,spectral,complete,30
+a7bd55ff-98e5-40a8-9582-ec7cfb723cb1,2.0,dynamics,complete,30
+a7bd55ff-98e5-40a8-9582-ec7cfb723cb1,2.0,connectivity,no eligible endpoints,30
+a7bd55ff-98e5-40a8-9582-ec7cfb723cb1,2.0,coupling,complete,30
+a7bd55ff-98e5-40a8-9582-ec7cfb723cb1,2.0,contamination,no eligible endpoints,30
+a7bd55ff-98e5-40a8-9582-ec7cfb723cb1,4.0,acquisition,failed,0
+ab0925fa-04f9-4488-ba86-4205ccbf61d1,2.0,acquisition,complete,30
+ab0925fa-04f9-4488-ba86-4205ccbf61d1,2.0,spectral,complete,30
+ab0925fa-04f9-4488-ba86-4205ccbf61d1,2.0,dynamics,complete,30
+ab0925fa-04f9-4488-ba86-4205ccbf61d1,2.0,connectivity,no eligible endpoints,30
+ab0925fa-04f9-4488-ba86-4205ccbf61d1,2.0,coupling,complete,30
+ab0925fa-04f9-4488-ba86-4205ccbf61d1,2.0,contamination,no eligible endpoints,30
+ab0925fa-04f9-4488-ba86-4205ccbf61d1,4.0,acquisition,failed,0
+ab41e289-eacb-42a7-b34b-44cd76b5cea8,2.0,acquisition,complete,30
+ab41e289-eacb-42a7-b34b-44cd76b5cea8,2.0,spectral,complete,30
+ab41e289-eacb-42a7-b34b-44cd76b5cea8,2.0,dynamics,complete,30
+ab41e289-eacb-42a7-b34b-44cd76b5cea8,2.0,connectivity,complete,30
+ab41e289-eacb-42a7-b34b-44cd76b5cea8,2.0,coupling,no eligible endpoints,30
+ab41e289-eacb-42a7-b34b-44cd76b5cea8,2.0,contamination,no eligible endpoints,30
+ab41e289-eacb-42a7-b34b-44cd76b5cea8,4.0,acquisition,failed,0
+acdeefd9-9dae-4560-8d81-bdbbe9515976,2.0,acquisition,complete,30
+acdeefd9-9dae-4560-8d81-bdbbe9515976,2.0,spectral,complete,30
+acdeefd9-9dae-4560-8d81-bdbbe9515976,2.0,dynamics,complete,30
+acdeefd9-9dae-4560-8d81-bdbbe9515976,2.0,connectivity,complete,30
+acdeefd9-9dae-4560-8d81-bdbbe9515976,2.0,coupling,complete,30
+acdeefd9-9dae-4560-8d81-bdbbe9515976,2.0,contamination,failed,30
+acdeefd9-9dae-4560-8d81-bdbbe9515976,4.0,acquisition,failed,0
+ad2670ab-e095-44a5-8892-dd844232ea5c,2.0,acquisition,complete,30
+ad2670ab-e095-44a5-8892-dd844232ea5c,2.0,spectral,complete,30
+ad2670ab-e095-44a5-8892-dd844232ea5c,2.0,dynamics,complete,30
+ad2670ab-e095-44a5-8892-dd844232ea5c,2.0,connectivity,complete,30
+ad2670ab-e095-44a5-8892-dd844232ea5c,2.0,coupling,failed,30
+ad2670ab-e095-44a5-8892-dd844232ea5c,2.0,contamination,no eligible endpoints,30
+ad2670ab-e095-44a5-8892-dd844232ea5c,4.0,acquisition,failed,0
+add33465-c3c8-4398-9cac-5fa5002f33c9,2.0,acquisition,complete,30
+add33465-c3c8-4398-9cac-5fa5002f33c9,2.0,spectral,complete,30
+add33465-c3c8-4398-9cac-5fa5002f33c9,2.0,dynamics,complete,30
+add33465-c3c8-4398-9cac-5fa5002f33c9,2.0,connectivity,complete,30
+add33465-c3c8-4398-9cac-5fa5002f33c9,2.0,coupling,complete,30
+add33465-c3c8-4398-9cac-5fa5002f33c9,2.0,contamination,no eligible endpoints,30
+add33465-c3c8-4398-9cac-5fa5002f33c9,4.0,acquisition,failed,0
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,2.0,acquisition,complete,30
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,2.0,spectral,complete,30
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,2.0,dynamics,complete,30
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,2.0,connectivity,complete,30
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,2.0,coupling,complete,30
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,2.0,contamination,complete,30
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,4.0,acquisition,failed,0
+ae5db46c-ef61-435d-a783-6ece22efa449,2.0,acquisition,complete,30
+ae5db46c-ef61-435d-a783-6ece22efa449,2.0,spectral,complete,30
+ae5db46c-ef61-435d-a783-6ece22efa449,2.0,dynamics,complete,30
+ae5db46c-ef61-435d-a783-6ece22efa449,2.0,connectivity,complete,30
+ae5db46c-ef61-435d-a783-6ece22efa449,2.0,coupling,complete,30
+ae5db46c-ef61-435d-a783-6ece22efa449,2.0,contamination,complete,30
+ae5db46c-ef61-435d-a783-6ece22efa449,4.0,acquisition,failed,0
+af3e1f17-581e-4fea-a2fa-b1207dc946e8,2.0,acquisition,complete,30
+af3e1f17-581e-4fea-a2fa-b1207dc946e8,2.0,spectral,complete,30
+af3e1f17-581e-4fea-a2fa-b1207dc946e8,2.0,dynamics,complete,30
+af3e1f17-581e-4fea-a2fa-b1207dc946e8,2.0,connectivity,complete,30
+af3e1f17-581e-4fea-a2fa-b1207dc946e8,2.0,coupling,complete,30
+af3e1f17-581e-4fea-a2fa-b1207dc946e8,2.0,contamination,no eligible endpoints,30
+af3e1f17-581e-4fea-a2fa-b1207dc946e8,4.0,acquisition,failed,0
+af9f2db1-f850-4e07-88a8-0b5d85623517,2.0,acquisition,complete,30
+af9f2db1-f850-4e07-88a8-0b5d85623517,2.0,spectral,complete,30
+af9f2db1-f850-4e07-88a8-0b5d85623517,2.0,dynamics,complete,30
+af9f2db1-f850-4e07-88a8-0b5d85623517,2.0,connectivity,complete,30
+af9f2db1-f850-4e07-88a8-0b5d85623517,2.0,coupling,complete,30
+af9f2db1-f850-4e07-88a8-0b5d85623517,2.0,contamination,complete,30
+af9f2db1-f850-4e07-88a8-0b5d85623517,4.0,acquisition,failed,0
+b027962c-b64a-4b5d-a462-95e307c0af68,2.0,acquisition,complete,30
+b027962c-b64a-4b5d-a462-95e307c0af68,2.0,spectral,complete,30
+b027962c-b64a-4b5d-a462-95e307c0af68,2.0,dynamics,complete,30
+b027962c-b64a-4b5d-a462-95e307c0af68,2.0,connectivity,complete,30
+b027962c-b64a-4b5d-a462-95e307c0af68,2.0,coupling,complete,30
+b027962c-b64a-4b5d-a462-95e307c0af68,2.0,contamination,no eligible endpoints,30
+b027962c-b64a-4b5d-a462-95e307c0af68,4.0,acquisition,failed,0
+b05d26a7-d4ba-44cc-b796-4f9a515780bd,2.0,acquisition,complete,30
+b05d26a7-d4ba-44cc-b796-4f9a515780bd,2.0,spectral,complete,30
+b05d26a7-d4ba-44cc-b796-4f9a515780bd,2.0,dynamics,complete,30
+b05d26a7-d4ba-44cc-b796-4f9a515780bd,2.0,connectivity,no eligible endpoints,30
+b05d26a7-d4ba-44cc-b796-4f9a515780bd,2.0,coupling,complete,30
+b05d26a7-d4ba-44cc-b796-4f9a515780bd,2.0,contamination,no eligible endpoints,30
+b05d26a7-d4ba-44cc-b796-4f9a515780bd,4.0,acquisition,failed,0
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,2.0,acquisition,complete,30
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,2.0,spectral,complete,30
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,2.0,dynamics,complete,30
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,2.0,connectivity,complete,30
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,2.0,coupling,complete,30
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,2.0,contamination,no eligible endpoints,30
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,4.0,acquisition,complete,1
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,4.0,spectral,complete,1
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,4.0,dynamics,complete,1
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,4.0,connectivity,no eligible endpoints,1
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,4.0,coupling,no eligible endpoints,1
+b0e22c9f-db37-4d0c-9a64-e0dc4739e329,4.0,contamination,no eligible endpoints,1
+b196529c-4949-416b-a2aa-1c40a716b01c,2.0,acquisition,complete,30
+b196529c-4949-416b-a2aa-1c40a716b01c,2.0,spectral,complete,30
+b196529c-4949-416b-a2aa-1c40a716b01c,2.0,dynamics,complete,30
+b196529c-4949-416b-a2aa-1c40a716b01c,2.0,connectivity,complete,30
+b196529c-4949-416b-a2aa-1c40a716b01c,2.0,coupling,complete,30
+b196529c-4949-416b-a2aa-1c40a716b01c,2.0,contamination,no eligible endpoints,30
+b196529c-4949-416b-a2aa-1c40a716b01c,4.0,acquisition,failed,0
+b3f40c4f-f4c0-46cf-a26d-86fd7c97a299,2.0,acquisition,failed,0
+b3f40c4f-f4c0-46cf-a26d-86fd7c97a299,4.0,acquisition,failed,0
+b638fba9-554f-4e5a-83f2-5e32a2f1d80f,2.0,acquisition,complete,30
+b638fba9-554f-4e5a-83f2-5e32a2f1d80f,2.0,spectral,complete,30
+b638fba9-554f-4e5a-83f2-5e32a2f1d80f,2.0,dynamics,complete,30
+b638fba9-554f-4e5a-83f2-5e32a2f1d80f,2.0,connectivity,complete,30
+b638fba9-554f-4e5a-83f2-5e32a2f1d80f,2.0,coupling,complete,30
+b638fba9-554f-4e5a-83f2-5e32a2f1d80f,2.0,contamination,no eligible endpoints,30
+b638fba9-554f-4e5a-83f2-5e32a2f1d80f,4.0,acquisition,failed,0
+b6c1d84a-9154-4b51-81b1-86a9c4dbc619,2.0,acquisition,complete,30
+b6c1d84a-9154-4b51-81b1-86a9c4dbc619,2.0,spectral,complete,30
+b6c1d84a-9154-4b51-81b1-86a9c4dbc619,2.0,dynamics,complete,30
+b6c1d84a-9154-4b51-81b1-86a9c4dbc619,2.0,connectivity,no eligible endpoints,30
+b6c1d84a-9154-4b51-81b1-86a9c4dbc619,2.0,coupling,no eligible endpoints,30
+b6c1d84a-9154-4b51-81b1-86a9c4dbc619,2.0,contamination,no eligible endpoints,30
+b6c1d84a-9154-4b51-81b1-86a9c4dbc619,4.0,acquisition,failed,0
+b7685016-9d72-4aa8-a78b-f819883a5321,2.0,acquisition,complete,30
+b7685016-9d72-4aa8-a78b-f819883a5321,2.0,spectral,complete,30
+b7685016-9d72-4aa8-a78b-f819883a5321,2.0,dynamics,complete,30
+b7685016-9d72-4aa8-a78b-f819883a5321,2.0,connectivity,complete,30
+b7685016-9d72-4aa8-a78b-f819883a5321,2.0,coupling,complete,30
+b7685016-9d72-4aa8-a78b-f819883a5321,2.0,contamination,no eligible endpoints,30
+b7685016-9d72-4aa8-a78b-f819883a5321,4.0,acquisition,failed,0
+b7d33207-0fb1-4763-a219-70e6eaf5200d,2.0,acquisition,complete,30
+b7d33207-0fb1-4763-a219-70e6eaf5200d,2.0,spectral,complete,30
+b7d33207-0fb1-4763-a219-70e6eaf5200d,2.0,dynamics,complete,30
+b7d33207-0fb1-4763-a219-70e6eaf5200d,2.0,connectivity,complete,30
+b7d33207-0fb1-4763-a219-70e6eaf5200d,2.0,coupling,complete,30
+b7d33207-0fb1-4763-a219-70e6eaf5200d,2.0,contamination,complete,30
+b7d33207-0fb1-4763-a219-70e6eaf5200d,4.0,acquisition,failed,0
+b85c1337-c481-45dd-817e-288960ac829c,2.0,acquisition,complete,30
+b85c1337-c481-45dd-817e-288960ac829c,2.0,spectral,complete,30
+b85c1337-c481-45dd-817e-288960ac829c,2.0,dynamics,complete,30
+b85c1337-c481-45dd-817e-288960ac829c,2.0,connectivity,complete,30
+b85c1337-c481-45dd-817e-288960ac829c,2.0,coupling,complete,30
+b85c1337-c481-45dd-817e-288960ac829c,2.0,contamination,complete,30
+b85c1337-c481-45dd-817e-288960ac829c,4.0,acquisition,failed,0
+b90c35db-9985-47c4-9ea3-bbcb3e86b9cd,2.0,acquisition,complete,30
+b90c35db-9985-47c4-9ea3-bbcb3e86b9cd,2.0,spectral,complete,30
+b90c35db-9985-47c4-9ea3-bbcb3e86b9cd,2.0,dynamics,complete,30
+b90c35db-9985-47c4-9ea3-bbcb3e86b9cd,2.0,connectivity,complete,30
+b90c35db-9985-47c4-9ea3-bbcb3e86b9cd,2.0,coupling,complete,30
+b90c35db-9985-47c4-9ea3-bbcb3e86b9cd,2.0,contamination,no eligible endpoints,30
+b90c35db-9985-47c4-9ea3-bbcb3e86b9cd,4.0,acquisition,failed,0
+b9501747-f0bb-4bc6-b78f-f06445d54846,2.0,acquisition,complete,30
+b9501747-f0bb-4bc6-b78f-f06445d54846,2.0,spectral,complete,30
+b9501747-f0bb-4bc6-b78f-f06445d54846,2.0,dynamics,complete,30
+b9501747-f0bb-4bc6-b78f-f06445d54846,2.0,connectivity,complete,30
+b9501747-f0bb-4bc6-b78f-f06445d54846,2.0,coupling,complete,30
+b9501747-f0bb-4bc6-b78f-f06445d54846,2.0,contamination,failed,30
+b9501747-f0bb-4bc6-b78f-f06445d54846,4.0,acquisition,failed,0
+b95c7132-c4ee-44ec-b44a-b48880b38806,2.0,acquisition,complete,30
+b95c7132-c4ee-44ec-b44a-b48880b38806,2.0,spectral,complete,30
+b95c7132-c4ee-44ec-b44a-b48880b38806,2.0,dynamics,complete,30
+b95c7132-c4ee-44ec-b44a-b48880b38806,2.0,connectivity,complete,30
+b95c7132-c4ee-44ec-b44a-b48880b38806,2.0,coupling,failed,30
+b95c7132-c4ee-44ec-b44a-b48880b38806,2.0,contamination,no eligible endpoints,30
+b95c7132-c4ee-44ec-b44a-b48880b38806,4.0,acquisition,failed,0
+b9705a37-870e-40bd-95c4-f36fa345e777,2.0,acquisition,complete,30
+b9705a37-870e-40bd-95c4-f36fa345e777,2.0,spectral,complete,30
+b9705a37-870e-40bd-95c4-f36fa345e777,2.0,dynamics,complete,30
+b9705a37-870e-40bd-95c4-f36fa345e777,2.0,connectivity,complete,30
+b9705a37-870e-40bd-95c4-f36fa345e777,2.0,coupling,complete,30
+b9705a37-870e-40bd-95c4-f36fa345e777,2.0,contamination,no eligible endpoints,30
+b9705a37-870e-40bd-95c4-f36fa345e777,4.0,acquisition,failed,0
+b9ef37bf-8791-4dc8-a741-012c38033ea9,2.0,acquisition,complete,30
+b9ef37bf-8791-4dc8-a741-012c38033ea9,2.0,spectral,complete,30
+b9ef37bf-8791-4dc8-a741-012c38033ea9,2.0,dynamics,complete,30
+b9ef37bf-8791-4dc8-a741-012c38033ea9,2.0,connectivity,complete,30
+b9ef37bf-8791-4dc8-a741-012c38033ea9,2.0,coupling,complete,30
+b9ef37bf-8791-4dc8-a741-012c38033ea9,2.0,contamination,no eligible endpoints,30
+b9ef37bf-8791-4dc8-a741-012c38033ea9,4.0,acquisition,failed,0
+ba2bb57e-8df1-401f-8cd0-d19cef2b0144,2.0,acquisition,complete,30
+ba2bb57e-8df1-401f-8cd0-d19cef2b0144,2.0,spectral,complete,30
+ba2bb57e-8df1-401f-8cd0-d19cef2b0144,2.0,dynamics,complete,30
+ba2bb57e-8df1-401f-8cd0-d19cef2b0144,2.0,connectivity,no eligible endpoints,30
+ba2bb57e-8df1-401f-8cd0-d19cef2b0144,2.0,coupling,complete,30
+ba2bb57e-8df1-401f-8cd0-d19cef2b0144,2.0,contamination,no eligible endpoints,30
+ba2bb57e-8df1-401f-8cd0-d19cef2b0144,4.0,acquisition,failed,0
+ba8b10b0-9eb9-49d6-90a0-451ce6ec2091,2.0,acquisition,complete,30
+ba8b10b0-9eb9-49d6-90a0-451ce6ec2091,2.0,spectral,complete,30
+ba8b10b0-9eb9-49d6-90a0-451ce6ec2091,2.0,dynamics,complete,30
+ba8b10b0-9eb9-49d6-90a0-451ce6ec2091,2.0,connectivity,no eligible endpoints,30
+ba8b10b0-9eb9-49d6-90a0-451ce6ec2091,2.0,coupling,complete,30
+ba8b10b0-9eb9-49d6-90a0-451ce6ec2091,2.0,contamination,no eligible endpoints,30
+ba8b10b0-9eb9-49d6-90a0-451ce6ec2091,4.0,acquisition,failed,0
+badfd86f-5801-456f-8499-c930f59253d2,2.0,acquisition,complete,30
+badfd86f-5801-456f-8499-c930f59253d2,2.0,spectral,complete,30
+badfd86f-5801-456f-8499-c930f59253d2,2.0,dynamics,complete,30
+badfd86f-5801-456f-8499-c930f59253d2,2.0,connectivity,complete,30
+badfd86f-5801-456f-8499-c930f59253d2,2.0,coupling,complete,30
+badfd86f-5801-456f-8499-c930f59253d2,2.0,contamination,complete,30
+badfd86f-5801-456f-8499-c930f59253d2,4.0,acquisition,failed,0
+bb399a98-140c-4aa7-9a0c-8d0599c7de74,2.0,acquisition,complete,30
+bb399a98-140c-4aa7-9a0c-8d0599c7de74,2.0,spectral,complete,30
+bb399a98-140c-4aa7-9a0c-8d0599c7de74,2.0,dynamics,complete,30
+bb399a98-140c-4aa7-9a0c-8d0599c7de74,2.0,connectivity,no eligible endpoints,30
+bb399a98-140c-4aa7-9a0c-8d0599c7de74,2.0,coupling,complete,30
+bb399a98-140c-4aa7-9a0c-8d0599c7de74,2.0,contamination,no eligible endpoints,30
+bb399a98-140c-4aa7-9a0c-8d0599c7de74,4.0,acquisition,failed,0
+bbc02017-0e62-4ccf-8725-124a12dc5f84,2.0,acquisition,complete,30
+bbc02017-0e62-4ccf-8725-124a12dc5f84,2.0,spectral,complete,30
+bbc02017-0e62-4ccf-8725-124a12dc5f84,2.0,dynamics,complete,30
+bbc02017-0e62-4ccf-8725-124a12dc5f84,2.0,connectivity,complete,30
+bbc02017-0e62-4ccf-8725-124a12dc5f84,2.0,coupling,complete,30
+bbc02017-0e62-4ccf-8725-124a12dc5f84,2.0,contamination,failed,30
+bbc02017-0e62-4ccf-8725-124a12dc5f84,4.0,acquisition,failed,0
+bce475fe-f15f-4e35-be6a-1396a7ab46ae,2.0,acquisition,complete,30
+bce475fe-f15f-4e35-be6a-1396a7ab46ae,2.0,spectral,complete,30
+bce475fe-f15f-4e35-be6a-1396a7ab46ae,2.0,dynamics,complete,30
+bce475fe-f15f-4e35-be6a-1396a7ab46ae,2.0,connectivity,no eligible endpoints,30
+bce475fe-f15f-4e35-be6a-1396a7ab46ae,2.0,coupling,complete,30
+bce475fe-f15f-4e35-be6a-1396a7ab46ae,2.0,contamination,no eligible endpoints,30
+bce475fe-f15f-4e35-be6a-1396a7ab46ae,4.0,acquisition,failed,0
+bd10d39b-5b76-4634-a9c5-50b5a9af6466,2.0,acquisition,complete,30
+bd10d39b-5b76-4634-a9c5-50b5a9af6466,2.0,spectral,complete,30
+bd10d39b-5b76-4634-a9c5-50b5a9af6466,2.0,dynamics,complete,30
+bd10d39b-5b76-4634-a9c5-50b5a9af6466,2.0,connectivity,complete,30
+bd10d39b-5b76-4634-a9c5-50b5a9af6466,2.0,coupling,complete,30
+bd10d39b-5b76-4634-a9c5-50b5a9af6466,2.0,contamination,no eligible endpoints,30
+bd10d39b-5b76-4634-a9c5-50b5a9af6466,4.0,acquisition,failed,0
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,2.0,acquisition,complete,30
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,2.0,spectral,complete,30
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,2.0,dynamics,complete,30
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,2.0,connectivity,complete,30
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,2.0,coupling,complete,30
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,2.0,contamination,no eligible endpoints,30
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,4.0,acquisition,complete,1
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,4.0,spectral,complete,1
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,4.0,dynamics,complete,1
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,4.0,connectivity,no eligible endpoints,1
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,4.0,coupling,no eligible endpoints,1
+bd50b77f-0416-4e88-8c8e-9bef4dc4915d,4.0,contamination,no eligible endpoints,1
+bd99aaeb-6be5-4701-bcaf-167ad717d1ed,2.0,acquisition,failed,0
+bd99aaeb-6be5-4701-bcaf-167ad717d1ed,4.0,acquisition,failed,0
+bf17f79b-e09e-4f3d-94e8-e3074f0d0ffe,2.0,acquisition,complete,30
+bf17f79b-e09e-4f3d-94e8-e3074f0d0ffe,2.0,spectral,complete,30
+bf17f79b-e09e-4f3d-94e8-e3074f0d0ffe,2.0,dynamics,complete,30
+bf17f79b-e09e-4f3d-94e8-e3074f0d0ffe,2.0,connectivity,no eligible endpoints,30
+bf17f79b-e09e-4f3d-94e8-e3074f0d0ffe,2.0,coupling,complete,30
+bf17f79b-e09e-4f3d-94e8-e3074f0d0ffe,2.0,contamination,no eligible endpoints,30
+bf17f79b-e09e-4f3d-94e8-e3074f0d0ffe,4.0,acquisition,failed,0
+bfc0300f-c42e-4896-b58f-08ddea43a77d,2.0,acquisition,complete,29
+bfc0300f-c42e-4896-b58f-08ddea43a77d,2.0,spectral,complete,29
+bfc0300f-c42e-4896-b58f-08ddea43a77d,2.0,dynamics,complete,29
+bfc0300f-c42e-4896-b58f-08ddea43a77d,2.0,connectivity,complete,29
+bfc0300f-c42e-4896-b58f-08ddea43a77d,2.0,coupling,complete,29
+bfc0300f-c42e-4896-b58f-08ddea43a77d,2.0,contamination,complete,29
+bfc0300f-c42e-4896-b58f-08ddea43a77d,4.0,acquisition,failed,0
+c02f0192-74b1-4432-9c4b-d00d224b61ba,2.0,acquisition,complete,30
+c02f0192-74b1-4432-9c4b-d00d224b61ba,2.0,spectral,complete,30
+c02f0192-74b1-4432-9c4b-d00d224b61ba,2.0,dynamics,complete,30
+c02f0192-74b1-4432-9c4b-d00d224b61ba,2.0,connectivity,complete,30
+c02f0192-74b1-4432-9c4b-d00d224b61ba,2.0,coupling,complete,30
+c02f0192-74b1-4432-9c4b-d00d224b61ba,2.0,contamination,complete,30
+c02f0192-74b1-4432-9c4b-d00d224b61ba,4.0,acquisition,failed,0
+c1111521-10ed-4f15-875b-b5abed386821,2.0,acquisition,failed,0
+c1111521-10ed-4f15-875b-b5abed386821,4.0,acquisition,failed,0
+c248a7d8-b190-4926-ba0f-d1c69dec8717,2.0,acquisition,failed,0
+c248a7d8-b190-4926-ba0f-d1c69dec8717,4.0,acquisition,failed,0
+c2dbb93f-fbbd-49c3-8f63-2f00bce756d2,2.0,acquisition,complete,30
+c2dbb93f-fbbd-49c3-8f63-2f00bce756d2,2.0,spectral,complete,30
+c2dbb93f-fbbd-49c3-8f63-2f00bce756d2,2.0,dynamics,complete,30
+c2dbb93f-fbbd-49c3-8f63-2f00bce756d2,2.0,connectivity,complete,30
+c2dbb93f-fbbd-49c3-8f63-2f00bce756d2,2.0,coupling,complete,30
+c2dbb93f-fbbd-49c3-8f63-2f00bce756d2,2.0,contamination,no eligible endpoints,30
+c2dbb93f-fbbd-49c3-8f63-2f00bce756d2,4.0,acquisition,failed,0
+c2e6a789-96a6-49c8-9414-897c82bec151,2.0,acquisition,complete,30
+c2e6a789-96a6-49c8-9414-897c82bec151,2.0,spectral,complete,30
+c2e6a789-96a6-49c8-9414-897c82bec151,2.0,dynamics,complete,30
+c2e6a789-96a6-49c8-9414-897c82bec151,2.0,connectivity,complete,30
+c2e6a789-96a6-49c8-9414-897c82bec151,2.0,coupling,complete,30
+c2e6a789-96a6-49c8-9414-897c82bec151,2.0,contamination,no eligible endpoints,30
+c2e6a789-96a6-49c8-9414-897c82bec151,4.0,acquisition,complete,1
+c2e6a789-96a6-49c8-9414-897c82bec151,4.0,spectral,complete,1
+c2e6a789-96a6-49c8-9414-897c82bec151,4.0,dynamics,complete,1
+c2e6a789-96a6-49c8-9414-897c82bec151,4.0,connectivity,no eligible endpoints,1
+c2e6a789-96a6-49c8-9414-897c82bec151,4.0,coupling,no eligible endpoints,1
+c2e6a789-96a6-49c8-9414-897c82bec151,4.0,contamination,no eligible endpoints,1
+c31a8999-5482-4086-8bef-5b82800403a7,2.0,acquisition,failed,0
+c31a8999-5482-4086-8bef-5b82800403a7,4.0,acquisition,failed,0
+c3aa978c-7759-465e-84f1-cf02c3f3d11f,2.0,acquisition,failed,0
+c3aa978c-7759-465e-84f1-cf02c3f3d11f,4.0,acquisition,failed,0
+c4a5fed9-ff3b-4b73-8a79-38ba966c0093,2.0,acquisition,complete,30
+c4a5fed9-ff3b-4b73-8a79-38ba966c0093,2.0,spectral,complete,30
+c4a5fed9-ff3b-4b73-8a79-38ba966c0093,2.0,dynamics,complete,30
+c4a5fed9-ff3b-4b73-8a79-38ba966c0093,2.0,connectivity,no eligible endpoints,30
+c4a5fed9-ff3b-4b73-8a79-38ba966c0093,2.0,coupling,complete,30
+c4a5fed9-ff3b-4b73-8a79-38ba966c0093,2.0,contamination,no eligible endpoints,30
+c4a5fed9-ff3b-4b73-8a79-38ba966c0093,4.0,acquisition,failed,0
+c56ea55e-c6ae-4b31-9d58-df63b4e0acc9,2.0,acquisition,complete,30
+c56ea55e-c6ae-4b31-9d58-df63b4e0acc9,2.0,spectral,complete,30
+c56ea55e-c6ae-4b31-9d58-df63b4e0acc9,2.0,dynamics,complete,30
+c56ea55e-c6ae-4b31-9d58-df63b4e0acc9,2.0,connectivity,complete,30
+c56ea55e-c6ae-4b31-9d58-df63b4e0acc9,2.0,coupling,complete,30
+c56ea55e-c6ae-4b31-9d58-df63b4e0acc9,2.0,contamination,no eligible endpoints,30
+c56ea55e-c6ae-4b31-9d58-df63b4e0acc9,4.0,acquisition,failed,0
+c580ea21-ba3a-4152-ba51-f56ae9f522ff,2.0,acquisition,complete,30
+c580ea21-ba3a-4152-ba51-f56ae9f522ff,2.0,spectral,complete,30
+c580ea21-ba3a-4152-ba51-f56ae9f522ff,2.0,dynamics,complete,30
+c580ea21-ba3a-4152-ba51-f56ae9f522ff,2.0,connectivity,complete,30
+c580ea21-ba3a-4152-ba51-f56ae9f522ff,2.0,coupling,no eligible endpoints,30
+c580ea21-ba3a-4152-ba51-f56ae9f522ff,2.0,contamination,no eligible endpoints,30
+c580ea21-ba3a-4152-ba51-f56ae9f522ff,4.0,acquisition,failed,0
+c6ab2091-8a1e-42ce-93a4-e456274f7e9d,2.0,acquisition,complete,30
+c6ab2091-8a1e-42ce-93a4-e456274f7e9d,2.0,spectral,complete,30
+c6ab2091-8a1e-42ce-93a4-e456274f7e9d,2.0,dynamics,complete,30
+c6ab2091-8a1e-42ce-93a4-e456274f7e9d,2.0,connectivity,complete,30
+c6ab2091-8a1e-42ce-93a4-e456274f7e9d,2.0,coupling,complete,30
+c6ab2091-8a1e-42ce-93a4-e456274f7e9d,2.0,contamination,no eligible endpoints,30
+c6ab2091-8a1e-42ce-93a4-e456274f7e9d,4.0,acquisition,failed,0
+c7490c52-4249-49bc-97cf-14de91e71812,2.0,acquisition,complete,30
+c7490c52-4249-49bc-97cf-14de91e71812,2.0,spectral,complete,30
+c7490c52-4249-49bc-97cf-14de91e71812,2.0,dynamics,complete,30
+c7490c52-4249-49bc-97cf-14de91e71812,2.0,connectivity,complete,30
+c7490c52-4249-49bc-97cf-14de91e71812,2.0,coupling,complete,30
+c7490c52-4249-49bc-97cf-14de91e71812,2.0,contamination,no eligible endpoints,30
+c7490c52-4249-49bc-97cf-14de91e71812,4.0,acquisition,failed,0
+c7813408-1c8d-41e4-892f-309bdbb3124c,2.0,acquisition,complete,30
+c7813408-1c8d-41e4-892f-309bdbb3124c,2.0,spectral,complete,30
+c7813408-1c8d-41e4-892f-309bdbb3124c,2.0,dynamics,complete,30
+c7813408-1c8d-41e4-892f-309bdbb3124c,2.0,connectivity,no eligible endpoints,30
+c7813408-1c8d-41e4-892f-309bdbb3124c,2.0,coupling,no eligible endpoints,30
+c7813408-1c8d-41e4-892f-309bdbb3124c,2.0,contamination,no eligible endpoints,30
+c7813408-1c8d-41e4-892f-309bdbb3124c,4.0,acquisition,complete,1
+c7813408-1c8d-41e4-892f-309bdbb3124c,4.0,spectral,complete,1
+c7813408-1c8d-41e4-892f-309bdbb3124c,4.0,dynamics,complete,1
+c7813408-1c8d-41e4-892f-309bdbb3124c,4.0,connectivity,no eligible endpoints,1
+c7813408-1c8d-41e4-892f-309bdbb3124c,4.0,coupling,no eligible endpoints,1
+c7813408-1c8d-41e4-892f-309bdbb3124c,4.0,contamination,no eligible endpoints,1
+c7fe9a5e-3f22-451c-b24c-016c7b2e0280,2.0,acquisition,failed,0
+c7fe9a5e-3f22-451c-b24c-016c7b2e0280,4.0,acquisition,failed,0
+c8509eea-934b-4ea6-8f29-601e9dba6df3,2.0,acquisition,complete,30
+c8509eea-934b-4ea6-8f29-601e9dba6df3,2.0,spectral,complete,30
+c8509eea-934b-4ea6-8f29-601e9dba6df3,2.0,dynamics,complete,30
+c8509eea-934b-4ea6-8f29-601e9dba6df3,2.0,connectivity,complete,30
+c8509eea-934b-4ea6-8f29-601e9dba6df3,2.0,coupling,complete,30
+c8509eea-934b-4ea6-8f29-601e9dba6df3,2.0,contamination,no eligible endpoints,30
+c8509eea-934b-4ea6-8f29-601e9dba6df3,4.0,acquisition,failed,0
+c8635eee-b1c8-4a4e-a731-a0ec71a96498,2.0,acquisition,complete,30
+c8635eee-b1c8-4a4e-a731-a0ec71a96498,2.0,spectral,complete,30
+c8635eee-b1c8-4a4e-a731-a0ec71a96498,2.0,dynamics,complete,30
+c8635eee-b1c8-4a4e-a731-a0ec71a96498,2.0,connectivity,complete,30
+c8635eee-b1c8-4a4e-a731-a0ec71a96498,2.0,coupling,complete,30
+c8635eee-b1c8-4a4e-a731-a0ec71a96498,2.0,contamination,no eligible endpoints,30
+c8635eee-b1c8-4a4e-a731-a0ec71a96498,4.0,acquisition,failed,0
+c87c9d4b-3336-41a2-a983-a74f4444bce4,2.0,acquisition,complete,30
+c87c9d4b-3336-41a2-a983-a74f4444bce4,2.0,spectral,complete,30
+c87c9d4b-3336-41a2-a983-a74f4444bce4,2.0,dynamics,complete,30
+c87c9d4b-3336-41a2-a983-a74f4444bce4,2.0,connectivity,complete,30
+c87c9d4b-3336-41a2-a983-a74f4444bce4,2.0,coupling,complete,30
+c87c9d4b-3336-41a2-a983-a74f4444bce4,2.0,contamination,no eligible endpoints,30
+c87c9d4b-3336-41a2-a983-a74f4444bce4,4.0,acquisition,failed,0
+c8ad9add-4c79-4e44-8cc0-79c339c0e5c2,2.0,acquisition,complete,30
+c8ad9add-4c79-4e44-8cc0-79c339c0e5c2,2.0,spectral,complete,30
+c8ad9add-4c79-4e44-8cc0-79c339c0e5c2,2.0,dynamics,complete,30
+c8ad9add-4c79-4e44-8cc0-79c339c0e5c2,2.0,connectivity,complete,30
+c8ad9add-4c79-4e44-8cc0-79c339c0e5c2,2.0,coupling,complete,30
+c8ad9add-4c79-4e44-8cc0-79c339c0e5c2,2.0,contamination,no eligible endpoints,30
+c8ad9add-4c79-4e44-8cc0-79c339c0e5c2,4.0,acquisition,failed,0
+c9f39c18-46bf-4617-841b-ed2f1f12d952,2.0,acquisition,complete,30
+c9f39c18-46bf-4617-841b-ed2f1f12d952,2.0,spectral,complete,30
+c9f39c18-46bf-4617-841b-ed2f1f12d952,2.0,dynamics,complete,30
+c9f39c18-46bf-4617-841b-ed2f1f12d952,2.0,connectivity,no eligible endpoints,30
+c9f39c18-46bf-4617-841b-ed2f1f12d952,2.0,coupling,complete,30
+c9f39c18-46bf-4617-841b-ed2f1f12d952,2.0,contamination,no eligible endpoints,30
+c9f39c18-46bf-4617-841b-ed2f1f12d952,4.0,acquisition,failed,0
+ca663cfa-c0fb-429e-ad69-ff33ba687fc8,2.0,acquisition,complete,18
+ca663cfa-c0fb-429e-ad69-ff33ba687fc8,2.0,spectral,complete,18
+ca663cfa-c0fb-429e-ad69-ff33ba687fc8,2.0,dynamics,complete,18
+ca663cfa-c0fb-429e-ad69-ff33ba687fc8,2.0,connectivity,complete,18
+ca663cfa-c0fb-429e-ad69-ff33ba687fc8,2.0,coupling,complete,18
+ca663cfa-c0fb-429e-ad69-ff33ba687fc8,2.0,contamination,no eligible endpoints,18
+ca663cfa-c0fb-429e-ad69-ff33ba687fc8,4.0,acquisition,failed,0
+ca71f020-0649-465f-bd6b-d514f435fde9,2.0,acquisition,complete,30
+ca71f020-0649-465f-bd6b-d514f435fde9,2.0,spectral,complete,30
+ca71f020-0649-465f-bd6b-d514f435fde9,2.0,dynamics,complete,30
+ca71f020-0649-465f-bd6b-d514f435fde9,2.0,connectivity,complete,30
+ca71f020-0649-465f-bd6b-d514f435fde9,2.0,coupling,complete,30
+ca71f020-0649-465f-bd6b-d514f435fde9,2.0,contamination,no eligible endpoints,30
+ca71f020-0649-465f-bd6b-d514f435fde9,4.0,acquisition,failed,0
+cc0a8399-0b0c-4c75-92f8-44158ba293f3,2.0,acquisition,complete,30
+cc0a8399-0b0c-4c75-92f8-44158ba293f3,2.0,spectral,complete,30
+cc0a8399-0b0c-4c75-92f8-44158ba293f3,2.0,dynamics,complete,30
+cc0a8399-0b0c-4c75-92f8-44158ba293f3,2.0,connectivity,complete,30
+cc0a8399-0b0c-4c75-92f8-44158ba293f3,2.0,coupling,complete,30
+cc0a8399-0b0c-4c75-92f8-44158ba293f3,2.0,contamination,no eligible endpoints,30
+cc0a8399-0b0c-4c75-92f8-44158ba293f3,4.0,acquisition,failed,0
+cc2301e9-e0ad-4af5-aba8-b8ae43212d0d,2.0,acquisition,complete,30
+cc2301e9-e0ad-4af5-aba8-b8ae43212d0d,2.0,spectral,complete,30
+cc2301e9-e0ad-4af5-aba8-b8ae43212d0d,2.0,dynamics,complete,30
+cc2301e9-e0ad-4af5-aba8-b8ae43212d0d,2.0,connectivity,no eligible endpoints,30
+cc2301e9-e0ad-4af5-aba8-b8ae43212d0d,2.0,coupling,complete,30
+cc2301e9-e0ad-4af5-aba8-b8ae43212d0d,2.0,contamination,no eligible endpoints,30
+cc2301e9-e0ad-4af5-aba8-b8ae43212d0d,4.0,acquisition,failed,0
+cca31963-6b28-420c-bc90-3d73c2db8c2f,2.0,acquisition,complete,30
+cca31963-6b28-420c-bc90-3d73c2db8c2f,2.0,spectral,complete,30
+cca31963-6b28-420c-bc90-3d73c2db8c2f,2.0,dynamics,complete,30
+cca31963-6b28-420c-bc90-3d73c2db8c2f,2.0,connectivity,complete,30
+cca31963-6b28-420c-bc90-3d73c2db8c2f,2.0,coupling,complete,30
+cca31963-6b28-420c-bc90-3d73c2db8c2f,2.0,contamination,no eligible endpoints,30
+cca31963-6b28-420c-bc90-3d73c2db8c2f,4.0,acquisition,failed,0
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,2.0,acquisition,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,2.0,spectral,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,2.0,dynamics,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,2.0,connectivity,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,2.0,coupling,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,2.0,contamination,no eligible endpoints,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,4.0,acquisition,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,4.0,spectral,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,4.0,dynamics,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,4.0,connectivity,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,4.0,coupling,complete,30
+ccd8cd57-5652-4bbf-83c9-abc26866b0c3,4.0,contamination,no eligible endpoints,30
+cd9cf76d-2b24-4834-8c91-bbdc236cb323,2.0,acquisition,complete,30
+cd9cf76d-2b24-4834-8c91-bbdc236cb323,2.0,spectral,complete,30
+cd9cf76d-2b24-4834-8c91-bbdc236cb323,2.0,dynamics,complete,30
+cd9cf76d-2b24-4834-8c91-bbdc236cb323,2.0,connectivity,complete,30
+cd9cf76d-2b24-4834-8c91-bbdc236cb323,2.0,coupling,no eligible endpoints,30
+cd9cf76d-2b24-4834-8c91-bbdc236cb323,2.0,contamination,no eligible endpoints,30
+cd9cf76d-2b24-4834-8c91-bbdc236cb323,4.0,acquisition,failed,0
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,2.0,acquisition,complete,30
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,2.0,spectral,complete,30
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,2.0,dynamics,complete,30
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,2.0,connectivity,complete,30
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,2.0,coupling,complete,30
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,2.0,contamination,failed,30
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,4.0,acquisition,failed,0
+d02c7034-99dc-44b7-9877-2be32793ca68,2.0,acquisition,complete,30
+d02c7034-99dc-44b7-9877-2be32793ca68,2.0,spectral,complete,30
+d02c7034-99dc-44b7-9877-2be32793ca68,2.0,dynamics,complete,30
+d02c7034-99dc-44b7-9877-2be32793ca68,2.0,connectivity,complete,30
+d02c7034-99dc-44b7-9877-2be32793ca68,2.0,coupling,complete,30
+d02c7034-99dc-44b7-9877-2be32793ca68,2.0,contamination,no eligible endpoints,30
+d02c7034-99dc-44b7-9877-2be32793ca68,4.0,acquisition,failed,0
+d0d971df-00ec-42b0-aa33-7c6f940e99e3,2.0,acquisition,complete,30
+d0d971df-00ec-42b0-aa33-7c6f940e99e3,2.0,spectral,complete,30
+d0d971df-00ec-42b0-aa33-7c6f940e99e3,2.0,dynamics,complete,30
+d0d971df-00ec-42b0-aa33-7c6f940e99e3,2.0,connectivity,complete,30
+d0d971df-00ec-42b0-aa33-7c6f940e99e3,2.0,coupling,complete,30
+d0d971df-00ec-42b0-aa33-7c6f940e99e3,2.0,contamination,no eligible endpoints,30
+d0d971df-00ec-42b0-aa33-7c6f940e99e3,4.0,acquisition,failed,0
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,2.0,acquisition,complete,30
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,2.0,spectral,complete,30
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,2.0,dynamics,complete,30
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,2.0,connectivity,complete,30
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,2.0,coupling,no eligible endpoints,30
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,2.0,contamination,no eligible endpoints,30
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,4.0,acquisition,complete,1
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,4.0,spectral,complete,1
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,4.0,dynamics,complete,1
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,4.0,connectivity,no eligible endpoints,1
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,4.0,coupling,no eligible endpoints,1
+d0e2e8fc-a4d3-4e5c-87ce-054b2631bac7,4.0,contamination,no eligible endpoints,1
+d24ea4e3-d64c-438c-a6db-763914e9c71a,2.0,acquisition,failed,0
+d24ea4e3-d64c-438c-a6db-763914e9c71a,4.0,acquisition,failed,0
+d3013337-f6ce-4e51-bab7-140efeb22dc2,2.0,acquisition,complete,30
+d3013337-f6ce-4e51-bab7-140efeb22dc2,2.0,spectral,complete,30
+d3013337-f6ce-4e51-bab7-140efeb22dc2,2.0,dynamics,complete,30
+d3013337-f6ce-4e51-bab7-140efeb22dc2,2.0,connectivity,complete,30
+d3013337-f6ce-4e51-bab7-140efeb22dc2,2.0,coupling,complete,30
+d3013337-f6ce-4e51-bab7-140efeb22dc2,2.0,contamination,no eligible endpoints,30
+d3013337-f6ce-4e51-bab7-140efeb22dc2,4.0,acquisition,failed,0
+d4ac4b71-1e3a-40d3-9955-0ba3f4d68fb9,2.0,acquisition,failed,0
+d4ac4b71-1e3a-40d3-9955-0ba3f4d68fb9,4.0,acquisition,failed,0
+d6a106d1-a0cf-4802-80b3-bb2300c3d5b7,2.0,acquisition,complete,30
+d6a106d1-a0cf-4802-80b3-bb2300c3d5b7,2.0,spectral,complete,30
+d6a106d1-a0cf-4802-80b3-bb2300c3d5b7,2.0,dynamics,complete,30
+d6a106d1-a0cf-4802-80b3-bb2300c3d5b7,2.0,connectivity,no eligible endpoints,30
+d6a106d1-a0cf-4802-80b3-bb2300c3d5b7,2.0,coupling,complete,30
+d6a106d1-a0cf-4802-80b3-bb2300c3d5b7,2.0,contamination,no eligible endpoints,30
+d6a106d1-a0cf-4802-80b3-bb2300c3d5b7,4.0,acquisition,failed,0
+d6d665c3-ef94-4ee5-9250-bbf72bd67aac,2.0,acquisition,complete,30
+d6d665c3-ef94-4ee5-9250-bbf72bd67aac,2.0,spectral,complete,30
+d6d665c3-ef94-4ee5-9250-bbf72bd67aac,2.0,dynamics,complete,30
+d6d665c3-ef94-4ee5-9250-bbf72bd67aac,2.0,connectivity,complete,30
+d6d665c3-ef94-4ee5-9250-bbf72bd67aac,2.0,coupling,complete,30
+d6d665c3-ef94-4ee5-9250-bbf72bd67aac,2.0,contamination,no eligible endpoints,30
+d6d665c3-ef94-4ee5-9250-bbf72bd67aac,4.0,acquisition,failed,0
+d78ef5fc-25df-4e13-af15-eab43f5fa2d2,2.0,acquisition,complete,30
+d78ef5fc-25df-4e13-af15-eab43f5fa2d2,2.0,spectral,complete,30
+d78ef5fc-25df-4e13-af15-eab43f5fa2d2,2.0,dynamics,complete,30
+d78ef5fc-25df-4e13-af15-eab43f5fa2d2,2.0,connectivity,complete,30
+d78ef5fc-25df-4e13-af15-eab43f5fa2d2,2.0,coupling,complete,30
+d78ef5fc-25df-4e13-af15-eab43f5fa2d2,2.0,contamination,no eligible endpoints,30
+d78ef5fc-25df-4e13-af15-eab43f5fa2d2,4.0,acquisition,failed,0
+d892a8aa-f9a8-4519-baff-de7fd39957eb,2.0,acquisition,complete,30
+d892a8aa-f9a8-4519-baff-de7fd39957eb,2.0,spectral,complete,30
+d892a8aa-f9a8-4519-baff-de7fd39957eb,2.0,dynamics,complete,30
+d892a8aa-f9a8-4519-baff-de7fd39957eb,2.0,connectivity,complete,30
+d892a8aa-f9a8-4519-baff-de7fd39957eb,2.0,coupling,no eligible endpoints,30
+d892a8aa-f9a8-4519-baff-de7fd39957eb,2.0,contamination,complete,30
+d892a8aa-f9a8-4519-baff-de7fd39957eb,4.0,acquisition,failed,0
+d997010f-5123-4ba1-9740-d2512ca02908,2.0,acquisition,complete,30
+d997010f-5123-4ba1-9740-d2512ca02908,2.0,spectral,complete,30
+d997010f-5123-4ba1-9740-d2512ca02908,2.0,dynamics,complete,30
+d997010f-5123-4ba1-9740-d2512ca02908,2.0,connectivity,complete,30
+d997010f-5123-4ba1-9740-d2512ca02908,2.0,coupling,complete,30
+d997010f-5123-4ba1-9740-d2512ca02908,2.0,contamination,complete,30
+d997010f-5123-4ba1-9740-d2512ca02908,4.0,acquisition,failed,0
+da7fd5e3-3332-4314-8f4e-5af09a517ad8,2.0,acquisition,complete,30
+da7fd5e3-3332-4314-8f4e-5af09a517ad8,2.0,spectral,complete,30
+da7fd5e3-3332-4314-8f4e-5af09a517ad8,2.0,dynamics,complete,30
+da7fd5e3-3332-4314-8f4e-5af09a517ad8,2.0,connectivity,complete,30
+da7fd5e3-3332-4314-8f4e-5af09a517ad8,2.0,coupling,complete,30
+da7fd5e3-3332-4314-8f4e-5af09a517ad8,2.0,contamination,no eligible endpoints,30
+da7fd5e3-3332-4314-8f4e-5af09a517ad8,4.0,acquisition,failed,0
+da8ac089-cd80-454b-92b3-347c0fdbd4b5,2.0,acquisition,complete,30
+da8ac089-cd80-454b-92b3-347c0fdbd4b5,2.0,spectral,complete,30
+da8ac089-cd80-454b-92b3-347c0fdbd4b5,2.0,dynamics,complete,30
+da8ac089-cd80-454b-92b3-347c0fdbd4b5,2.0,connectivity,no eligible endpoints,30
+da8ac089-cd80-454b-92b3-347c0fdbd4b5,2.0,coupling,complete,30
+da8ac089-cd80-454b-92b3-347c0fdbd4b5,2.0,contamination,no eligible endpoints,30
+da8ac089-cd80-454b-92b3-347c0fdbd4b5,4.0,acquisition,failed,0
+dad16ed6-6e17-411f-a95d-95cebafe8338,2.0,acquisition,complete,30
+dad16ed6-6e17-411f-a95d-95cebafe8338,2.0,spectral,complete,30
+dad16ed6-6e17-411f-a95d-95cebafe8338,2.0,dynamics,complete,30
+dad16ed6-6e17-411f-a95d-95cebafe8338,2.0,connectivity,complete,30
+dad16ed6-6e17-411f-a95d-95cebafe8338,2.0,coupling,complete,30
+dad16ed6-6e17-411f-a95d-95cebafe8338,2.0,contamination,no eligible endpoints,30
+dad16ed6-6e17-411f-a95d-95cebafe8338,4.0,acquisition,failed,0
+dbadba60-a2a2-471f-8be2-d3bfb2eeb0b1,2.0,acquisition,complete,30
+dbadba60-a2a2-471f-8be2-d3bfb2eeb0b1,2.0,spectral,complete,30
+dbadba60-a2a2-471f-8be2-d3bfb2eeb0b1,2.0,dynamics,complete,30
+dbadba60-a2a2-471f-8be2-d3bfb2eeb0b1,2.0,connectivity,complete,30
+dbadba60-a2a2-471f-8be2-d3bfb2eeb0b1,2.0,coupling,complete,30
+dbadba60-a2a2-471f-8be2-d3bfb2eeb0b1,2.0,contamination,no eligible endpoints,30
+dbadba60-a2a2-471f-8be2-d3bfb2eeb0b1,4.0,acquisition,failed,0
+dc118101-c270-4bc3-b9ec-10f99999f558,2.0,acquisition,failed,0
+dc118101-c270-4bc3-b9ec-10f99999f558,4.0,acquisition,failed,0
+dc3c22db-f1f0-4dae-9468-f1bf5e3b0c44,2.0,acquisition,complete,30
+dc3c22db-f1f0-4dae-9468-f1bf5e3b0c44,2.0,spectral,complete,30
+dc3c22db-f1f0-4dae-9468-f1bf5e3b0c44,2.0,dynamics,complete,30
+dc3c22db-f1f0-4dae-9468-f1bf5e3b0c44,2.0,connectivity,complete,30
+dc3c22db-f1f0-4dae-9468-f1bf5e3b0c44,2.0,coupling,no eligible endpoints,30
+dc3c22db-f1f0-4dae-9468-f1bf5e3b0c44,2.0,contamination,no eligible endpoints,30
+dc3c22db-f1f0-4dae-9468-f1bf5e3b0c44,4.0,acquisition,failed,0
+dcf639ff-d19f-436b-98ee-a505f842f5a0,2.0,acquisition,complete,30
+dcf639ff-d19f-436b-98ee-a505f842f5a0,2.0,spectral,complete,30
+dcf639ff-d19f-436b-98ee-a505f842f5a0,2.0,dynamics,complete,30
+dcf639ff-d19f-436b-98ee-a505f842f5a0,2.0,connectivity,no eligible endpoints,30
+dcf639ff-d19f-436b-98ee-a505f842f5a0,2.0,coupling,complete,30
+dcf639ff-d19f-436b-98ee-a505f842f5a0,2.0,contamination,no eligible endpoints,30
+dcf639ff-d19f-436b-98ee-a505f842f5a0,4.0,acquisition,failed,0
+dd226ccc-18e8-4333-9ce1-5b53bc9a2c47,2.0,acquisition,complete,30
+dd226ccc-18e8-4333-9ce1-5b53bc9a2c47,2.0,spectral,complete,30
+dd226ccc-18e8-4333-9ce1-5b53bc9a2c47,2.0,dynamics,complete,30
+dd226ccc-18e8-4333-9ce1-5b53bc9a2c47,2.0,connectivity,complete,30
+dd226ccc-18e8-4333-9ce1-5b53bc9a2c47,2.0,coupling,complete,30
+dd226ccc-18e8-4333-9ce1-5b53bc9a2c47,2.0,contamination,no eligible endpoints,30
+dd226ccc-18e8-4333-9ce1-5b53bc9a2c47,4.0,acquisition,failed,0
+ddeac441-01a0-48cb-b89f-1229e9f42530,2.0,acquisition,failed,0
+ddeac441-01a0-48cb-b89f-1229e9f42530,4.0,acquisition,failed,0
+de459aa7-6e6a-4a34-9cfe-143d8a8583d5,2.0,acquisition,complete,30
+de459aa7-6e6a-4a34-9cfe-143d8a8583d5,2.0,spectral,complete,30
+de459aa7-6e6a-4a34-9cfe-143d8a8583d5,2.0,dynamics,complete,30
+de459aa7-6e6a-4a34-9cfe-143d8a8583d5,2.0,connectivity,complete,30
+de459aa7-6e6a-4a34-9cfe-143d8a8583d5,2.0,coupling,complete,30
+de459aa7-6e6a-4a34-9cfe-143d8a8583d5,2.0,contamination,no eligible endpoints,30
+de459aa7-6e6a-4a34-9cfe-143d8a8583d5,4.0,acquisition,failed,0
+df99755a-9a9b-42fd-9185-45afc6b8597c,2.0,acquisition,complete,30
+df99755a-9a9b-42fd-9185-45afc6b8597c,2.0,spectral,complete,30
+df99755a-9a9b-42fd-9185-45afc6b8597c,2.0,dynamics,complete,30
+df99755a-9a9b-42fd-9185-45afc6b8597c,2.0,connectivity,complete,30
+df99755a-9a9b-42fd-9185-45afc6b8597c,2.0,coupling,complete,30
+df99755a-9a9b-42fd-9185-45afc6b8597c,2.0,contamination,complete,30
+df99755a-9a9b-42fd-9185-45afc6b8597c,4.0,acquisition,failed,0
+e08834f5-daa6-48be-9f76-e0f79f755aad,2.0,acquisition,complete,30
+e08834f5-daa6-48be-9f76-e0f79f755aad,2.0,spectral,complete,30
+e08834f5-daa6-48be-9f76-e0f79f755aad,2.0,dynamics,complete,30
+e08834f5-daa6-48be-9f76-e0f79f755aad,2.0,connectivity,complete,30
+e08834f5-daa6-48be-9f76-e0f79f755aad,2.0,coupling,complete,30
+e08834f5-daa6-48be-9f76-e0f79f755aad,2.0,contamination,no eligible endpoints,30
+e08834f5-daa6-48be-9f76-e0f79f755aad,4.0,acquisition,failed,0
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,2.0,acquisition,complete,25
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,2.0,spectral,complete,25
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,2.0,dynamics,complete,25
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,2.0,connectivity,complete,25
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,2.0,coupling,complete,25
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,2.0,contamination,failed,25
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,4.0,acquisition,failed,0
+e33b8df0-e3b8-4e3b-943a-548b1c15a23f,2.0,acquisition,complete,30
+e33b8df0-e3b8-4e3b-943a-548b1c15a23f,2.0,spectral,complete,30
+e33b8df0-e3b8-4e3b-943a-548b1c15a23f,2.0,dynamics,complete,30
+e33b8df0-e3b8-4e3b-943a-548b1c15a23f,2.0,connectivity,complete,30
+e33b8df0-e3b8-4e3b-943a-548b1c15a23f,2.0,coupling,complete,30
+e33b8df0-e3b8-4e3b-943a-548b1c15a23f,2.0,contamination,no eligible endpoints,30
+e33b8df0-e3b8-4e3b-943a-548b1c15a23f,4.0,acquisition,failed,0
+e397067d-767f-4ee7-8111-2f242c1fd8ed,2.0,acquisition,complete,30
+e397067d-767f-4ee7-8111-2f242c1fd8ed,2.0,spectral,complete,30
+e397067d-767f-4ee7-8111-2f242c1fd8ed,2.0,dynamics,complete,30
+e397067d-767f-4ee7-8111-2f242c1fd8ed,2.0,connectivity,complete,30
+e397067d-767f-4ee7-8111-2f242c1fd8ed,2.0,coupling,complete,30
+e397067d-767f-4ee7-8111-2f242c1fd8ed,2.0,contamination,failed,30
+e397067d-767f-4ee7-8111-2f242c1fd8ed,4.0,acquisition,failed,0
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,2.0,acquisition,complete,30
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,2.0,spectral,complete,30
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,2.0,dynamics,complete,30
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,2.0,connectivity,complete,30
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,2.0,coupling,complete,30
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,2.0,contamination,failed,30
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,4.0,acquisition,failed,0
+e3c37e47-192e-4d3b-bfae-914945692d9c,2.0,acquisition,complete,30
+e3c37e47-192e-4d3b-bfae-914945692d9c,2.0,spectral,complete,30
+e3c37e47-192e-4d3b-bfae-914945692d9c,2.0,dynamics,complete,30
+e3c37e47-192e-4d3b-bfae-914945692d9c,2.0,connectivity,no eligible endpoints,30
+e3c37e47-192e-4d3b-bfae-914945692d9c,2.0,coupling,complete,30
+e3c37e47-192e-4d3b-bfae-914945692d9c,2.0,contamination,no eligible endpoints,30
+e3c37e47-192e-4d3b-bfae-914945692d9c,4.0,acquisition,failed,0
+e602f97c-2974-4316-8409-c64c21ea3239,2.0,acquisition,failed,0
+e602f97c-2974-4316-8409-c64c21ea3239,4.0,acquisition,failed,0
+e6913221-451f-4c1d-b4a1-3b33e70e29f5,2.0,acquisition,complete,30
+e6913221-451f-4c1d-b4a1-3b33e70e29f5,2.0,spectral,complete,30
+e6913221-451f-4c1d-b4a1-3b33e70e29f5,2.0,dynamics,complete,30
+e6913221-451f-4c1d-b4a1-3b33e70e29f5,2.0,connectivity,no eligible endpoints,30
+e6913221-451f-4c1d-b4a1-3b33e70e29f5,2.0,coupling,complete,30
+e6913221-451f-4c1d-b4a1-3b33e70e29f5,2.0,contamination,no eligible endpoints,30
+e6913221-451f-4c1d-b4a1-3b33e70e29f5,4.0,acquisition,failed,0
+e7cbd753-0bf2-4bb5-a91b-77d8d59ded4d,2.0,acquisition,complete,30
+e7cbd753-0bf2-4bb5-a91b-77d8d59ded4d,2.0,spectral,complete,30
+e7cbd753-0bf2-4bb5-a91b-77d8d59ded4d,2.0,dynamics,complete,30
+e7cbd753-0bf2-4bb5-a91b-77d8d59ded4d,2.0,connectivity,complete,30
+e7cbd753-0bf2-4bb5-a91b-77d8d59ded4d,2.0,coupling,complete,30
+e7cbd753-0bf2-4bb5-a91b-77d8d59ded4d,2.0,contamination,no eligible endpoints,30
+e7cbd753-0bf2-4bb5-a91b-77d8d59ded4d,4.0,acquisition,failed,0
+e879a4ff-8855-4e9f-bd7b-7398825e7a7c,2.0,acquisition,complete,30
+e879a4ff-8855-4e9f-bd7b-7398825e7a7c,2.0,spectral,complete,30
+e879a4ff-8855-4e9f-bd7b-7398825e7a7c,2.0,dynamics,complete,30
+e879a4ff-8855-4e9f-bd7b-7398825e7a7c,2.0,connectivity,complete,30
+e879a4ff-8855-4e9f-bd7b-7398825e7a7c,2.0,coupling,failed,30
+e879a4ff-8855-4e9f-bd7b-7398825e7a7c,2.0,contamination,no eligible endpoints,30
+e879a4ff-8855-4e9f-bd7b-7398825e7a7c,4.0,acquisition,failed,0
+e940541b-c564-46cf-99c8-f2207cfdb79c,2.0,acquisition,complete,30
+e940541b-c564-46cf-99c8-f2207cfdb79c,2.0,spectral,complete,30
+e940541b-c564-46cf-99c8-f2207cfdb79c,2.0,dynamics,complete,30
+e940541b-c564-46cf-99c8-f2207cfdb79c,2.0,connectivity,complete,30
+e940541b-c564-46cf-99c8-f2207cfdb79c,2.0,coupling,complete,30
+e940541b-c564-46cf-99c8-f2207cfdb79c,2.0,contamination,no eligible endpoints,30
+e940541b-c564-46cf-99c8-f2207cfdb79c,4.0,acquisition,failed,0
+e97c062d-d590-4bed-be0f-a14ba1f74577,2.0,acquisition,complete,30
+e97c062d-d590-4bed-be0f-a14ba1f74577,2.0,spectral,complete,30
+e97c062d-d590-4bed-be0f-a14ba1f74577,2.0,dynamics,complete,30
+e97c062d-d590-4bed-be0f-a14ba1f74577,2.0,connectivity,complete,30
+e97c062d-d590-4bed-be0f-a14ba1f74577,2.0,coupling,complete,30
+e97c062d-d590-4bed-be0f-a14ba1f74577,2.0,contamination,no eligible endpoints,30
+e97c062d-d590-4bed-be0f-a14ba1f74577,4.0,acquisition,failed,0
+e9a7b3a6-92c8-4326-9fa1-e366bd11bd2e,2.0,acquisition,complete,30
+e9a7b3a6-92c8-4326-9fa1-e366bd11bd2e,2.0,spectral,complete,30
+e9a7b3a6-92c8-4326-9fa1-e366bd11bd2e,2.0,dynamics,complete,30
+e9a7b3a6-92c8-4326-9fa1-e366bd11bd2e,2.0,connectivity,complete,30
+e9a7b3a6-92c8-4326-9fa1-e366bd11bd2e,2.0,coupling,complete,30
+e9a7b3a6-92c8-4326-9fa1-e366bd11bd2e,2.0,contamination,no eligible endpoints,30
+e9a7b3a6-92c8-4326-9fa1-e366bd11bd2e,4.0,acquisition,failed,0
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,2.0,acquisition,complete,23
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,2.0,spectral,complete,23
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,2.0,dynamics,complete,23
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,2.0,connectivity,complete,23
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,2.0,coupling,complete,23
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,2.0,contamination,no eligible endpoints,23
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,4.0,acquisition,complete,1
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,4.0,spectral,complete,1
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,4.0,dynamics,complete,1
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,4.0,connectivity,no eligible endpoints,1
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,4.0,coupling,no eligible endpoints,1
+eb13c81f-655b-48ec-adf9-b7ce5b55a39b,4.0,contamination,no eligible endpoints,1
+eb92b094-fb7d-464e-80bf-64f5b8f7b2ee,2.0,acquisition,complete,30
+eb92b094-fb7d-464e-80bf-64f5b8f7b2ee,2.0,spectral,complete,30
+eb92b094-fb7d-464e-80bf-64f5b8f7b2ee,2.0,dynamics,complete,30
+eb92b094-fb7d-464e-80bf-64f5b8f7b2ee,2.0,connectivity,no eligible endpoints,30
+eb92b094-fb7d-464e-80bf-64f5b8f7b2ee,2.0,coupling,complete,30
+eb92b094-fb7d-464e-80bf-64f5b8f7b2ee,2.0,contamination,no eligible endpoints,30
+eb92b094-fb7d-464e-80bf-64f5b8f7b2ee,4.0,acquisition,failed,0
+eb992196-92b4-48b3-b91b-d262065a1604,2.0,acquisition,complete,30
+eb992196-92b4-48b3-b91b-d262065a1604,2.0,spectral,complete,30
+eb992196-92b4-48b3-b91b-d262065a1604,2.0,dynamics,complete,30
+eb992196-92b4-48b3-b91b-d262065a1604,2.0,connectivity,complete,30
+eb992196-92b4-48b3-b91b-d262065a1604,2.0,coupling,complete,30
+eb992196-92b4-48b3-b91b-d262065a1604,2.0,contamination,complete,30
+eb992196-92b4-48b3-b91b-d262065a1604,4.0,acquisition,failed,0
+ed31c899-8118-4c5e-8464-ebfc4573d16d,2.0,acquisition,complete,30
+ed31c899-8118-4c5e-8464-ebfc4573d16d,2.0,spectral,complete,30
+ed31c899-8118-4c5e-8464-ebfc4573d16d,2.0,dynamics,complete,30
+ed31c899-8118-4c5e-8464-ebfc4573d16d,2.0,connectivity,complete,30
+ed31c899-8118-4c5e-8464-ebfc4573d16d,2.0,coupling,complete,30
+ed31c899-8118-4c5e-8464-ebfc4573d16d,2.0,contamination,complete,30
+ed31c899-8118-4c5e-8464-ebfc4573d16d,4.0,acquisition,failed,0
+edd8c08d-726b-46e7-980e-69043ab87e5f,2.0,acquisition,complete,30
+edd8c08d-726b-46e7-980e-69043ab87e5f,2.0,spectral,complete,30
+edd8c08d-726b-46e7-980e-69043ab87e5f,2.0,dynamics,complete,30
+edd8c08d-726b-46e7-980e-69043ab87e5f,2.0,connectivity,complete,30
+edd8c08d-726b-46e7-980e-69043ab87e5f,2.0,coupling,complete,30
+edd8c08d-726b-46e7-980e-69043ab87e5f,2.0,contamination,no eligible endpoints,30
+edd8c08d-726b-46e7-980e-69043ab87e5f,4.0,acquisition,failed,0
+eec2463e-89b1-4f39-9e7e-9fb131825ab4,2.0,acquisition,complete,30
+eec2463e-89b1-4f39-9e7e-9fb131825ab4,2.0,spectral,complete,30
+eec2463e-89b1-4f39-9e7e-9fb131825ab4,2.0,dynamics,complete,30
+eec2463e-89b1-4f39-9e7e-9fb131825ab4,2.0,connectivity,complete,30
+eec2463e-89b1-4f39-9e7e-9fb131825ab4,2.0,coupling,complete,30
+eec2463e-89b1-4f39-9e7e-9fb131825ab4,2.0,contamination,no eligible endpoints,30
+eec2463e-89b1-4f39-9e7e-9fb131825ab4,4.0,acquisition,failed,0
+eef3c1d3-2297-4988-bbc3-992eae907690,2.0,acquisition,complete,30
+eef3c1d3-2297-4988-bbc3-992eae907690,2.0,spectral,complete,30
+eef3c1d3-2297-4988-bbc3-992eae907690,2.0,dynamics,complete,30
+eef3c1d3-2297-4988-bbc3-992eae907690,2.0,connectivity,complete,30
+eef3c1d3-2297-4988-bbc3-992eae907690,2.0,coupling,complete,30
+eef3c1d3-2297-4988-bbc3-992eae907690,2.0,contamination,no eligible endpoints,30
+eef3c1d3-2297-4988-bbc3-992eae907690,4.0,acquisition,failed,0
+ef4708ce-deef-425d-9d8b-d8ad80b5781e,2.0,acquisition,complete,30
+ef4708ce-deef-425d-9d8b-d8ad80b5781e,2.0,spectral,complete,30
+ef4708ce-deef-425d-9d8b-d8ad80b5781e,2.0,dynamics,complete,30
+ef4708ce-deef-425d-9d8b-d8ad80b5781e,2.0,connectivity,complete,30
+ef4708ce-deef-425d-9d8b-d8ad80b5781e,2.0,coupling,complete,30
+ef4708ce-deef-425d-9d8b-d8ad80b5781e,2.0,contamination,no eligible endpoints,30
+ef4708ce-deef-425d-9d8b-d8ad80b5781e,4.0,acquisition,failed,0
+ef97c506-51c2-4fb2-b235-dc29563a8e7a,2.0,acquisition,complete,30
+ef97c506-51c2-4fb2-b235-dc29563a8e7a,2.0,spectral,complete,30
+ef97c506-51c2-4fb2-b235-dc29563a8e7a,2.0,dynamics,complete,30
+ef97c506-51c2-4fb2-b235-dc29563a8e7a,2.0,connectivity,complete,30
+ef97c506-51c2-4fb2-b235-dc29563a8e7a,2.0,coupling,complete,30
+ef97c506-51c2-4fb2-b235-dc29563a8e7a,2.0,contamination,no eligible endpoints,30
+ef97c506-51c2-4fb2-b235-dc29563a8e7a,4.0,acquisition,failed,0
+efc96daf-c2d2-4f95-b2fd-39d2302c08e3,2.0,acquisition,complete,30
+efc96daf-c2d2-4f95-b2fd-39d2302c08e3,2.0,spectral,complete,30
+efc96daf-c2d2-4f95-b2fd-39d2302c08e3,2.0,dynamics,complete,30
+efc96daf-c2d2-4f95-b2fd-39d2302c08e3,2.0,connectivity,no eligible endpoints,30
+efc96daf-c2d2-4f95-b2fd-39d2302c08e3,2.0,coupling,no eligible endpoints,30
+efc96daf-c2d2-4f95-b2fd-39d2302c08e3,2.0,contamination,no eligible endpoints,30
+efc96daf-c2d2-4f95-b2fd-39d2302c08e3,4.0,acquisition,failed,0
+f0a27721-7565-42e0-b949-7f5a25fe6009,2.0,acquisition,complete,30
+f0a27721-7565-42e0-b949-7f5a25fe6009,2.0,spectral,complete,30
+f0a27721-7565-42e0-b949-7f5a25fe6009,2.0,dynamics,complete,30
+f0a27721-7565-42e0-b949-7f5a25fe6009,2.0,connectivity,no eligible endpoints,30
+f0a27721-7565-42e0-b949-7f5a25fe6009,2.0,coupling,complete,30
+f0a27721-7565-42e0-b949-7f5a25fe6009,2.0,contamination,no eligible endpoints,30
+f0a27721-7565-42e0-b949-7f5a25fe6009,4.0,acquisition,failed,0
+f1295eb4-7d25-4c76-93df-460318ec4756,2.0,acquisition,complete,30
+f1295eb4-7d25-4c76-93df-460318ec4756,2.0,spectral,complete,30
+f1295eb4-7d25-4c76-93df-460318ec4756,2.0,dynamics,complete,30
+f1295eb4-7d25-4c76-93df-460318ec4756,2.0,connectivity,complete,30
+f1295eb4-7d25-4c76-93df-460318ec4756,2.0,coupling,no eligible endpoints,30
+f1295eb4-7d25-4c76-93df-460318ec4756,2.0,contamination,no eligible endpoints,30
+f1295eb4-7d25-4c76-93df-460318ec4756,4.0,acquisition,failed,0
+f26f1b6a-066d-4109-94bc-5d8d78323e8d,2.0,acquisition,complete,30
+f26f1b6a-066d-4109-94bc-5d8d78323e8d,2.0,spectral,complete,30
+f26f1b6a-066d-4109-94bc-5d8d78323e8d,2.0,dynamics,complete,30
+f26f1b6a-066d-4109-94bc-5d8d78323e8d,2.0,connectivity,complete,30
+f26f1b6a-066d-4109-94bc-5d8d78323e8d,2.0,coupling,complete,30
+f26f1b6a-066d-4109-94bc-5d8d78323e8d,2.0,contamination,no eligible endpoints,30
+f26f1b6a-066d-4109-94bc-5d8d78323e8d,4.0,acquisition,failed,0
+f2cd8a0f-6d92-4493-b7ad-68f2bf8c7cdc,2.0,acquisition,complete,30
+f2cd8a0f-6d92-4493-b7ad-68f2bf8c7cdc,2.0,spectral,complete,30
+f2cd8a0f-6d92-4493-b7ad-68f2bf8c7cdc,2.0,dynamics,complete,30
+f2cd8a0f-6d92-4493-b7ad-68f2bf8c7cdc,2.0,connectivity,complete,30
+f2cd8a0f-6d92-4493-b7ad-68f2bf8c7cdc,2.0,coupling,complete,30
+f2cd8a0f-6d92-4493-b7ad-68f2bf8c7cdc,2.0,contamination,no eligible endpoints,30
+f2cd8a0f-6d92-4493-b7ad-68f2bf8c7cdc,4.0,acquisition,failed,0
+f2fbe9fb-5ec2-4e9d-86de-01557d96fbe4,2.0,acquisition,complete,30
+f2fbe9fb-5ec2-4e9d-86de-01557d96fbe4,2.0,spectral,complete,30
+f2fbe9fb-5ec2-4e9d-86de-01557d96fbe4,2.0,dynamics,complete,30
+f2fbe9fb-5ec2-4e9d-86de-01557d96fbe4,2.0,connectivity,no eligible endpoints,30
+f2fbe9fb-5ec2-4e9d-86de-01557d96fbe4,2.0,coupling,complete,30
+f2fbe9fb-5ec2-4e9d-86de-01557d96fbe4,2.0,contamination,no eligible endpoints,30
+f2fbe9fb-5ec2-4e9d-86de-01557d96fbe4,4.0,acquisition,failed,0
+f32a7ceb-cf66-4cac-be67-a0e99b1a47d6,2.0,acquisition,complete,30
+f32a7ceb-cf66-4cac-be67-a0e99b1a47d6,2.0,spectral,complete,30
+f32a7ceb-cf66-4cac-be67-a0e99b1a47d6,2.0,dynamics,complete,30
+f32a7ceb-cf66-4cac-be67-a0e99b1a47d6,2.0,connectivity,complete,30
+f32a7ceb-cf66-4cac-be67-a0e99b1a47d6,2.0,coupling,failed,30
+f32a7ceb-cf66-4cac-be67-a0e99b1a47d6,2.0,contamination,no eligible endpoints,30
+f32a7ceb-cf66-4cac-be67-a0e99b1a47d6,4.0,acquisition,failed,0
+f3c368e6-8f67-44c0-a86d-0701cfb1b9e2,2.0,acquisition,complete,30
+f3c368e6-8f67-44c0-a86d-0701cfb1b9e2,2.0,spectral,complete,30
+f3c368e6-8f67-44c0-a86d-0701cfb1b9e2,2.0,dynamics,complete,30
+f3c368e6-8f67-44c0-a86d-0701cfb1b9e2,2.0,connectivity,complete,30
+f3c368e6-8f67-44c0-a86d-0701cfb1b9e2,2.0,coupling,complete,30
+f3c368e6-8f67-44c0-a86d-0701cfb1b9e2,2.0,contamination,no eligible endpoints,30
+f3c368e6-8f67-44c0-a86d-0701cfb1b9e2,4.0,acquisition,failed,0
+f50eee6c-b369-450e-bbb5-d41d4844e472,2.0,acquisition,complete,30
+f50eee6c-b369-450e-bbb5-d41d4844e472,2.0,spectral,complete,30
+f50eee6c-b369-450e-bbb5-d41d4844e472,2.0,dynamics,complete,30
+f50eee6c-b369-450e-bbb5-d41d4844e472,2.0,connectivity,complete,30
+f50eee6c-b369-450e-bbb5-d41d4844e472,2.0,coupling,complete,30
+f50eee6c-b369-450e-bbb5-d41d4844e472,2.0,contamination,no eligible endpoints,30
+f50eee6c-b369-450e-bbb5-d41d4844e472,4.0,acquisition,failed,0
+f5b89f3f-b52d-41b6-a4b6-cfc15ac1d9c9,2.0,acquisition,complete,30
+f5b89f3f-b52d-41b6-a4b6-cfc15ac1d9c9,2.0,spectral,complete,30
+f5b89f3f-b52d-41b6-a4b6-cfc15ac1d9c9,2.0,dynamics,complete,30
+f5b89f3f-b52d-41b6-a4b6-cfc15ac1d9c9,2.0,connectivity,complete,30
+f5b89f3f-b52d-41b6-a4b6-cfc15ac1d9c9,2.0,coupling,complete,30
+f5b89f3f-b52d-41b6-a4b6-cfc15ac1d9c9,2.0,contamination,no eligible endpoints,30
+f5b89f3f-b52d-41b6-a4b6-cfc15ac1d9c9,4.0,acquisition,failed,0
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,2.0,acquisition,complete,30
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,2.0,spectral,complete,30
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,2.0,dynamics,complete,30
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,2.0,connectivity,complete,30
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,2.0,coupling,complete,30
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,2.0,contamination,complete,30
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,4.0,acquisition,failed,0
+f61ea67e-0e29-47d4-8a33-9c087c9d2b38,2.0,acquisition,failed,0
+f61ea67e-0e29-47d4-8a33-9c087c9d2b38,4.0,acquisition,failed,0
+f6c20b85-3c12-4e2b-9996-cd3cd5695bb1,2.0,acquisition,complete,30
+f6c20b85-3c12-4e2b-9996-cd3cd5695bb1,2.0,spectral,complete,30
+f6c20b85-3c12-4e2b-9996-cd3cd5695bb1,2.0,dynamics,complete,30
+f6c20b85-3c12-4e2b-9996-cd3cd5695bb1,2.0,connectivity,complete,30
+f6c20b85-3c12-4e2b-9996-cd3cd5695bb1,2.0,coupling,complete,30
+f6c20b85-3c12-4e2b-9996-cd3cd5695bb1,2.0,contamination,no eligible endpoints,30
+f6c20b85-3c12-4e2b-9996-cd3cd5695bb1,4.0,acquisition,failed,0
+f6cbb38a-cca5-4848-8971-7f14abb94479,2.0,acquisition,complete,30
+f6cbb38a-cca5-4848-8971-7f14abb94479,2.0,spectral,complete,30
+f6cbb38a-cca5-4848-8971-7f14abb94479,2.0,dynamics,complete,30
+f6cbb38a-cca5-4848-8971-7f14abb94479,2.0,connectivity,complete,30
+f6cbb38a-cca5-4848-8971-7f14abb94479,2.0,coupling,complete,30
+f6cbb38a-cca5-4848-8971-7f14abb94479,2.0,contamination,no eligible endpoints,30
+f6cbb38a-cca5-4848-8971-7f14abb94479,4.0,acquisition,failed,0
+f7e2696b-832a-42fb-a80d-3af4af07789c,2.0,acquisition,complete,30
+f7e2696b-832a-42fb-a80d-3af4af07789c,2.0,spectral,complete,30
+f7e2696b-832a-42fb-a80d-3af4af07789c,2.0,dynamics,complete,30
+f7e2696b-832a-42fb-a80d-3af4af07789c,2.0,connectivity,complete,30
+f7e2696b-832a-42fb-a80d-3af4af07789c,2.0,coupling,complete,30
+f7e2696b-832a-42fb-a80d-3af4af07789c,2.0,contamination,complete,30
+f7e2696b-832a-42fb-a80d-3af4af07789c,4.0,acquisition,complete,1
+f7e2696b-832a-42fb-a80d-3af4af07789c,4.0,spectral,complete,1
+f7e2696b-832a-42fb-a80d-3af4af07789c,4.0,dynamics,complete,1
+f7e2696b-832a-42fb-a80d-3af4af07789c,4.0,connectivity,no eligible endpoints,1
+f7e2696b-832a-42fb-a80d-3af4af07789c,4.0,coupling,no eligible endpoints,1
+f7e2696b-832a-42fb-a80d-3af4af07789c,4.0,contamination,complete,1
+f82a7249-437e-46a9-992d-5a028cc8837f,2.0,acquisition,complete,30
+f82a7249-437e-46a9-992d-5a028cc8837f,2.0,spectral,complete,30
+f82a7249-437e-46a9-992d-5a028cc8837f,2.0,dynamics,complete,30
+f82a7249-437e-46a9-992d-5a028cc8837f,2.0,connectivity,complete,30
+f82a7249-437e-46a9-992d-5a028cc8837f,2.0,coupling,complete,30
+f82a7249-437e-46a9-992d-5a028cc8837f,2.0,contamination,complete,30
+f82a7249-437e-46a9-992d-5a028cc8837f,4.0,acquisition,failed,0
+f9048f07-2f49-4519-82de-140ace98be5d,2.0,acquisition,complete,30
+f9048f07-2f49-4519-82de-140ace98be5d,2.0,spectral,complete,30
+f9048f07-2f49-4519-82de-140ace98be5d,2.0,dynamics,complete,30
+f9048f07-2f49-4519-82de-140ace98be5d,2.0,connectivity,complete,30
+f9048f07-2f49-4519-82de-140ace98be5d,2.0,coupling,complete,30
+f9048f07-2f49-4519-82de-140ace98be5d,2.0,contamination,no eligible endpoints,30
+f9048f07-2f49-4519-82de-140ace98be5d,4.0,acquisition,failed,0
+f957e38e-c9a6-41ab-b06d-f445e9be61f2,2.0,acquisition,complete,30
+f957e38e-c9a6-41ab-b06d-f445e9be61f2,2.0,spectral,complete,30
+f957e38e-c9a6-41ab-b06d-f445e9be61f2,2.0,dynamics,complete,30
+f957e38e-c9a6-41ab-b06d-f445e9be61f2,2.0,connectivity,complete,30
+f957e38e-c9a6-41ab-b06d-f445e9be61f2,2.0,coupling,complete,30
+f957e38e-c9a6-41ab-b06d-f445e9be61f2,2.0,contamination,no eligible endpoints,30
+f957e38e-c9a6-41ab-b06d-f445e9be61f2,4.0,acquisition,failed,0
+f97d26c5-1c88-47ba-a933-2f3bb52ccd42,2.0,acquisition,complete,30
+f97d26c5-1c88-47ba-a933-2f3bb52ccd42,2.0,spectral,complete,30
+f97d26c5-1c88-47ba-a933-2f3bb52ccd42,2.0,dynamics,complete,30
+f97d26c5-1c88-47ba-a933-2f3bb52ccd42,2.0,connectivity,complete,30
+f97d26c5-1c88-47ba-a933-2f3bb52ccd42,2.0,coupling,complete,30
+f97d26c5-1c88-47ba-a933-2f3bb52ccd42,2.0,contamination,no eligible endpoints,30
+f97d26c5-1c88-47ba-a933-2f3bb52ccd42,4.0,acquisition,failed,0
+f9b7cbfe-ab8b-417c-8cc3-47d1e55f97c2,2.0,acquisition,complete,24
+f9b7cbfe-ab8b-417c-8cc3-47d1e55f97c2,2.0,spectral,complete,24
+f9b7cbfe-ab8b-417c-8cc3-47d1e55f97c2,2.0,dynamics,complete,24
+f9b7cbfe-ab8b-417c-8cc3-47d1e55f97c2,2.0,connectivity,complete,24
+f9b7cbfe-ab8b-417c-8cc3-47d1e55f97c2,2.0,coupling,complete,24
+f9b7cbfe-ab8b-417c-8cc3-47d1e55f97c2,2.0,contamination,no eligible endpoints,24
+f9b7cbfe-ab8b-417c-8cc3-47d1e55f97c2,4.0,acquisition,failed,0
+fa315ab1-fc22-4833-b9de-d358c2411bbe,2.0,acquisition,complete,30
+fa315ab1-fc22-4833-b9de-d358c2411bbe,2.0,spectral,complete,30
+fa315ab1-fc22-4833-b9de-d358c2411bbe,2.0,dynamics,complete,30
+fa315ab1-fc22-4833-b9de-d358c2411bbe,2.0,connectivity,complete,30
+fa315ab1-fc22-4833-b9de-d358c2411bbe,2.0,coupling,complete,30
+fa315ab1-fc22-4833-b9de-d358c2411bbe,2.0,contamination,no eligible endpoints,30
+fa315ab1-fc22-4833-b9de-d358c2411bbe,4.0,acquisition,failed,0
+fa952936-9b79-4c48-afbb-cf58583952b6,2.0,acquisition,complete,30
+fa952936-9b79-4c48-afbb-cf58583952b6,2.0,spectral,complete,30
+fa952936-9b79-4c48-afbb-cf58583952b6,2.0,dynamics,complete,30
+fa952936-9b79-4c48-afbb-cf58583952b6,2.0,connectivity,complete,30
+fa952936-9b79-4c48-afbb-cf58583952b6,2.0,coupling,complete,30
+fa952936-9b79-4c48-afbb-cf58583952b6,2.0,contamination,no eligible endpoints,30
+fa952936-9b79-4c48-afbb-cf58583952b6,4.0,acquisition,failed,0
+faf077e3-3c56-4919-bb35-f6c737c3ed50,2.0,acquisition,complete,30
+faf077e3-3c56-4919-bb35-f6c737c3ed50,2.0,spectral,complete,30
+faf077e3-3c56-4919-bb35-f6c737c3ed50,2.0,dynamics,complete,30
+faf077e3-3c56-4919-bb35-f6c737c3ed50,2.0,connectivity,no eligible endpoints,30
+faf077e3-3c56-4919-bb35-f6c737c3ed50,2.0,coupling,no eligible endpoints,30
+faf077e3-3c56-4919-bb35-f6c737c3ed50,2.0,contamination,no eligible endpoints,30
+faf077e3-3c56-4919-bb35-f6c737c3ed50,4.0,acquisition,failed,0
+fb0fa5ac-3a56-4253-91cb-a4e3f9deb712,2.0,acquisition,complete,30
+fb0fa5ac-3a56-4253-91cb-a4e3f9deb712,2.0,spectral,complete,30
+fb0fa5ac-3a56-4253-91cb-a4e3f9deb712,2.0,dynamics,complete,30
+fb0fa5ac-3a56-4253-91cb-a4e3f9deb712,2.0,connectivity,complete,30
+fb0fa5ac-3a56-4253-91cb-a4e3f9deb712,2.0,coupling,complete,30
+fb0fa5ac-3a56-4253-91cb-a4e3f9deb712,2.0,contamination,no eligible endpoints,30
+fb0fa5ac-3a56-4253-91cb-a4e3f9deb712,4.0,acquisition,failed,0
+fc45cc7e-0eb8-4e67-ad36-dc65b38bf4d3,2.0,acquisition,complete,30
+fc45cc7e-0eb8-4e67-ad36-dc65b38bf4d3,2.0,spectral,complete,30
+fc45cc7e-0eb8-4e67-ad36-dc65b38bf4d3,2.0,dynamics,complete,30
+fc45cc7e-0eb8-4e67-ad36-dc65b38bf4d3,2.0,connectivity,complete,30
+fc45cc7e-0eb8-4e67-ad36-dc65b38bf4d3,2.0,coupling,no eligible endpoints,30
+fc45cc7e-0eb8-4e67-ad36-dc65b38bf4d3,2.0,contamination,no eligible endpoints,30
+fc45cc7e-0eb8-4e67-ad36-dc65b38bf4d3,4.0,acquisition,failed,0
+fcc338ec-784b-4d6d-9e39-c95115e653eb,2.0,acquisition,complete,30
+fcc338ec-784b-4d6d-9e39-c95115e653eb,2.0,spectral,complete,30
+fcc338ec-784b-4d6d-9e39-c95115e653eb,2.0,dynamics,complete,30
+fcc338ec-784b-4d6d-9e39-c95115e653eb,2.0,connectivity,complete,30
+fcc338ec-784b-4d6d-9e39-c95115e653eb,2.0,coupling,complete,30
+fcc338ec-784b-4d6d-9e39-c95115e653eb,2.0,contamination,no eligible endpoints,30
+fcc338ec-784b-4d6d-9e39-c95115e653eb,4.0,acquisition,failed,0
+fd059f8a-f8a2-4b09-bc02-12d6c8e0f0dd,2.0,acquisition,complete,30
+fd059f8a-f8a2-4b09-bc02-12d6c8e0f0dd,2.0,spectral,complete,30
+fd059f8a-f8a2-4b09-bc02-12d6c8e0f0dd,2.0,dynamics,complete,30
+fd059f8a-f8a2-4b09-bc02-12d6c8e0f0dd,2.0,connectivity,complete,30
+fd059f8a-f8a2-4b09-bc02-12d6c8e0f0dd,2.0,coupling,complete,30
+fd059f8a-f8a2-4b09-bc02-12d6c8e0f0dd,2.0,contamination,no eligible endpoints,30
+fd059f8a-f8a2-4b09-bc02-12d6c8e0f0dd,4.0,acquisition,failed,0
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,2.0,acquisition,complete,30
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,2.0,spectral,complete,30
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,2.0,dynamics,complete,30
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,2.0,connectivity,complete,30
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,2.0,coupling,complete,30
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,2.0,contamination,complete,30
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,4.0,acquisition,failed,0
+fd46ea98-3532-4963-be1c-6787c4b99204,2.0,acquisition,complete,30
+fd46ea98-3532-4963-be1c-6787c4b99204,2.0,spectral,complete,30
+fd46ea98-3532-4963-be1c-6787c4b99204,2.0,dynamics,complete,30
+fd46ea98-3532-4963-be1c-6787c4b99204,2.0,connectivity,no eligible endpoints,30
+fd46ea98-3532-4963-be1c-6787c4b99204,2.0,coupling,complete,30
+fd46ea98-3532-4963-be1c-6787c4b99204,2.0,contamination,no eligible endpoints,30
+fd46ea98-3532-4963-be1c-6787c4b99204,4.0,acquisition,failed,0
+fdd11650-23cc-48d0-a0e3-c1bbb76ef06e,2.0,acquisition,complete,30
+fdd11650-23cc-48d0-a0e3-c1bbb76ef06e,2.0,spectral,complete,30
+fdd11650-23cc-48d0-a0e3-c1bbb76ef06e,2.0,dynamics,complete,30
+fdd11650-23cc-48d0-a0e3-c1bbb76ef06e,2.0,connectivity,no eligible endpoints,30
+fdd11650-23cc-48d0-a0e3-c1bbb76ef06e,2.0,coupling,complete,30
+fdd11650-23cc-48d0-a0e3-c1bbb76ef06e,2.0,contamination,no eligible endpoints,30
+fdd11650-23cc-48d0-a0e3-c1bbb76ef06e,4.0,acquisition,failed,0
+fdd3467f-29d4-449d-aa18-b4aed4cda523,2.0,acquisition,failed,0
+fdd3467f-29d4-449d-aa18-b4aed4cda523,4.0,acquisition,failed,0
+feac3210-ec95-490e-9b86-9c9f48e63289,2.0,acquisition,complete,30
+feac3210-ec95-490e-9b86-9c9f48e63289,2.0,spectral,complete,30
+feac3210-ec95-490e-9b86-9c9f48e63289,2.0,dynamics,complete,30
+feac3210-ec95-490e-9b86-9c9f48e63289,2.0,connectivity,complete,30
+feac3210-ec95-490e-9b86-9c9f48e63289,2.0,coupling,failed,30
+feac3210-ec95-490e-9b86-9c9f48e63289,2.0,contamination,no eligible endpoints,30
+feac3210-ec95-490e-9b86-9c9f48e63289,4.0,acquisition,complete,4
+feac3210-ec95-490e-9b86-9c9f48e63289,4.0,spectral,complete,4
+feac3210-ec95-490e-9b86-9c9f48e63289,4.0,dynamics,complete,4
+feac3210-ec95-490e-9b86-9c9f48e63289,4.0,connectivity,no eligible endpoints,4
+feac3210-ec95-490e-9b86-9c9f48e63289,4.0,coupling,failed,4
+feac3210-ec95-490e-9b86-9c9f48e63289,4.0,contamination,no eligible endpoints,4
+ffee56d9-37a7-4ac4-9562-d553e24f84ab,2.0,acquisition,complete,30
+ffee56d9-37a7-4ac4-9562-d553e24f84ab,2.0,spectral,complete,30
+ffee56d9-37a7-4ac4-9562-d553e24f84ab,2.0,dynamics,complete,30
+ffee56d9-37a7-4ac4-9562-d553e24f84ab,2.0,connectivity,complete,30
+ffee56d9-37a7-4ac4-9562-d553e24f84ab,2.0,coupling,complete,30
+ffee56d9-37a7-4ac4-9562-d553e24f84ab,2.0,contamination,no eligible endpoints,30
+ffee56d9-37a7-4ac4-9562-d553e24f84ab,4.0,acquisition,failed,0
