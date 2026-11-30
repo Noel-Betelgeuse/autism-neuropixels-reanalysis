@@ -1,0 +1,61 @@
+domain,region,site,metric,value
+spike_field,CP,CP,Alpha-like_ppc,-0.0012993459831598766
+spike_field,CP,CP,Alpha-like_ppc_between_windows,0.002832358488543135
+spike_field,CP,CP,Alpha-like_plv,0.11294627513828792
+spike_field,CP,CP,Alpha-like_plv_matched30,0.16467093899444096
+spike_field,CP,CP,Alpha-like_sfc,0.03097877442774419
+spike_field,CP,CP,Alpha-like_same_contact_ppc,0.0014722800301186145
+spike_field,CP,CP,Beta_ppc,0.0006604003650324116
+spike_field,CP,CP,Beta_ppc_between_windows,0.0012190067328707993
+spike_field,CP,CP,Beta_plv,0.07506948776793138
+spike_field,CP,CP,Beta_plv_matched30,0.16837647067217437
+spike_field,CP,CP,Beta_sfc,0.04709098099203927
+spike_field,CP,CP,Beta_same_contact_ppc,0.002358421552557966
+spike_field,CP,CP,High gamma_ppc,-0.0009791286230538233
+spike_field,CP,CP,High gamma_ppc_between_windows,-0.0006142893590762769
+spike_field,CP,CP,High gamma_plv,0.05823923683532148
+spike_field,CP,CP,High gamma_plv_matched30,0.16655805499612739
+spike_field,CP,CP,High gamma_sfc,0.03412911211583719
+spike_field,CP,CP,High gamma_same_contact_ppc,0.0169258933682027
+spike_field,CP,CP,Low gamma_ppc,-0.010749371943212824
+spike_field,CP,CP,Low gamma_ppc_between_windows,-0.002613967766266102
+spike_field,CP,CP,Low gamma_plv,0.08152830856985577
+spike_field,CP,CP,Low gamma_plv_matched30,0.14436659104573038
+spike_field,CP,CP,Low gamma_sfc,0.029735122308863954
+spike_field,CP,CP,Low gamma_same_contact_ppc,0.00409640553616303
+spike_field,CP,CP,Theta_ppc,-0.001825486988488972
+spike_field,CP,CP,Theta_ppc_between_windows,0.0017199761631660907
+spike_field,CP,CP,Theta_plv,0.08370972739990373
+spike_field,CP,CP,Theta_plv_matched30,0.17373747257040073
+spike_field,CP,CP,Theta_sfc,0.02903631765301262
+spike_field,CP,CP,Theta_same_contact_ppc,0.000658473125598327
+spike_field,MOs,MOs6a,Alpha-like_ppc,0.0011407122300375382
+spike_field,MOs,MOs6a,Alpha-like_ppc_between_windows,0.0018408990375596967
+spike_field,MOs,MOs6a,Alpha-like_plv,0.08849476907186521
+spike_field,MOs,MOs6a,Alpha-like_plv_matched30,0.16275622134415385
+spike_field,MOs,MOs6a,Alpha-like_sfc,0.03831442310353542
+spike_field,MOs,MOs6a,Alpha-like_same_contact_ppc,-0.0018202684599117787
+spike_field,MOs,MOs6a,Beta_ppc,0.005320620668670598
+spike_field,MOs,MOs6a,Beta_ppc_between_windows,0.004144257685049965
+spike_field,MOs,MOs6a,Beta_plv,0.12084847920336766
+spike_field,MOs,MOs6a,Beta_plv_matched30,0.18113749594155518
+spike_field,MOs,MOs6a,Beta_sfc,0.03341632043942516
+spike_field,MOs,MOs6a,Beta_same_contact_ppc,0.009126057506386346
+spike_field,MOs,MOs6a,High gamma_ppc,0.0023772877797880437
+spike_field,MOs,MOs6a,High gamma_ppc_between_windows,0.002141735112154494
+spike_field,MOs,MOs6a,High gamma_plv,0.09366596802907409
+spike_field,MOs,MOs6a,High gamma_plv_matched30,0.1643200355263667
+spike_field,MOs,MOs6a,High gamma_sfc,0.03198208907250677
+spike_field,MOs,MOs6a,High gamma_same_contact_ppc,0.018288484632063975
+spike_field,MOs,MOs6a,Low gamma_ppc,-0.0005316610652413963
+spike_field,MOs,MOs6a,Low gamma_ppc_between_windows,-0.0013444143964295705
+spike_field,MOs,MOs6a,Low gamma_plv,0.08066721441436091
+spike_field,MOs,MOs6a,Low gamma_plv_matched30,0.158210309552968
+spike_field,MOs,MOs6a,Low gamma_sfc,0.03568568058448951
+spike_field,MOs,MOs6a,Low gamma_same_contact_ppc,0.0037712587521399133
+spike_field,MOs,MOs6a,Theta_ppc,-0.0009080159737184746
+spike_field,MOs,MOs6a,Theta_ppc_between_windows,-0.0009869020260675201
+spike_field,MOs,MOs6a,Theta_plv,0.09629169532736889
+spike_field,MOs,MOs6a,Theta_plv_matched30,0.15906436667393045
+spike_field,MOs,MOs6a,Theta_sfc,0.03947050578808271
+spike_field,MOs,MOs6a,Theta_same_contact_ppc,0.003642748036398572
