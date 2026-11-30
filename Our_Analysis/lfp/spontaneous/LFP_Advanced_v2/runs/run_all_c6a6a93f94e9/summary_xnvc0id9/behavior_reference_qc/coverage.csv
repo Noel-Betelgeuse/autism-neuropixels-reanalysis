@@ -1,0 +1,5 @@
+domain,region,site,metric,WT,Fmr1,Cntnap2,Shank3B
+motor_excluding_upper15,MOs,MOs2/3,High gamma_absolute_uv2,10,9,7,7
+post_error_median_ref,MOs,MOs2/3,High gamma_absolute_uv2,10,10,8,7
+post_error_native,MOs,MOs2/3,High gamma_absolute_uv2,10,10,8,7
+reference_response,MOs,MOs2/3,log2_median_ref_over_native,10,10,8,7
