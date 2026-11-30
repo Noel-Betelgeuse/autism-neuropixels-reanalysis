@@ -1,0 +1,5 @@
+domain,region,site,metric,value
+contamination,MOs,MOs2/3,native_absolute_uv2,109.86107248067856
+contamination,MOs,MOs2/3,common_median_absolute_uv2,401.7558214664459
+contamination,MOs,MOs2/3,local_spike_interpolation_absolute_uv2,179.4272746020278
+contamination,MOs,MOs2/3,shifted_mask_control_absolute_uv2,204.37403987906248
