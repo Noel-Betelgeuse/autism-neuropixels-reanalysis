@@ -1,0 +1,233 @@
+pid,subject,genotype,region,site,domain,metric,value
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,FMR012,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,14.263833691961029
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,FMR012,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,FMR012,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,107.55662973860659
+08ccd00c-0758-4614-9cc3-b0f87538bdb8,FMR012,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,2.9153998166506563
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,FMR024,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,23.064452774551746
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,FMR024,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,22.106691810495125
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,FMR024,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,71.83945704089349
+11f6f999-a50a-4ae7-b39e-ddc25c4acc41,FMR024,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.6391053827645665
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,NYU-31,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,60.20093056101663
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,NYU-31,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,60.20093056101663
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,NYU-31,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,62.10788884110128
+1628d1c1-dca3-45c9-b71b-3e607f998e5c,NYU-31,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,0.044990741078720566
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,NYU-41,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,14.663388029381167
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,NYU-41,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,13.867296246415936
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,NYU-41,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,44.20277765331875
+1b7b6146-bac6-4070-b63f-9413b84f3c5e,NYU-41,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.645382552432521
+1efd020c-d425-4091-a51f-19396f535efa,FMR028,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,47.1875866021483
+1efd020c-d425-4091-a51f-19396f535efa,FMR028,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,45.399812699866416
+1efd020c-d425-4091-a51f-19396f535efa,FMR028,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,22.114795845510255
+1efd020c-d425-4091-a51f-19396f535efa,FMR028,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.0997976410183228
+25619adf-98d8-40d9-bd97-114717da6426,SH016,Shank3B,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,61.77965372522983
+25619adf-98d8-40d9-bd97-114717da6426,SH016,Shank3B,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,61.77965372522983
+25619adf-98d8-40d9-bd97-114717da6426,SH016,Shank3B,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,47.180269623252876
+25619adf-98d8-40d9-bd97-114717da6426,SH016,Shank3B,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.3889481214504024
+339e7299-174c-4201-af8c-2846a271d419,NYU-42,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,57.21893213030979
+339e7299-174c-4201-af8c-2846a271d419,NYU-42,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,57.21893213030979
+339e7299-174c-4201-af8c-2846a271d419,NYU-42,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,38.60370804362224
+339e7299-174c-4201-af8c-2846a271d419,NYU-42,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.5677531421846942
+33e8ead6-fb11-4377-8e66-278525292343,NYU-31,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,11.282465137139255
+33e8ead6-fb11-4377-8e66-278525292343,NYU-31,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,11.098759556015079
+33e8ead6-fb11-4377-8e66-278525292343,NYU-31,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,48.89353418891847
+33e8ead6-fb11-4377-8e66-278525292343,NYU-31,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,2.1751342488389116
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,CSP025,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,83.55913968331048
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,CSP025,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,108.92222665774946
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,CSP025,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,20.61528035496095
+39a08b8e-b3eb-446b-9ff7-b016b29ecd7a,CSP025,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-2.096967935569305
+40068e2e-9a32-41fc-b419-9896b16cd17c,FMR024,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,101.58428929566786
+40068e2e-9a32-41fc-b419-9896b16cd17c,FMR024,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,101.58428929566786
+40068e2e-9a32-41fc-b419-9896b16cd17c,FMR024,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,43.62407658056839
+40068e2e-9a32-41fc-b419-9896b16cd17c,FMR024,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.2194807984316123
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,FMR029,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,128.1682253984573
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,FMR029,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,130.97208598435722
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,FMR029,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,420.4509848430753
+426ebe0a-550c-4a64-8ffb-3fda878d5d52,FMR029,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.739846756893301
+44cdb3db-e674-479b-8122-faac83215c1c,NYU-28,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,11.823333990236279
+44cdb3db-e674-479b-8122-faac83215c1c,NYU-28,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,11.50539933264566
+44cdb3db-e674-479b-8122-faac83215c1c,NYU-28,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,87.04605338629335
+44cdb3db-e674-479b-8122-faac83215c1c,NYU-28,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,2.9538315925905367
+4e123ebc-322c-474b-87e4-99b08fd28a9a,NYU-50,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,59.19751492672755
+4e123ebc-322c-474b-87e4-99b08fd28a9a,NYU-50,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,59.19751492672755
+4e123ebc-322c-474b-87e4-99b08fd28a9a,NYU-50,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,15.266154558677226
+4e123ebc-322c-474b-87e4-99b08fd28a9a,NYU-50,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.9551999109727998
+4fa91e91-6af6-40b3-b54b-7a583258989c,FMR012,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,50.15361106760222
+4fa91e91-6af6-40b3-b54b-7a583258989c,FMR012,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,49.66794171263464
+4fa91e91-6af6-40b3-b54b-7a583258989c,FMR012,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,141.58591633161595
+4fa91e91-6af6-40b3-b54b-7a583258989c,FMR012,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.4996005756058879
+512de92b-56ca-41e8-89bb-c0d319397ac3,FMR019,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,77.35286536618756
+512de92b-56ca-41e8-89bb-c0d319397ac3,FMR019,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,77.35286536618756
+512de92b-56ca-41e8-89bb-c0d319397ac3,FMR019,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,41.09788232108015
+512de92b-56ca-41e8-89bb-c0d319397ac3,FMR019,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.9123906770380372
+53210982-a0f4-44fd-81a9-41012b52b0fb,NYU-52,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,31.494899839308346
+53210982-a0f4-44fd-81a9-41012b52b0fb,NYU-52,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,34.970935770341505
+53210982-a0f4-44fd-81a9-41012b52b0fb,NYU-52,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,16.288428749838204
+53210982-a0f4-44fd-81a9-41012b52b0fb,NYU-52,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.0525699873041199
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,CSP018,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,166.64157230292375
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,CSP018,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,175.9439097551629
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,CSP018,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,71.63610903018764
+5bcbcae4-9bb3-4622-93e5-fc12abb9d331,CSP018,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.2502326566442699
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,CSP029,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,294.22838558012154
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,CSP029,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,291.4181467796055
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,CSP029,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,509.46589169571894
+5c0aaebd-43d3-4a82-9f66-4bfe63c18edb,CSP029,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,0.8118202195500687
+64cd37f4-21ae-4859-8f96-626a71314b65,FMR027,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,17.9399420184767
+64cd37f4-21ae-4859-8f96-626a71314b65,FMR027,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,17.9399420184767
+64cd37f4-21ae-4859-8f96-626a71314b65,FMR027,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,7.912987590265904
+64cd37f4-21ae-4859-8f96-626a71314b65,FMR027,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.1808808277069238
+662ccff2-8ce2-4ab5-97ae-440e9c243912,CSP025,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,67.51613214474756
+662ccff2-8ce2-4ab5-97ae-440e9c243912,CSP025,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,66.78285230777261
+662ccff2-8ce2-4ab5-97ae-440e9c243912,CSP025,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,180.34955006747413
+662ccff2-8ce2-4ab5-97ae-440e9c243912,CSP025,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.4191895119767834
+6e7d1da6-8040-4e21-bf8e-1844aac972be,NYU-44,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,14.182113296945491
+6e7d1da6-8040-4e21-bf8e-1844aac972be,NYU-44,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,14.06041431617535
+6e7d1da6-8040-4e21-bf8e-1844aac972be,NYU-44,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,51.15628882878948
+6e7d1da6-8040-4e21-bf8e-1844aac972be,NYU-44,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.9657073526345725
+6fa604a5-0b15-43ca-b350-85f4ce14567b,FMR029,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,7.745331643668648
+6fa604a5-0b15-43ca-b350-85f4ce14567b,FMR029,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,9.658357514916654
+6fa604a5-0b15-43ca-b350-85f4ce14567b,FMR029,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,135.1318784540949
+6fa604a5-0b15-43ca-b350-85f4ce14567b,FMR029,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,4.482354937556983
+70dfef9e-07b3-4301-b77a-ae2c75af0896,FMR027,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,32.156286730471166
+70dfef9e-07b3-4301-b77a-ae2c75af0896,FMR027,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,31.103091635128173
+70dfef9e-07b3-4301-b77a-ae2c75af0896,FMR027,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,12.08283880500701
+70dfef9e-07b3-4301-b77a-ae2c75af0896,FMR027,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.4093467956773602
+72298988-4a27-4dc3-8935-163dc6d5a00e,CSP013,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,70.85296526698706
+72298988-4a27-4dc3-8935-163dc6d5a00e,CSP013,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,69.61379379669911
+72298988-4a27-4dc3-8935-163dc6d5a00e,CSP013,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,64.11255496241152
+72298988-4a27-4dc3-8935-163dc6d5a00e,CSP013,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.0986861147872623
+7d475dc7-a60e-4418-837d-fa9c43a91cff,SH002,Shank3B,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,96.399139835933
+7d475dc7-a60e-4418-837d-fa9c43a91cff,SH002,Shank3B,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,96.399139835933
+7d475dc7-a60e-4418-837d-fa9c43a91cff,SH002,Shank3B,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,42.92343169454245
+7d475dc7-a60e-4418-837d-fa9c43a91cff,SH002,Shank3B,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.1672548503893077
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,FMR020,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,151.11039056729527
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,FMR020,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,150.96211175638467
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,FMR020,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,80.88354454887099
+84c48d67-3d58-4cb6-8e57-fd206e6508d6,FMR020,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.8836547508711888
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,SH002,Shank3B,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,2552.650969327028
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,SH002,Shank3B,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,2610.203063821484
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,SH002,Shank3B,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,38.68635016876007
+8aff8584-d2cd-49d8-a540-224a0fe5e8e7,SH002,Shank3B,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-6.068762538718539
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,CSP013,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,88.90921691203091
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,CSP013,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,89.90418418655172
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,CSP013,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,68.99288242899014
+8efd9d1a-26c3-430d-9464-7cf03d2444c4,CSP013,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.35791077057545856
+9e15b42c-902e-4cc2-bcd1-5948967790a2,CSP011,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,88.3346596241463
+9e15b42c-902e-4cc2-bcd1-5948967790a2,CSP011,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,88.3346596241463
+9e15b42c-902e-4cc2-bcd1-5948967790a2,CSP011,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,109.14095469384921
+9e15b42c-902e-4cc2-bcd1-5948967790a2,CSP011,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,0.3051410483333964
+9f56510e-12b1-424e-bbc1-d0223d8df344,FMR015,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,49.142564472925315
+9f56510e-12b1-424e-bbc1-d0223d8df344,FMR015,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,49.57571811379929
+9f56510e-12b1-424e-bbc1-d0223d8df344,FMR015,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,97.35495745504511
+9f56510e-12b1-424e-bbc1-d0223d8df344,FMR015,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,0.996475855283573
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,NYU-08,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,67.01252624624564
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,NYU-08,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,67.01252624624564
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,NYU-08,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,44.4900665233649
+a6426c30-b11b-4ebe-8058-ef14a6f1d67f,NYU-08,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.5909475393446753
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,CSP016,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,47.12012395465281
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,CSP016,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,47.12012395465281
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,CSP016,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,18.706405135403234
+a66481e3-0a7f-4ac5-a6ab-655ca8a8ccb6,CSP016,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.332810996052229
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,NYU-43,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,88.94747997068896
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,NYU-43,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,89.09541627873891
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,NYU-43,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,227.78335232728472
+a6f6f05e-35c0-4b6f-baa0-0808f37ae573,NYU-43,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.3566366734852324
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,FMR015,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,90.47485223948024
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,FMR015,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,103.9865620419383
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,FMR015,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,41.62746269424679
+a7a7a4b1-b7c3-4b69-9bdb-f336d7f34364,FMR015,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.2553051480089659
+acdeefd9-9dae-4560-8d81-bdbbe9515976,NYU-42,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,64.62575078519681
+acdeefd9-9dae-4560-8d81-bdbbe9515976,NYU-42,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,64.62575078519681
+acdeefd9-9dae-4560-8d81-bdbbe9515976,NYU-42,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,116.56599448559184
+acdeefd9-9dae-4560-8d81-bdbbe9515976,NYU-42,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,0.8509659349494895
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,CSP016,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,77.95543470903515
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,CSP016,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,79.43238085098565
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,CSP016,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,40.14481746166264
+ae0e3732-0688-4b91-bbf8-061c0eb2f49f,CSP016,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.973662832945596
+ae5db46c-ef61-435d-a783-6ece22efa449,FMR020,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,43.13962598295794
+ae5db46c-ef61-435d-a783-6ece22efa449,FMR020,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,52.46748389076927
+ae5db46c-ef61-435d-a783-6ece22efa449,FMR020,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,112.22683909828109
+ae5db46c-ef61-435d-a783-6ece22efa449,FMR020,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.374075661591492
+af9f2db1-f850-4e07-88a8-0b5d85623517,CSP011,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,79.03374997058955
+af9f2db1-f850-4e07-88a8-0b5d85623517,CSP011,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,87.37719157715846
+af9f2db1-f850-4e07-88a8-0b5d85623517,CSP011,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,45.3984004866887
+af9f2db1-f850-4e07-88a8-0b5d85623517,CSP011,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.9408673320012249
+b7d33207-0fb1-4763-a219-70e6eaf5200d,SH015,Shank3B,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,25.63248233918236
+b7d33207-0fb1-4763-a219-70e6eaf5200d,SH015,Shank3B,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,27.93962500828271
+b7d33207-0fb1-4763-a219-70e6eaf5200d,SH015,Shank3B,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,39.84481746208343
+b7d33207-0fb1-4763-a219-70e6eaf5200d,SH015,Shank3B,MOs,MOs2/3,reference_response,log2_median_ref_over_native,0.651448303121174
+b85c1337-c481-45dd-817e-288960ac829c,NYU-38,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,13.985200298498967
+b85c1337-c481-45dd-817e-288960ac829c,NYU-38,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,13.65680040024537
+b85c1337-c481-45dd-817e-288960ac829c,NYU-38,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,80.50970468746827
+b85c1337-c481-45dd-817e-288960ac829c,NYU-38,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,2.6822999429415324
+b9501747-f0bb-4bc6-b78f-f06445d54846,FMR029,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,170.23065769618665
+b9501747-f0bb-4bc6-b78f-f06445d54846,FMR029,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,239.96513335291917
+b9501747-f0bb-4bc6-b78f-f06445d54846,FMR029,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,44.96141910336267
+b9501747-f0bb-4bc6-b78f-f06445d54846,FMR029,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-2.114746230883038
+badfd86f-5801-456f-8499-c930f59253d2,SH020,Shank3B,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,154.1850357007049
+badfd86f-5801-456f-8499-c930f59253d2,SH020,Shank3B,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,142.57144220371165
+badfd86f-5801-456f-8499-c930f59253d2,SH020,Shank3B,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,60.76768731236458
+badfd86f-5801-456f-8499-c930f59253d2,SH020,Shank3B,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.3723670369157985
+bbc02017-0e62-4ccf-8725-124a12dc5f84,SH004,Shank3B,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,65.19360504705193
+bbc02017-0e62-4ccf-8725-124a12dc5f84,SH004,Shank3B,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,65.19360504705193
+bbc02017-0e62-4ccf-8725-124a12dc5f84,SH004,Shank3B,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,34.02675263373697
+bbc02017-0e62-4ccf-8725-124a12dc5f84,SH004,Shank3B,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.9380609816657783
+bfc0300f-c42e-4896-b58f-08ddea43a77d,CSP027,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,164.53334758817323
+bfc0300f-c42e-4896-b58f-08ddea43a77d,CSP027,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,163.92909247979298
+bfc0300f-c42e-4896-b58f-08ddea43a77d,CSP027,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,92.25672748910816
+bfc0300f-c42e-4896-b58f-08ddea43a77d,CSP027,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.8294849610808073
+c02f0192-74b1-4432-9c4b-d00d224b61ba,FMR011,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,14.480062769504176
+c02f0192-74b1-4432-9c4b-d00d224b61ba,FMR011,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,
+c02f0192-74b1-4432-9c4b-d00d224b61ba,FMR011,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,89.253699898365
+c02f0192-74b1-4432-9c4b-d00d224b61ba,FMR011,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,2.6776240505483235
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,NYU-38,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,80.50535489308338
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,NYU-38,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,86.7788807189713
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,NYU-38,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,90.29049237382908
+cda7b27c-6930-44b7-ac3b-1838869c1fa4,NYU-38,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,0.11793129744132318
+d892a8aa-f9a8-4519-baff-de7fd39957eb,CSP028,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,223.97989563070172
+d892a8aa-f9a8-4519-baff-de7fd39957eb,CSP028,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,
+d892a8aa-f9a8-4519-baff-de7fd39957eb,CSP028,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,533.7280180812647
+d892a8aa-f9a8-4519-baff-de7fd39957eb,CSP028,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.2566245539045007
+d997010f-5123-4ba1-9740-d2512ca02908,SH022,Shank3B,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,77.96174151043374
+d997010f-5123-4ba1-9740-d2512ca02908,SH022,Shank3B,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,77.97399089738195
+d997010f-5123-4ba1-9740-d2512ca02908,SH022,Shank3B,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,49.22929455246776
+d997010f-5123-4ba1-9740-d2512ca02908,SH022,Shank3B,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-0.6482430208959101
+df99755a-9a9b-42fd-9185-45afc6b8597c,CSP029,Cntnap2,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,118.33981448318809
+df99755a-9a9b-42fd-9185-45afc6b8597c,CSP029,Cntnap2,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,437.8409148729096
+df99755a-9a9b-42fd-9185-45afc6b8597c,CSP029,Cntnap2,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,69.62459335615858
+df99755a-9a9b-42fd-9185-45afc6b8597c,CSP029,Cntnap2,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.6702022572581001
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,FMR019,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,134.21558786705626
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,FMR019,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,148.2839004479077
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,FMR019,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,294.2437338034965
+e2636dfe-a138-430f-a311-bff6e0dbc1a6,FMR019,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.155195666103454
+e397067d-767f-4ee7-8111-2f242c1fd8ed,FMR009,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,114.99779772871862
+e397067d-767f-4ee7-8111-2f242c1fd8ed,FMR009,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,121.46966986249511
+e397067d-767f-4ee7-8111-2f242c1fd8ed,FMR009,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,34.49202405195683
+e397067d-767f-4ee7-8111-2f242c1fd8ed,FMR009,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.6967513555643827
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,FMR010,,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,15.91161891910211
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,FMR010,,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,16.10025024909992
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,FMR010,,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,81.20570755249355
+e3a1161c-810b-4b91-baef-cb3d6e2677f5,FMR010,,MOs,MOs2/3,reference_response,log2_median_ref_over_native,2.3560893854864586
+eb992196-92b4-48b3-b91b-d262065a1604,SH006,Shank3B,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,45541.96308798591
+eb992196-92b4-48b3-b91b-d262065a1604,SH006,Shank3B,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,59081.422783008646
+eb992196-92b4-48b3-b91b-d262065a1604,SH006,Shank3B,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,192.10166886027824
+eb992196-92b4-48b3-b91b-d262065a1604,SH006,Shank3B,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-8.041952540586184
+ed31c899-8118-4c5e-8464-ebfc4573d16d,NYU-44,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,73.12896499138635
+ed31c899-8118-4c5e-8464-ebfc4573d16d,NYU-44,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,73.12896499138635
+ed31c899-8118-4c5e-8464-ebfc4573d16d,NYU-44,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,81.09333112194824
+ed31c899-8118-4c5e-8464-ebfc4573d16d,NYU-44,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,0.1491403328819369
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,NYU-41,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,12.113556946234262
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,NYU-41,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,11.655404925881886
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,NYU-41,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,77.48110543675315
+f6089d9c-42f3-4cb7-bafe-4f368ff8dd8d,NYU-41,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,2.728790427571179
+f7e2696b-832a-42fb-a80d-3af4af07789c,NYU-28,WT,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,30.648593965917826
+f7e2696b-832a-42fb-a80d-3af4af07789c,NYU-28,WT,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,
+f7e2696b-832a-42fb-a80d-3af4af07789c,NYU-28,WT,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,102.80081162850063
+f7e2696b-832a-42fb-a80d-3af4af07789c,NYU-28,WT,MOs,MOs2/3,reference_response,log2_median_ref_over_native,1.9142183740108847
+f82a7249-437e-46a9-992d-5a028cc8837f,SH022,Shank3B,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,107.18034936858413
+f82a7249-437e-46a9-992d-5a028cc8837f,SH022,Shank3B,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,107.18034936858413
+f82a7249-437e-46a9-992d-5a028cc8837f,SH022,Shank3B,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,51.25989507896324
+f82a7249-437e-46a9-992d-5a028cc8837f,SH022,Shank3B,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.0641379930529367
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,FMR028,Fmr1,MOs,MOs2/3,post_error_native,High gamma_absolute_uv2,28.989268698921173
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,FMR028,Fmr1,MOs,MOs2/3,motor_excluding_upper15,High gamma_absolute_uv2,29.037425825863224
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,FMR028,Fmr1,MOs,MOs2/3,post_error_median_ref,High gamma_absolute_uv2,13.308425387924459
+fd0e7da4-f0da-425c-bf10-16ec8e00ac41,FMR028,Fmr1,MOs,MOs2/3,reference_response,log2_median_ref_over_native,-1.1231790534535526
