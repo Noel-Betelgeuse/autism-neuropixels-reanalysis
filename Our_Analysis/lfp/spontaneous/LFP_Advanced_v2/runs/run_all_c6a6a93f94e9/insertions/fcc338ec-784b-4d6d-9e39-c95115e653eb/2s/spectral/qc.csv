@@ -1,0 +1,6 @@
+region,site,contacts,windows,hardware_valid,tukey_valid
+CA1,ALL,64,30,1920,1920
+DG,ALL,76,30,2280,2280
+DG,DG-mo,45,30,1350,1350
+DG,DG-po,10,30,300,300
+DG,DG-sg,21,30,630,630
