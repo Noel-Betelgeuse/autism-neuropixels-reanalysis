@@ -1,0 +1,978 @@
+[
+ {
+  "name": "templates.amps.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/0347e7f6-f522-47bf-b46d-6d7c9254fc66",
+  "hash": "830d6d5e3dc89b7a9449a92a85027888",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.peakToTrough.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/04c3e90e-a927-4c09-82d5-1713f4ed9ccf",
+  "hash": "0e1f9b0bf6e41149c31428798a088d8f",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_sync.polarities.probe01.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/0817d601-e2b6-4cc5-b04b-5a37a0d635b9",
+  "hash": "2e5cf929e3ce5530ac0cd622410d597c",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblrig_bodyCamera.raw.mp4",
+  "collection": "raw_video_data",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/092886f5-1442-49f2-806e-2242ef1b1728",
+  "hash": "eba585599d2e48b283f16b5d65b36d60",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.depths.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/0d2ceda2-fc16-4b0f-818b-7b2d753b19a8",
+  "hash": "87d194edb4061295cb3e7c15b7e914a8",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblrig_leftCamera.raw.mp4",
+  "collection": "raw_video_data",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/0f3d6c42-c1ec-45e9-911c-f4b7887ac868",
+  "hash": "69d2e703b1ed4e7b4bca1c0537b9c5f9",
+  "default_dataset": true
+ },
+ {
+  "name": "_phy_spikes_subset.waveforms.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/0f400807-6ac3-4362-9155-50027d1ff44b",
+  "hash": "6e2c3dc9a256038aa551a17eb472db7c",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.templates.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/0ff38cfe-1d48-475c-a3da-e5321a130ff9",
+  "hash": "0dd275d00261a9b2f77e3bff9f10a054",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_leftCamera.times.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/1313780d-d68c-4d23-b512-d3e385cae550",
+  "hash": "36bb6eae280437cd7b6d39ab8c578391",
+  "default_dataset": true
+ },
+ {
+  "name": "channels.rawInd.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/15a88216-b6ae-4b28-b6d9-b62f1e199626",
+  "hash": "107094432e2d8a9586973b7b003483c4",
+  "default_dataset": true
+ },
+ {
+  "name": "templates.waveforms.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/17ba10be-7d7d-406e-8438-6797d746b757",
+  "hash": "fe5514eebc8269c41b7ad99f0714b60d",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_wheelMoves.intervals.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/1a6b1314-09b5-4989-8310-a3c6bffd045c",
+  "hash": "fbb3d10c2316df7a5340dab5b35a0e95",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.amps.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/1daa15df-6028-4228-b147-42cdbda43a57",
+  "hash": "452f9614454c45ca2da95e676961ba1a",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysSpectralDensityLF.power.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/1edf83e3-0dfa-4200-9609-fdcd0aca47d0",
+  "hash": "806c2c4cd8bec2b9201abc9023ea657c",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysTimeRmsLF.rms.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/2368f18e-fe40-40c8-942d-b0477e733771",
+  "hash": "0924b2b0101d87f514b396186f13bf27",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysTimeRmsAP.timestamps.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/236986ce-5f27-415d-86b7-eef470d74a3f",
+  "hash": "7ecf4a90c9e558978883c54f31fabeec",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblrig_rightCamera.raw.mp4",
+  "collection": "raw_video_data",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/254e5de4-9ee1-43c3-922f-95995202ef1a",
+  "hash": "0cb574ae1f44115508e906fad60c1666",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_leftCamera.dlc.pqt",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/2785ff47-ddfb-4d2f-9f5d-66e7b874d4c4",
+  "hash": "7e72e3dae8fd13966c14b6d7efc58688",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec1.ap.ch",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/28a84f9b-fbe4-4f1f-aa09-5d1795ce9bbe",
+  "hash": "41ca3ea9e64b458b20c86887e0fe24db",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_trials.table.pqt",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/29667320-39bc-44fd-bb2c-1e81ab2d7281",
+  "hash": "17938deff9779704bd7990603c76d469",
+  "default_dataset": true
+ },
+ {
+  "name": "electrodeSites.brainLocationIds_ccf_2017.npy",
+  "collection": "alf/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/29d6b0a1-35d1-4e10-aa2f-e758d7e521ad",
+  "hash": "63d342dc3ab0cfc9b279a4fa54ae8d26",
+  "default_dataset": true
+ },
+ {
+  "name": "templates.waveformsChannels.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/2a95a6e6-25e0-4f9c-bf68-9acf3c9b7556",
+  "hash": "bb08a794c3ba07316d15fbee0f48ad58",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec0.ap.meta",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/2b9ab727-574a-4781-aa3b-1b9f7dba28a5",
+  "hash": "4dddd9802ca35a272c5f86675f05dd4f",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.uuids.csv",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/2bf91ed3-3788-47c8-ba1a-7c1378e8a509",
+  "hash": "460bcfdcd232ddc0b41e4d3648177008",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_rightCamera.dlc.pqt",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/35324c43-6e95-40a5-b080-0ea79aefb378",
+  "hash": "8c41e4b543599557ef38eb2e8d00893a",
+  "default_dataset": true
+ },
+ {
+  "name": "electrodeSites.localCoordinates.npy",
+  "collection": "alf/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/374e2bb6-8674-4bd5-96d7-3dd3aa9370b7",
+  "hash": "e7488812d80f6f7bb4f19fd946fd77d3",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.uuids.csv",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/3abfceee-27f0-4d8d-b3e4-8240c61d1fd3",
+  "hash": "510ff30e1d170db43d482fc17d20f342",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.amps.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/3b404e96-506b-4834-a8be-b0f7b03482aa",
+  "hash": "36b44982cf56bbab51b77675fa193ecf",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.channels.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/3d78c644-a746-46a1-9031-40baae770144",
+  "hash": "7557f6089087e7622b03a9db3075e4d8",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.metrics.pqt",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/41216419-d632-4f71-b747-92cd6ef86f23",
+  "hash": "9a9776157db44f90db8a079afdd8aff6",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_wheel.timestamps.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/414a4965-d833-408f-980d-b2f33e05e2ad",
+  "hash": "fcf06b95a9ac023dc6f2333a8eeb7a75",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec0.lf.meta",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/42e4aca7-309f-4688-81e2-71ef18b4fded",
+  "hash": "31873d8884d0c4430fffbb3141d4d432",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec1.ap.meta",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/44d3e7a7-d88c-4d63-a7e8-930d0959d53b",
+  "hash": "b3698acac1b4f6dacb4816af58d90845",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec1.timestamps.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/4977ebfb-dca7-40fd-b482-e430216f9ba8",
+  "hash": "a6d8ceda699fd58aac73c4b41beeaa04",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec0.ap.ch",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/4afc8453-9d7e-4f7e-bf8b-a43b0545de99",
+  "hash": "71f491f24625e05378ea04e46353dec8",
+  "default_dataset": true
+ },
+ {
+  "name": "_kilosort_whitening.matrix.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/4c75f9cf-461a-4a33-9c1d-1aeec01bcb0a",
+  "hash": "67b882d8104dd813fc7282595bfdc4a2",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.times.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/4e771788-382e-44cb-b41b-529113592c67",
+  "hash": "f21754478d37afe7d302bb62358b840e",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.waveforms.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/4fd317d7-b6ec-4088-9cee-658b163419c4",
+  "hash": "45120d75708c70db41595cd9bb2963f4",
+  "default_dataset": true
+ },
+ {
+  "name": "_phy_spikes_subset.spikes.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/51b2f2c9-aa54-41b0-8b03-95dfae56f910",
+  "hash": "ba3b195a25abcc18272db0beb3a7f426",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec1.lf.cbin",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/53247332-56fa-4783-a902-ae28fbdeec2c",
+  "hash": "dc882c1f1ffb22c3d0667d2a11d13162",
+  "default_dataset": true
+ },
+ {
+  "name": "channels.localCoordinates.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/582f4f42-107a-461b-8e7f-ecf8773eb1ea",
+  "hash": "d74f2061f782837db083e1136b41200d",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.waveformsChannels.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/59b3a875-bd67-4414-87be-576063f7adba",
+  "hash": "4c14981e61d93324e76dc417f17dd292",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysSpectralDensityAP.freqs.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/5cc690a8-e2f5-4987-8412-2bf8059d544d",
+  "hash": "bc51178bb8cc3ad418608d2918c7c78f",
+  "default_dataset": true
+ },
+ {
+  "name": "_phy_spikes_subset.channels.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/5e7e50cb-1ac3-4c41-a70f-6677f57119b4",
+  "hash": "ee79f1c0133cf041d651b483b057cec5",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.waveforms.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/5f509066-3726-427a-9374-66eb35d20f14",
+  "hash": "fe5514eebc8269c41b7ad99f0714b60d",
+  "default_dataset": true
+ },
+ {
+  "name": "channels.mlapdv.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/5f635a86-323b-4725-a740-15a4165d6c36",
+  "hash": "02d1ffc7713538dda550208597f8eb2d",
+  "default_dataset": true
+ },
+ {
+  "name": "_kilosort_whitening.matrix.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/61559e27-b8e9-4bae-9da9-238924bec38f",
+  "hash": "0d8d8a1c9141f985beb91d4d63641430",
+  "default_dataset": true
+ },
+ {
+  "name": "electrodeSites.brainLocationIds_ccf_2017.npy",
+  "collection": "alf/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/620c3842-f4d7-48da-b4eb-bfba43d956d1",
+  "hash": "a39241fb382aa1a944cc7bbe662dffd2",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec1.lf.meta",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/6250ad1b-c50d-4ac3-9335-12346d63f91e",
+  "hash": "38993e8e9f9c4c49ffaeb2c493932bda",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysTimeRmsAP.rms.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/63820ad2-df21-40d6-9060-0e4e1e49fb3e",
+  "hash": "8b3f3fd2a3e35446bbbade7d1b33a02f",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_trials.quiescencePeriod.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/670346e3-94bc-420c-8350-d42f7f59290c",
+  "hash": "aac1b4816a9ef9aa979abbfacb8c3837",
+  "default_dataset": true
+ },
+ {
+  "name": "channels.localCoordinates.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/6b3f78b8-fb5f-43da-a4a3-949d2d0c2545",
+  "hash": "d74f2061f782837db083e1136b41200d",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.templates.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/6bc9fc3f-56da-4510-9114-8d23bc8027c9",
+  "hash": "2868f38cbbba1e7c142860433c39323a",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.depths.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/6c8e1c77-aff7-42bb-a39e-2b4e0c6697cb",
+  "hash": "819baa42042cc79e9c4494f2db4b8944",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_sync.polarities.probe00.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/702e594e-7b77-4e6c-8fcc-3e1302422a64",
+  "hash": "2e5cf929e3ce5530ac0cd622410d597c",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_wheelMoves.peakAmplitude.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/725760e4-ebe2-4495-b196-5ea1b3c69ee1",
+  "hash": "dd396614e9e578e9f494476ea65ba341",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysSpectralDensityLF.freqs.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/72b1a129-a8ef-462a-b507-d635b7424f39",
+  "hash": "f3ffe62ed24d19c0979861b4308a9d00",
+  "default_dataset": true
+ },
+ {
+  "name": "electrodeSites.mlapdv.npy",
+  "collection": "alf/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/751eaa3a-06ef-4631-af14-455f6d73fbb3",
+  "hash": "02d1ffc7713538dda550208597f8eb2d",
+  "default_dataset": true
+ },
+ {
+  "name": "channels.brainLocationIds_ccf_2017.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/7546f73f-1d65-4534-916d-859386fa50b8",
+  "hash": "a39241fb382aa1a944cc7bbe662dffd2",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.samples.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/757b9dfb-87ca-4a65-9224-d5bd4c647f74",
+  "hash": "c61c548cdf0fba565d9536e30247b806",
+  "default_dataset": true
+ },
+ {
+  "name": "_phy_spikes_subset.spikes.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/758c61ef-1b12-4cb2-a306-d13848dbdf8f",
+  "hash": "8082e5ff77fedbfa1f6ff927200f7408",
+  "default_dataset": true
+ },
+ {
+  "name": "bodyCamera.ROIMotionEnergy.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/77561c21-2bd1-4bd2-a24e-11827eae3350",
+  "hash": "38ce7a710cc9b976843fda639c666286",
+  "default_dataset": false
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec0.lf.ch",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/7a9e2713-4585-4bbd-922c-9007669eb79e",
+  "hash": "206ed33d2d00fa933ce1b6d9376ef088",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.clusters.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/7bd30e8f-c411-411d-b760-f6ea31e729dd",
+  "hash": "0dd275d00261a9b2f77e3bff9f10a054",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_sync.channels.probe00.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/7e41fa06-7ce7-44f6-957c-af0c94d2f401",
+  "hash": "bdef6f30870c9dbf0d26ff52fdf9be08",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_trials.intervals_bpod.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/80cb771f-91ee-4694-8f39-261e69b91c79",
+  "hash": "41153ad7f6cc36a40de61840b792eb2e",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec0.timestamps.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/83ccf8a7-6c78-4117-98bd-a78ee632f121",
+  "hash": "c1007f5ebfc4547281bddd201e84220e",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysSpectralDensityAP.power.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/84addf29-48ee-40f7-8ea4-9074d0e1f976",
+  "hash": "cded6f8154181da8d53f0190f995f48f",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_bodyCamera.times.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/87c42d34-492a-40ab-b32e-309de5be5a23",
+  "hash": "24dc42e012512a457ac95ee01adb4529",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.metrics.pqt",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "2024-03-12",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/89d1a050-0e6b-4e70-a26c-9cb99321344c",
+  "hash": "c1829846b44ffca1a80774e62db3322e",
+  "default_dataset": false
+ },
+ {
+  "name": "_spikeglx_sync.times.probe01.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/8b24a99b-a97d-4828-8424-82c282cee31a",
+  "hash": "e1b6141ba89c318104e91cc0d5b93c96",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.peakToTrough.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/8eb7b06b-ecf3-4de7-bc82-5b1dda330224",
+  "hash": "22f129c65353f46e1267849479f8af4f",
+  "default_dataset": true
+ },
+ {
+  "name": "templates.waveformsChannels.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/8edade32-4337-4a73-9409-114db460483d",
+  "hash": "4c14981e61d93324e76dc417f17dd292",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_trials.goCueTrigger_times.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/8f4ea163-49a3-418f-b387-1fdcb289f5d2",
+  "hash": "1f32bd7694a4846189a93763d6972ff3",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysTimeRmsLF.timestamps.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/8f588f64-108c-49e0-b8e4-078ebcd04d10",
+  "hash": "51892af5c1e5f3abb2c52400c25ddfea",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.depths.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/93238d9f-6667-46c2-9375-8175aeebb1d7",
+  "hash": "7510703bb68585a9dfd609ed5f92c3fe",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec1.wiring.json",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/93a6e1f2-e622-471d-a498-8541e4ddee53",
+  "hash": "10e76721a218051fb13db1e38c576904",
+  "default_dataset": true
+ },
+ {
+  "name": "electrodeSites.mlapdv.npy",
+  "collection": "alf/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/93d9db83-5e78-4632-a5eb-9cf6e5053d4b",
+  "hash": "e1140083185f2b180427d0b6bbd401c3",
+  "default_dataset": true
+ },
+ {
+  "name": "channels.brainLocationIds_ccf_2017.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/9837dc3c-8158-4318-8da2-374086ee9458",
+  "hash": "63d342dc3ab0cfc9b279a4fa54ae8d26",
+  "default_dataset": true
+ },
+ {
+  "name": "_phy_spikes_subset.channels.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/9a171d17-c947-480c-82b2-0387291b8faa",
+  "hash": "c1b7ce791315c0aacd8e114d2f64a9bc",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.depths.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/9ae36c68-1e96-4d39-a1cd-7219c4a2649d",
+  "hash": "9e501e0f03a03dae699172ae8d199613",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysTimeRmsLF.rms.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/9f2af2ae-934e-4dbf-a0ad-4e41bccf709d",
+  "hash": "41fa9d46644dc5b6223a309bae0b0de7",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_sync.channels.probe01.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/a0802a8c-a542-46d9-b832-53512957f502",
+  "hash": "bdef6f30870c9dbf0d26ff52fdf9be08",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec0.sync.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/a1787904-e064-4ab9-90b8-58851dab1606",
+  "hash": "52cc7edaca959fb31f7f781fe3dec86f",
+  "default_dataset": true
+ },
+ {
+  "name": "leftROIMotionEnergy.position.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/a55f37e5-fd25-46fa-bda0-83fe61bacfb7",
+  "hash": "e150a01356ca6b61d93ae32be900b462",
+  "default_dataset": false
+ },
+ {
+  "name": "spikes.amps.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/a8ab8634-2403-47f0-b1a8-ea22e65fc182",
+  "hash": "3eefa604204521c1c7789dc319a23fd9",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysSpectralDensityLF.power.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/abc842c9-8aba-49fc-9bbd-da73c32783df",
+  "hash": "8c8dd8f7c72716cc1c1e58493a5417d4",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.metrics.pqt",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "2024-03-12",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/afe345ad-747a-4233-a8f5-26a49f4deeb2",
+  "hash": "38dfc4e5055ed20fd247863724fb925b",
+  "default_dataset": false
+ },
+ {
+  "name": "clusters.waveformsChannels.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/b05cb244-7ac2-4e42-803c-68f29828f96c",
+  "hash": "bb08a794c3ba07316d15fbee0f48ad58",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec1.lf.ch",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/b11bd211-ca41-421b-b5ad-ea78eba1c5a6",
+  "hash": "0ed7f96c9ef1bc672b0710ac889a985b",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_trials.stimOffTrigger_times.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/b2ca4d8a-2220-4c5c-8acb-35499f4c7462",
+  "hash": "1413f0b122b526fb089205b045460c89",
+  "default_dataset": true
+ },
+ {
+  "name": "rightROIMotionEnergy.position.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/b565ac6d-d31a-4b17-bfd2-cbbadbcce2ae",
+  "hash": "17bdd8cce731349bf4788249e27c2361",
+  "default_dataset": false
+ },
+ {
+  "name": "channels.rawInd.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/b5b1b97d-41b8-42dd-b6ac-74c460674b36",
+  "hash": "107094432e2d8a9586973b7b003483c4",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.times.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/b684e75f-2e53-4d1a-bbe9-a18770e26aad",
+  "hash": "d5c3af5a2b220de3e41d728db7e9380e",
+  "default_dataset": true
+ },
+ {
+  "name": "templates.waveforms.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/b8d0474d-683a-465d-97f2-944f511596f2",
+  "hash": "45120d75708c70db41595cd9bb2963f4",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.channels.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/be28331c-ff20-4118-940c-00b5837d8e2f",
+  "hash": "568060e8dc8898b93f6078f6a2d678df",
+  "default_dataset": true
+ },
+ {
+  "name": "_phy_spikes_subset.waveforms.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/bf8f7edc-feb0-4c2f-8196-1bb21c70480f",
+  "hash": "e7a524da605c4b79db5d69c55cac351a",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.samples.npy",
+  "collection": "alf/probe00/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/c1edcc97-ac42-4959-9e2a-60128b7c380d",
+  "hash": "2f45fd384f624ea1e007b008d308962a",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_rightCamera.times.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/c3fbe38d-495b-4523-9b53-3474cfc5e58c",
+  "hash": "33d6353fd31039820809e9e517ce3295",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.metrics.pqt",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/ca6ed0d8-862b-4502-a053-f6de48fca8d7",
+  "hash": "8713783596f2c65596aa7d772b90686c",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_sync.times.probe00.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/cc73090f-a132-4b9d-a9c7-b471e004b75d",
+  "hash": "619c409d393e88f236337f4636c78a3a",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_wheel.position.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/cd4633c2-9a08-408d-aad6-dcb8774ebe0c",
+  "hash": "227978c02071ea75e5c378a87d006e72",
+  "default_dataset": true
+ },
+ {
+  "name": "clusters.amps.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/cf155d8f-7aeb-4c60-a225-ecbcb43062d5",
+  "hash": "83101d98e5924bee67f7c50efd174531",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec0.wiring.json",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/cf4d1934-f8e6-4750-821c-4c634a320878",
+  "hash": "10e76721a218051fb13db1e38c576904",
+  "default_dataset": true
+ },
+ {
+  "name": "bodyROIMotionEnergy.position.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/d0f959a8-63d1-4571-a573-ce238aa5092a",
+  "hash": "1ec83630269b36f8b53db403ceb4c38e",
+  "default_dataset": false
+ },
+ {
+  "name": "leftCamera.ROIMotionEnergy.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/d624eaa3-f877-4c07-a4e1-e93a223ca68b",
+  "hash": "e93e7ccc7cc073017469e9090b8f6c6b",
+  "default_dataset": false
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec0.lf.cbin",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/dc87365d-3bc6-4676-b5d0-d3e59fc36a4c",
+  "hash": "bdad8b21e5eda7ad615300a1aedd84c5",
+  "default_dataset": true
+ },
+ {
+  "name": "templates.amps.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/e39a9755-481e-4df9-acab-ea5914acbfba",
+  "hash": "42b280cf8a36db9bd130c1c2db6a68ad",
+  "default_dataset": true
+ },
+ {
+  "name": "electrodeSites.localCoordinates.npy",
+  "collection": "alf/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/e448107f-6492-4f65-9c5c-6cd12218dd7c",
+  "hash": "e7488812d80f6f7bb4f19fd946fd77d3",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysTimeRmsAP.timestamps.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/e6d8e79d-da0b-45d6-98c5-960e5a931099",
+  "hash": "19ed392965c00f51aa17bba5cf6d477e",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysSpectralDensityAP.power.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/e84357df-5766-4919-9ff7-f3e16ba5a5f8",
+  "hash": "b3a902de0d51b563dbf6d4780355108a",
+  "default_dataset": true
+ },
+ {
+  "name": "spikes.clusters.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/ea585473-b7b1-483e-a61e-e8664c96b762",
+  "hash": "2868f38cbbba1e7c142860433c39323a",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysTimeRmsAP.rms.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/ec3528dd-4f9a-4cda-af93-ac1a105c1c0e",
+  "hash": "a55067967b81113cfbe76f9e89cb85d0",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysTimeRmsLF.timestamps.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/ed211256-7b02-4a70-9fee-8d53fea28bde",
+  "hash": "5cd82fe575ae048fd774b7eb19df8038",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_trials.stimOnTrigger_times.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/ee195859-bb44-433b-9678-05a8911bae4f",
+  "hash": "5a916c231134338151316f6f19f92cb9",
+  "default_dataset": true
+ },
+ {
+  "name": "_ibl_bodyCamera.dlc.pqt",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/ef5395df-ff89-4d13-9fa4-04e64ed7146e",
+  "hash": "021dd7271008147735048d1e516b66a7",
+  "default_dataset": true
+ },
+ {
+  "name": "rightCamera.ROIMotionEnergy.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/ef88f1d8-cbe4-46fb-9439-2890ce39d5fd",
+  "hash": "4ed24401b91a4aeef15048762a58f127",
+  "default_dataset": false
+ },
+ {
+  "name": "_ibl_trials.stimOff_times.npy",
+  "collection": "alf",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/f3f51099-39cf-4189-bb2f-a480a14ea051",
+  "hash": "746af9d7c4aebc8b5a1adae943e29455",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysSpectralDensityLF.freqs.npy",
+  "collection": "raw_ephys_data/probe00",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/f6a3b9d1-026f-4efb-afed-cc208d506e82",
+  "hash": "f3ffe62ed24d19c0979861b4308a9d00",
+  "default_dataset": true
+ },
+ {
+  "name": "_iblqc_ephysSpectralDensityAP.freqs.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/f8c04648-5ea3-4109-bd42-cb55415ea5c2",
+  "hash": "bc51178bb8cc3ad418608d2918c7c78f",
+  "default_dataset": true
+ },
+ {
+  "name": "channels.mlapdv.npy",
+  "collection": "alf/probe01/pykilosort",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/fa9b117d-e288-43a9-92dd-5bc852362e6a",
+  "hash": "e1140083185f2b180427d0b6bbd401c3",
+  "default_dataset": true
+ },
+ {
+  "name": "_spikeglx_ephysData_g0_t0.imec1.sync.npy",
+  "collection": "raw_ephys_data/probe01",
+  "revision": "",
+  "url": "https://openalyx.internationalbrainlab.org/datasets/fc1ad755-8019-4a73-8945-5ac64bde61bc",
+  "hash": "5c097846f4def779c953bcced2a4572c",
+  "default_dataset": true
+ }
+]
