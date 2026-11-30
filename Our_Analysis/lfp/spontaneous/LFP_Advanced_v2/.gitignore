@@ -1,0 +1,5 @@
+__pycache__/
+runs/
+snapshot/*
+!snapshot/subjects.csv
+!snapshot/release_insertions.csv
