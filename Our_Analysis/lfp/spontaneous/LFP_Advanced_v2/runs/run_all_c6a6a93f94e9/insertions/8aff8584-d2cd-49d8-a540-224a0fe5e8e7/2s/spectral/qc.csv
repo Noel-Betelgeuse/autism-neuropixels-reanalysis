@@ -1,0 +1,5 @@
+region,site,contacts,windows,hardware_valid,tukey_valid
+MOs,ALL,80,30,2400,2320
+MOs,MOs1,10,30,300,297
+MOs,MOs2/3,24,30,720,696
+MOs,MOs5,46,30,1380,1334
