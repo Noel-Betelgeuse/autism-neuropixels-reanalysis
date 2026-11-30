@@ -1,0 +1,7 @@
+region,site,contacts,windows,hardware_valid,tukey_valid
+SUB,ALL,170,30,5100,4756
+VISp,ALL,102,30,2999,2833
+VISp,VISp1,14,30,408,391
+VISp,VISp2/3,42,30,1222,1173
+VISp,VISp4,22,30,649,569
+VISp,VISp5,24,30,720,672
