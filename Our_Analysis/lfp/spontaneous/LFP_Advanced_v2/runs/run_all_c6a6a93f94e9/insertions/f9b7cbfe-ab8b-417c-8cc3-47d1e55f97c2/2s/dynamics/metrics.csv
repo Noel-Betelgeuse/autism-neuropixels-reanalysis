@@ -1,0 +1,88 @@
+domain,region,site,metric,value
+bursts,CA3,ALL,Theta_rate_hz,0.05555555555555555
+bursts,CA3,ALL,Theta_occupancy,0.029333333333333336
+bursts,CA3,ALL,Theta_window_rate_sd,0.1842569327975222
+bursts,CA3,ALL,Theta_duration_s,0.528
+bursts,CA3,ALL,Theta_peak_uv,108.2276030929264
+bursts,CA3,ALL,Alpha-like_rate_hz,0.16685736079328758
+bursts,CA3,ALL,Alpha-like_occupancy,0.07398932112890924
+bursts,CA3,ALL,Alpha-like_window_rate_sd,0.30803890120423544
+bursts,CA3,ALL,Alpha-like_duration_s,0.4
+bursts,CA3,ALL,Alpha-like_peak_uv,52.22206055900225
+bursts,CA3,ALL,Alpha-like_interburst_s,0.676
+bursts,CA3,ALL,Beta_rate_hz,0.20469432314410482
+bursts,CA3,ALL,Beta_occupancy,0.03370633187772925
+bursts,CA3,ALL,Beta_window_rate_sd,0.37989658589178643
+bursts,CA3,ALL,Beta_duration_s,0.152
+bursts,CA3,ALL,Beta_peak_uv,67.14929129393477
+bursts,CA3,ALL,Beta_interburst_s,0.88
+bursts,CA3,ALL,Low gamma_rate_hz,0.5391649413388544
+bursts,CA3,ALL,Low gamma_occupancy,0.05206176673567979
+bursts,CA3,ALL,Low gamma_window_rate_sd,0.506241140196062
+bursts,CA3,ALL,Low gamma_duration_s,0.082
+bursts,CA3,ALL,Low gamma_peak_uv,31.086086857014937
+bursts,CA3,ALL,Low gamma_interburst_s,0.224
+bursts,CA3,ALL,High gamma_rate_hz,2.1172086720867207
+bursts,CA3,ALL,High gamma_occupancy,0.11276253387533873
+bursts,CA3,ALL,High gamma_window_rate_sd,1.3497101499414996
+bursts,CA3,ALL,High gamma_duration_s,0.05
+bursts,CA3,ALL,High gamma_peak_uv,19.384370993785424
+bursts,CA3,ALL,High gamma_interburst_s,0.16799999999999998
+bursts,DG,ALL,Theta_rate_hz,0.027777777777777776
+bursts,DG,ALL,Theta_occupancy,0.018333333333333333
+bursts,DG,ALL,Theta_window_rate_sd,0.1332175423142422
+bursts,DG,ALL,Theta_duration_s,0.66
+bursts,DG,ALL,Theta_peak_uv,69.98544271391432
+bursts,DG,ALL,Alpha-like_rate_hz,0.16685736079328758
+bursts,DG,ALL,Alpha-like_occupancy,0.07294050343249428
+bursts,DG,ALL,Alpha-like_window_rate_sd,0.30803890120423544
+bursts,DG,ALL,Alpha-like_duration_s,0.476
+bursts,DG,ALL,Alpha-like_peak_uv,34.23294726426661
+bursts,DG,ALL,Alpha-like_interburst_s,0.322
+bursts,DG,ALL,Beta_rate_hz,0.13646288209606988
+bursts,DG,ALL,Beta_occupancy,0.023062227074235806
+bursts,DG,ALL,Beta_window_rate_sd,0.28407014184854434
+bursts,DG,ALL,Beta_duration_s,0.153
+bursts,DG,ALL,Beta_peak_uv,54.89590174570729
+bursts,DG,ALL,Beta_interburst_s,0.688
+bursts,DG,ALL,Low gamma_rate_hz,0.5391649413388544
+bursts,DG,ALL,Low gamma_occupancy,0.05296756383712906
+bursts,DG,ALL,Low gamma_window_rate_sd,0.4600312501660961
+bursts,DG,ALL,Low gamma_duration_s,0.09
+bursts,DG,ALL,Low gamma_peak_uv,32.14020398258371
+bursts,DG,ALL,Low gamma_interburst_s,0.274
+bursts,DG,ALL,High gamma_rate_hz,1.9054878048780488
+bursts,DG,ALL,High gamma_occupancy,0.09811144986449857
+bursts,DG,ALL,High gamma_window_rate_sd,1.0189032364088724
+bursts,DG,ALL,High gamma_duration_s,0.046
+bursts,DG,ALL,High gamma_peak_uv,18.071104578513346
+bursts,DG,ALL,High gamma_interburst_s,0.204
+bursts,DG,DG-mo,Theta_rate_hz,0.027777777777777776
+bursts,DG,DG-mo,Theta_occupancy,0.018333333333333333
+bursts,DG,DG-mo,Theta_window_rate_sd,0.1332175423142422
+bursts,DG,DG-mo,Theta_duration_s,0.66
+bursts,DG,DG-mo,Theta_peak_uv,69.98544271391432
+bursts,DG,DG-mo,Alpha-like_rate_hz,0.16685736079328758
+bursts,DG,DG-mo,Alpha-like_occupancy,0.07294050343249428
+bursts,DG,DG-mo,Alpha-like_window_rate_sd,0.30803890120423544
+bursts,DG,DG-mo,Alpha-like_duration_s,0.476
+bursts,DG,DG-mo,Alpha-like_peak_uv,34.23294726426661
+bursts,DG,DG-mo,Alpha-like_interburst_s,0.322
+bursts,DG,DG-mo,Beta_rate_hz,0.13646288209606988
+bursts,DG,DG-mo,Beta_occupancy,0.023062227074235806
+bursts,DG,DG-mo,Beta_window_rate_sd,0.28407014184854434
+bursts,DG,DG-mo,Beta_duration_s,0.153
+bursts,DG,DG-mo,Beta_peak_uv,54.89590174570729
+bursts,DG,DG-mo,Beta_interburst_s,0.688
+bursts,DG,DG-mo,Low gamma_rate_hz,0.5391649413388544
+bursts,DG,DG-mo,Low gamma_occupancy,0.05296756383712906
+bursts,DG,DG-mo,Low gamma_window_rate_sd,0.4600312501660961
+bursts,DG,DG-mo,Low gamma_duration_s,0.09
+bursts,DG,DG-mo,Low gamma_peak_uv,32.14020398258371
+bursts,DG,DG-mo,Low gamma_interburst_s,0.274
+bursts,DG,DG-mo,High gamma_rate_hz,1.9054878048780488
+bursts,DG,DG-mo,High gamma_occupancy,0.09811144986449857
+bursts,DG,DG-mo,High gamma_window_rate_sd,1.0189032364088724
+bursts,DG,DG-mo,High gamma_duration_s,0.046
+bursts,DG,DG-mo,High gamma_peak_uv,18.071104578513346
+bursts,DG,DG-mo,High gamma_interburst_s,0.204
