@@ -1,0 +1,21 @@
+domain,region,site,metric,value
+connectivity,CA3,DG-mo,Theta_msc,0.05414052909933099
+connectivity,CA3,DG-mo,Theta_imag_coh,-0.056549242409661096
+connectivity,CA3,DG-mo,Theta_wpli,0.21903100724743826
+connectivity,CA3,DG-mo,Theta_pli,0.06481481481481483
+connectivity,CA3,DG-mo,Alpha-like_msc,0.043785356283795214
+connectivity,CA3,DG-mo,Alpha-like_imag_coh,0.06572262494226137
+connectivity,CA3,DG-mo,Alpha-like_wpli,0.19545444357891628
+connectivity,CA3,DG-mo,Alpha-like_pli,0.1111111111111111
+connectivity,CA3,DG-mo,Beta_msc,0.05121277142082068
+connectivity,CA3,DG-mo,Beta_imag_coh,-0.0024492720122386773
+connectivity,CA3,DG-mo,Beta_wpli,0.2750444342983192
+connectivity,CA3,DG-mo,Beta_pli,0.17117117117117117
+connectivity,CA3,DG-mo,Low gamma_msc,0.042809521641041334
+connectivity,CA3,DG-mo,Low gamma_imag_coh,0.022012984958047096
+connectivity,CA3,DG-mo,Low gamma_wpli,0.22382382227601044
+connectivity,CA3,DG-mo,Low gamma_pli,0.18137254901960784
+connectivity,CA3,DG-mo,High gamma_msc,0.06153790473986745
+connectivity,CA3,DG-mo,High gamma_imag_coh,0.016459076392781567
+connectivity,CA3,DG-mo,High gamma_wpli,0.2807899871665258
+connectivity,CA3,DG-mo,High gamma_pli,0.15023474178403756
