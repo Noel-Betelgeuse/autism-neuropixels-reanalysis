@@ -1,0 +1,181 @@
+unit,region,site,band,bin,count
+186,CA3,CA3,Theta,0,18
+186,CA3,CA3,Theta,1,18
+186,CA3,CA3,Theta,2,22
+186,CA3,CA3,Theta,3,13
+186,CA3,CA3,Theta,4,20
+186,CA3,CA3,Theta,5,6
+186,CA3,CA3,Theta,6,14
+186,CA3,CA3,Theta,7,7
+186,CA3,CA3,Theta,8,10
+186,CA3,CA3,Theta,9,9
+186,CA3,CA3,Theta,10,9
+186,CA3,CA3,Theta,11,9
+186,CA3,CA3,Theta,12,6
+186,CA3,CA3,Theta,13,16
+186,CA3,CA3,Theta,14,11
+186,CA3,CA3,Theta,15,18
+186,CA3,CA3,Theta,16,17
+186,CA3,CA3,Theta,17,16
+186,CA3,CA3,Alpha-like,0,20
+186,CA3,CA3,Alpha-like,1,18
+186,CA3,CA3,Alpha-like,2,17
+186,CA3,CA3,Alpha-like,3,14
+186,CA3,CA3,Alpha-like,4,10
+186,CA3,CA3,Alpha-like,5,16
+186,CA3,CA3,Alpha-like,6,8
+186,CA3,CA3,Alpha-like,7,11
+186,CA3,CA3,Alpha-like,8,13
+186,CA3,CA3,Alpha-like,9,11
+186,CA3,CA3,Alpha-like,10,11
+186,CA3,CA3,Alpha-like,11,14
+186,CA3,CA3,Alpha-like,12,12
+186,CA3,CA3,Alpha-like,13,14
+186,CA3,CA3,Alpha-like,14,27
+186,CA3,CA3,Alpha-like,15,12
+186,CA3,CA3,Alpha-like,16,25
+186,CA3,CA3,Alpha-like,17,19
+186,CA3,CA3,Beta,0,20
+186,CA3,CA3,Beta,1,28
+186,CA3,CA3,Beta,2,15
+186,CA3,CA3,Beta,3,13
+186,CA3,CA3,Beta,4,16
+186,CA3,CA3,Beta,5,14
+186,CA3,CA3,Beta,6,6
+186,CA3,CA3,Beta,7,12
+186,CA3,CA3,Beta,8,14
+186,CA3,CA3,Beta,9,11
+186,CA3,CA3,Beta,10,8
+186,CA3,CA3,Beta,11,15
+186,CA3,CA3,Beta,12,11
+186,CA3,CA3,Beta,13,16
+186,CA3,CA3,Beta,14,26
+186,CA3,CA3,Beta,15,20
+186,CA3,CA3,Beta,16,16
+186,CA3,CA3,Beta,17,21
+186,CA3,CA3,Low gamma,0,14
+186,CA3,CA3,Low gamma,1,22
+186,CA3,CA3,Low gamma,2,16
+186,CA3,CA3,Low gamma,3,12
+186,CA3,CA3,Low gamma,4,12
+186,CA3,CA3,Low gamma,5,15
+186,CA3,CA3,Low gamma,6,6
+186,CA3,CA3,Low gamma,7,17
+186,CA3,CA3,Low gamma,8,18
+186,CA3,CA3,Low gamma,9,6
+186,CA3,CA3,Low gamma,10,7
+186,CA3,CA3,Low gamma,11,20
+186,CA3,CA3,Low gamma,12,19
+186,CA3,CA3,Low gamma,13,20
+186,CA3,CA3,Low gamma,14,22
+186,CA3,CA3,Low gamma,15,24
+186,CA3,CA3,Low gamma,16,24
+186,CA3,CA3,Low gamma,17,15
+186,CA3,CA3,High gamma,0,16
+186,CA3,CA3,High gamma,1,15
+186,CA3,CA3,High gamma,2,12
+186,CA3,CA3,High gamma,3,17
+186,CA3,CA3,High gamma,4,21
+186,CA3,CA3,High gamma,5,15
+186,CA3,CA3,High gamma,6,14
+186,CA3,CA3,High gamma,7,16
+186,CA3,CA3,High gamma,8,15
+186,CA3,CA3,High gamma,9,11
+186,CA3,CA3,High gamma,10,21
+186,CA3,CA3,High gamma,11,21
+186,CA3,CA3,High gamma,12,19
+186,CA3,CA3,High gamma,13,22
+186,CA3,CA3,High gamma,14,18
+186,CA3,CA3,High gamma,15,13
+186,CA3,CA3,High gamma,16,17
+186,CA3,CA3,High gamma,17,11
+188,CA3,CA3,Theta,0,24
+188,CA3,CA3,Theta,1,20
+188,CA3,CA3,Theta,2,22
+188,CA3,CA3,Theta,3,19
+188,CA3,CA3,Theta,4,14
+188,CA3,CA3,Theta,5,19
+188,CA3,CA3,Theta,6,19
+188,CA3,CA3,Theta,7,14
+188,CA3,CA3,Theta,8,12
+188,CA3,CA3,Theta,9,11
+188,CA3,CA3,Theta,10,9
+188,CA3,CA3,Theta,11,14
+188,CA3,CA3,Theta,12,12
+188,CA3,CA3,Theta,13,16
+188,CA3,CA3,Theta,14,19
+188,CA3,CA3,Theta,15,19
+188,CA3,CA3,Theta,16,20
+188,CA3,CA3,Theta,17,21
+188,CA3,CA3,Alpha-like,0,24
+188,CA3,CA3,Alpha-like,1,16
+188,CA3,CA3,Alpha-like,2,18
+188,CA3,CA3,Alpha-like,3,28
+188,CA3,CA3,Alpha-like,4,17
+188,CA3,CA3,Alpha-like,5,23
+188,CA3,CA3,Alpha-like,6,19
+188,CA3,CA3,Alpha-like,7,11
+188,CA3,CA3,Alpha-like,8,16
+188,CA3,CA3,Alpha-like,9,19
+188,CA3,CA3,Alpha-like,10,15
+188,CA3,CA3,Alpha-like,11,24
+188,CA3,CA3,Alpha-like,12,19
+188,CA3,CA3,Alpha-like,13,19
+188,CA3,CA3,Alpha-like,14,21
+188,CA3,CA3,Alpha-like,15,17
+188,CA3,CA3,Alpha-like,16,21
+188,CA3,CA3,Alpha-like,17,17
+188,CA3,CA3,Beta,0,28
+188,CA3,CA3,Beta,1,26
+188,CA3,CA3,Beta,2,19
+188,CA3,CA3,Beta,3,19
+188,CA3,CA3,Beta,4,18
+188,CA3,CA3,Beta,5,17
+188,CA3,CA3,Beta,6,17
+188,CA3,CA3,Beta,7,16
+188,CA3,CA3,Beta,8,15
+188,CA3,CA3,Beta,9,16
+188,CA3,CA3,Beta,10,15
+188,CA3,CA3,Beta,11,16
+188,CA3,CA3,Beta,12,25
+188,CA3,CA3,Beta,13,23
+188,CA3,CA3,Beta,14,14
+188,CA3,CA3,Beta,15,27
+188,CA3,CA3,Beta,16,23
+188,CA3,CA3,Beta,17,18
+188,CA3,CA3,Low gamma,0,23
+188,CA3,CA3,Low gamma,1,25
+188,CA3,CA3,Low gamma,2,22
+188,CA3,CA3,Low gamma,3,17
+188,CA3,CA3,Low gamma,4,23
+188,CA3,CA3,Low gamma,5,23
+188,CA3,CA3,Low gamma,6,21
+188,CA3,CA3,Low gamma,7,14
+188,CA3,CA3,Low gamma,8,13
+188,CA3,CA3,Low gamma,9,20
+188,CA3,CA3,Low gamma,10,20
+188,CA3,CA3,Low gamma,11,25
+188,CA3,CA3,Low gamma,12,13
+188,CA3,CA3,Low gamma,13,15
+188,CA3,CA3,Low gamma,14,23
+188,CA3,CA3,Low gamma,15,37
+188,CA3,CA3,Low gamma,16,19
+188,CA3,CA3,Low gamma,17,23
+188,CA3,CA3,High gamma,0,25
+188,CA3,CA3,High gamma,1,29
+188,CA3,CA3,High gamma,2,33
+188,CA3,CA3,High gamma,3,27
+188,CA3,CA3,High gamma,4,15
+188,CA3,CA3,High gamma,5,13
+188,CA3,CA3,High gamma,6,15
+188,CA3,CA3,High gamma,7,18
+188,CA3,CA3,High gamma,8,21
+188,CA3,CA3,High gamma,9,17
+188,CA3,CA3,High gamma,10,16
+188,CA3,CA3,High gamma,11,22
+188,CA3,CA3,High gamma,12,19
+188,CA3,CA3,High gamma,13,23
+188,CA3,CA3,High gamma,14,31
+188,CA3,CA3,High gamma,15,14
+188,CA3,CA3,High gamma,16,21
+188,CA3,CA3,High gamma,17,20
